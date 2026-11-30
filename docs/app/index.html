@@ -199,6 +199,7 @@ async function fetchData(manual){
 }
 const clubS=c=>String(c||'').replace(/^(AC|AS|SSC|US|FC|ACF|SS|UC)\s+/i,'').trim();
 /* partita di Serie A del giocatore nella giornata in corso (dai dati automatici) */
+function deadlineOf(lg){if(!S.data||!S.data.matches||!S.data.matches.length||S.data.round!==saG(lg))return null;return Math.min(...S.data.matches.map(m=>new Date(m.date).getTime()).filter(x=>!isNaN(x)))||null}
 function saMatch(p){if(!p.club||!S.data||!CTX||S.data.round!==saG(CTX))return null;const k=norm(clubS(p.club));
  const m=(S.data.matches||[]).find(m=>norm(clubS(m.h))===k||norm(clubS(m.a))===k);return m?{h:clubS(m.h),a:clubS(m.a),home:norm(clubS(m.h))===k}:null}
 const ab3=n=>norm(n).slice(0,3).toUpperCase();
@@ -528,22 +529,35 @@ function vForm(){
  if(!ui.cache||ui.cache.key!==key)ui.cache={key,a:analyze(lg,me,opp&&opp.players.length?opp:null)};
  const a=ui.cache.a,rec=a.top;
  if(!rec)return head+`<div class="card empty"><h3>La rosa non basta ancora</h3><p class="mute">Servono almeno 1 portiere, 3 difensori, 3 centrocampisti e 1 attaccante, secondo i moduli scelti.</p><button class="btn btn-p" data-act="openMine">Completa la rosa</button></div>`;
- const cl=customLu(lg,me),cur=cl?evalLu(cl,lg.rules,a.oppT,a.world):rec,hasOpp=a.oppMu!=null;
+ /* Formazione consegnata: prima della prima partita della giornata salvo quella consigliata (o scelta con Pro);
+    dopo il calcio d'inizio mostro quella, bloccata, con com'è andata e la probabilità aggiornata. */
+ const dl=deadlineOf(lg),now=Date.now(),started=!!dl&&now>=dl;let locked=null;
+ if(started&&lg.sent&&lg.sent[lg.g]){const sv=lg.sent[lg.g];const base=lineup({players:me.players.filter(p=>!sv.xi.includes(p.id)).concat(sv.xi.map(id=>me.players.find(p=>p.id===id)).filter(Boolean))},sv.mod,lg.rules);
+  const xi=sv.xi.map(id=>me.players.find(p=>p.id===id));
+  if(base&&xi.every(Boolean)&&xi.length===base.xi.length){const rest=me.players.filter(p=>!sv.xi.includes(p.id));const bench=sv.bench.map(id=>rest.find(p=>p.id===id)).filter(Boolean);
+   locked={...base,xi,bench:bench.concat(sortBench(rest.filter(p=>!bench.includes(p))))}}}
+ ui.lockedNow=!!locked;if(locked&&ui.cache)ui.cache.locked=locked;
+ const cl=locked?null:customLu(lg,me),cur=locked?evalLu(locked,lg.rules,a.oppT,a.world):cl?evalLu(cl,lg.rules,a.oppT,a.world):rec,hasOpp=a.oppMu!=null;
+ if(dl&&!started){lg.sent=lg.sent||{};const ids=cur.lu.xi.map(p=>p.id),old=lg.sent[lg.g];
+  if(!old||old.mod!==cur.lu.mod||old.xi.join()!==ids.join()||old.bench.join()!==cur.lu.bench.map(p=>p.id).join()){lg.sent[lg.g]={mod:cur.lu.mod,xi:ids,bench:cur.lu.bench.map(p=>p.id),at:now};save()}}
+ const dlTxt=dl?new Date(dl).toLocaleString('it-IT',{weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'}):'';
+ const lockNote=locked?`<div class="lock" style="background:#1c2410;margin:0 0 12px"><span class="grow"><b>Formazione consegnata.</b> La giornata è iniziata ${esc(dlTxt)}: questa è quella che ti consigliavo prima del calcio d'inizio e non cambia più. Per ogni giocatore vedi com'è andata.</span></div>`
+  :started?`<div class="lock" style="margin:0 0 12px"><span class="grow">La giornata è iniziata ${esc(dlTxt)} e non avevo salvato la formazione di prima: questa è ricalcolata con quello che è già successo. Dalla prossima giornata la salvo da solo.</span></div>`:'';
  const mantra=isMantra(lg.rules),nLines=Math.max(...cur.lu.line)+1;
  const tag=(p,i)=>{if(!mantra)return p.r;if(p.r==='P')return 'P';const ok=cur.lu.slots[i].split('/'),m=mrOf(p).find(r=>ok.includes(r));return m||cur.lu.slots[i]};
  const pitch=`<div class="pitch">${Array.from({length:nLines},(_,k)=>nLines-1-k).map(ln=>{const ids=cur.lu.xi.map((p,i)=>i).filter(i=>cur.lu.line[i]===ln);return ids.length?`<div class="line">${ids.map(i=>{const p=cur.lu.xi[i],t=tag(p,i);return `<button class="pl ${p.st==='X'?'out':''}${(ui.flash||[]).includes(p.id)?' flash':''}" data-act="player" data-team="${me.id}" data-id="${p.id}"><span class="dot r${p.r}" style="${t.length>2?'font-size:12px':''}">${esc(t)}</span><span class="nm">${esc(p.n)}</span>${p.club?(()=>{const m=saMatch(p);return `<span class="pc" style="color:#fff">${m?mFmt(m,ab3):esc(clubS(p.club))}</span>`})():''}<span class="pc">${info(p)}</span></button>`}).join('')}</div>`:''}).join('')}</div>`;
  const result=hasOpp?`<div class="card"><div class="vs"><div><div class="small mute">${esc(me.name)}</div><div class="num">${fmt(cur.mu)}</div><div class="small mute">${fmt(cur.g)} gol attesi</div></div><div class="mute">vs</div><div><div class="small mute">${esc(opp.name)}</div><div class="num">${fmt(a.oppMu)}</div><div class="small mute">${fmt(a.oppG)} gol attesi</div></div></div>
-<div style="display:flex;align-items:flex-end;gap:12px;margin:14px 0 8px"><div class="big" style="${cur.w<.34?'color:var(--lose)':''}">${pct(cur.w)}</div><div class="mute" style="padding-bottom:8px">probabilità di vittoria<br>${cl?'con la tua formazione':'con il '+cur.lu.mod+' consigliato'}</div></div>
+<div style="display:flex;align-items:flex-end;gap:12px;margin:14px 0 8px"><div class="big" style="${cur.w<.34?'color:var(--lose)':''}">${pct(cur.w)}</div><div class="mute" style="padding-bottom:8px">probabilità di vittoria<br>${locked?'adesso, con quello che è già successo':cl?'con la tua formazione':'con il '+cur.lu.mod+' consigliato'}</div></div>
 <div class="bar"><i style="width:${cur.w*100}%;background:var(--win)"></i><i style="width:${cur.d*100}%;background:var(--draw)"></i><i style="width:${cur.l*100}%;background:var(--lose)"></i></div>
 <div class="legend"><span>Vinci ${pct(cur.w)}</span><span>Pari ${pct(cur.d)}</span><span>Perdi ${pct(cur.l)}</span></div>
-${!cl&&rec.lu.swap?`<p class="small mute" style="margin:10px 0 0">Rispetto al ${rec.lu.mod} base, conviene <b style="color:var(--ink)">${esc(rec.lu.swap[1].n)}</b> al posto di ${esc(rec.lu.swap[0].n)}${/\.$/.test(rec.lu.swap[0].n)?'':'.'}</p>`:''}${cl?`<div class="lock" style="background:#1c2410"><span class="grow">La consigliata (${rec.lu.mod}) vince il ${pct(rec.w)}</span><button class="btn btn-s" data-act="resetCustom">Usala</button></div>`:''}</div>`
+${!locked&&!cl&&rec.lu.swap?`<p class="small mute" style="margin:10px 0 0">Rispetto al ${rec.lu.mod} base, conviene <b style="color:var(--ink)">${esc(rec.lu.swap[1].n)}</b> al posto di ${esc(rec.lu.swap[0].n)}${/\.$/.test(rec.lu.swap[0].n)?'':'.'}</p>`:''}${cl?`<div class="lock" style="background:#1c2410"><span class="grow">La consigliata (${rec.lu.mod}) vince il ${pct(rec.w)}</span><button class="btn btn-s" data-act="resetCustom">Usala</button></div>`:''}</div>`
  :`<div class="card"><p style="margin:0"><b>Punteggio atteso ${fmt(cur.mu)}</b> <span class="mute">· ${fmt(cur.g)} gol</span></p><p class="small mute">${opp?'Inserisci la rosa di '+esc(opp.name)+' per vedere la probabilità di vittoria.':'Scegli l\'avversario per vedere la probabilità di vittoria.'}</p>${opp?`<button class="btn btn-s" data-act="team" data-id="${opp.id}" data-go="1">Inserisci la rosa avversaria</button>`:''}</div>`;
  const bench=`<div class="card"><h3>Panchina, in ordine</h3><div class="list">${cur.lu.bench.map(p=>`<button class="it" data-act="player" data-team="${me.id}" data-id="${p.id}"><span class="dot r${p.r}">${p.r}</span><span class="grow">${esc(p.n)}${clubTag(p)}</span><span class="small mute right">${info(p)}</span></button>`).join('')||'<p class="mute small">Nessuno</p>'}</div></div>`;
  const mods=`<div class="card"><h3>Gli altri moduli</h3>${S.pro?'<p class="small mute" style="margin:4px 0 0">Tocca un modulo per usarlo.</p>':''}<div class="list">${a.res.map((r,i)=>`<button class="it" style="display:block" ${S.pro?`data-act="useMod" data-m="${r.lu.mod}"`:'data-act="goPro"'}><div style="display:flex;justify-content:space-between"><b>${r.lu.mod}${r.lu.mod===rec.lu.mod?' · consigliato':''}</b><span class="right">${hasOpp?pct(r.w)+' vittoria · ':''}${fmt(r.mu)} pt</span></div><div class="meter"><i style="width:${Math.max(4,Math.min(100,(hasOpp?r.w:r.mu/90)*100))}%"></i></div></button>`).join('')}</div>
 ${S.pro?'':`<div class="lock"><span class="pro">PRO</span><span class="grow">Con Pro scegli tu modulo e giocatori, e vedi subito come cambia la probabilità.</span></div>`}</div>`;
  const statsBtn=`<button class="btn btn-s btn-w" style="margin-bottom:12px" data-act="votesSheet">Inserisci i voti veri della giornata</button><button class="btn btn-s btn-w" style="margin-bottom:12px" data-act="statsSheet">Aggiorna le statistiche dei giocatori</button><button class="btn btn-s btn-w" style="margin-bottom:12px" data-act="matchSheet">Partite e quote della ${saG(lg)}ª di Serie A (${((lg.matches||{})[saG(lg)]||[]).length})</button>${lg.demo?'<p class="small mute" style="margin:-6px 2px 12px">Lega di prova: titolarità e fantamedie sono inventate.</p>':S.data&&S.data.updated?`<p class="small mute" style="margin:-6px 2px 12px">Dati automatici del ${new Date(S.data.updated).toLocaleString('it-IT',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}.</p>`:''}`;
- return head+result+statsBtn+`<div style="display:flex;justify-content:space-between;align-items:center;margin:4px 2px 10px"><h2>${cl?'La tua formazione':'Modulo '+cur.lu.mod}</h2><button class="btn btn-s" data-act="copyForm">Copia</button></div>
-<p class="small mute" style="margin:-4px 2px 10px">Tocca un giocatore se è in dubbio o fuori: ricalcolo subito.${S.pro?' Puoi anche sostituirlo.':''}</p>${pitch}<div style="height:12px"></div>${ad()}${bench}${mods}
+ return head+result+statsBtn+lockNote+`<div style="display:flex;justify-content:space-between;align-items:center;margin:4px 2px 10px"><h2>${locked?'Consegnata · '+cur.lu.mod:cl?'La tua formazione':'Modulo '+cur.lu.mod}</h2><button class="btn btn-s" data-act="copyForm">Copia</button></div>
+${locked?'':`<p class="small mute" style="margin:-4px 2px 10px">Tocca un giocatore se è in dubbio o fuori: ricalcolo subito.${S.pro?' Puoi anche sostituirlo.':''}</p>`}${pitch}<div style="height:12px"></div>${ad()}${bench}${locked?'':mods}
 <p class="small mute">Calcolo su ${N.toLocaleString('it-IT')} partite simulate con le regole della tua lega: sceglie la formazione con il valore più alto di 3 × vittoria + pareggio. Da sfavorito preferisce giocatori esplosivi, da favorito quelli sicuri.</p>`;
 }
 function vTeams(){
@@ -604,7 +618,7 @@ ${lg.ovr&&lg.ovr[g]?`<button class="btn btn-s btn-w" style="margin-top:10px" dat
  const stp=(f,label,step,dec=2,unit='')=>{const v=f==='fm5'&&p.fm5==null?null:p[f];return `<div class="card" style="padding:12px;margin-bottom:0"><div class="small mute">${label}</div><div class="stepper" style="justify-content:space-between"><button class="btn-s" data-act="pStep" data-f="${f}" data-d="${-step}" aria-label="Meno">−</button><span class="num" style="min-width:0;font-size:22px">${v==null?'—':fmt(v,dec)+unit}</span><button class="btn-s" data-act="pStep" data-f="${f}" data-d="${step}" aria-label="Più">+</button></div></div>`};
  const chips=(f,opts)=>`<div class="chips">${opts.map(([k,l])=>`<button class="chip ${String(p[f])===String(k)?'on':''}" data-act="pSet" data-f="${f}" data-v="${k}">${l}</button>`).join('')}</div>`;
  let swap='';
- if(!ui.wiz&&t.id===lg.my&&ui.view==='league'&&ui.tab==='form'){
+ if(!ui.wiz&&!ui.lockedNow&&t.id===lg.my&&ui.view==='league'&&ui.tab==='form'){
   const c=ui.cache&&ui.cache.a.top;const cl=customLu(lg,t)||(c&&c.lu);
   if(cl){const inXi=cl.xi.includes(p),mt=isMantra(lg.rules);const cands=inXi?cl.bench.filter(q=>fitOf(q,cl.slots[cl.xi.indexOf(p)],mt)===0):cl.xi.filter((q,i)=>fitOf(p,cl.slots[i],mt)===0);
    swap=S.pro?(cands.length?`<label class="f">${inXi?'Mettilo in panchina, al suo posto':'Fallo entrare al posto di'}</label><div class="pick">${cands.map(q=>`<button class="btn" data-act="swap" data-a="${p.id}" data-b="${q.id}"><span class="dot r${q.r}" style="width:26px;height:26px">${q.r}</span>${esc(q.n)} <span class="mute small">${fmt(q.fm)}</span></button>`).join('')}</div>`:'')
@@ -703,7 +717,7 @@ const A={
   if(o.length&&o[(g-1)%o.length]===d.id)delete lg.ovr[g];else lg.ovr[g]=d.id;ui.sheet=null;commit()},
  clearOvr:d=>{delete L().ovr[+d.g];ui.sheet=null;commit()},
  player:d=>{ui.sheet={kind:'player',teamId:d.team,id:d.id};renderSheet()},
- pSt:d=>{const p=curP();const lg=tgtL();const isMine=!ui.wiz&&lg&&ui.sheet.teamId===lg.my;
+ pSt:d=>{const p=curP();const lg=tgtL();const isMine=!ui.wiz&&!ui.lockedNow&&lg&&ui.sheet.teamId===lg.my;
   const me=isMine?teamById(lg,lg.my):null;const before=isMine?(customLu(lg,me)||(ui.cache&&ui.cache.a.top&&ui.cache.a.top.lu)):null;
   const wasIn=before&&before.xi.includes(p);p.st=d.k;
   /* Pro con formazione scelta a mano: il giocatore fuori viene sostituito dal miglior panchinaro adatto alla sua casella */
@@ -746,7 +760,7 @@ const A={
    t.players=g.players.map(p=>t.players.find(q=>norm(q.n)===norm(p.n))||p);if(g.owner)t.owner=g.owner;upd++});
   ui.sheet=null;commit();toast(upd+' rose aggiornate'+(add?', '+add+' squadre nuove':''))},
  delLeague:()=>{if(ui.confirm!=='lg'){ui.confirm='lg';return toast('Tocca di nuovo per eliminare la lega')}ui.confirm=null;S.leagues=S.leagues.filter(l=>l.id!==S.active);S.active=null;ui.view='home';commit()},
- copyForm:()=>{const lg=L(),me=teamById(lg,lg.my),b=customLu(lg,me)||(ui.cache&&ui.cache.a.top&&ui.cache.a.top.lu);if(!b)return;
+ copyForm:()=>{const lg=L(),me=teamById(lg,lg.my),b=(ui.lockedNow&&ui.cache&&ui.cache.locked)||customLu(lg,me)||(ui.cache&&ui.cache.a.top&&ui.cache.a.top.lu);if(!b)return;
   copy(`${me.name} · ${lg.g}ª giornata · ${b.mod}${isMantra(lg.rules)?' (Mantra)':''}\n`+(isMantra(lg.rules)?b.xi.map((p,i)=>b.slots[i]+': '+p.n).join('\n'):R.map(r=>r+': '+b.xi.filter(p=>p.r===r).map(p=>p.n).join(', ')).join('\n'))+'\nPanchina: '+b.bench.map(p=>p.n).join(', '),'Formazione copiata')}
 };
 const curP=()=>teamById(tgtL(),ui.sheet.teamId).players.find(p=>p.id===ui.sheet.id);

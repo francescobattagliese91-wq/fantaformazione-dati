@@ -211,11 +211,11 @@ function liveScore(lu,rules,g){const mantra=isMantra(rules);let tot=0,real=0,sub
   for(const b of lu.bench){if(used.has(b.id)||fitOf(b,lu.slots[i],mantra)!==0)continue;const kb=fvKnown(b,g);
    if(kb){used.add(b.id);subs++;tot+=kb.fv;real+=kb.fv;played.push({r:b.r,v:kb.v});return}
    if(!b.giocata&&pOf(b)>0){used.add(b.id);subs++;pending.push(b);tot+=6;played.push({r:b.r,v:6,pend:1});return}}});
- let modDone=true;
+ let modDone=true,mod=null;
  if(rules.mod&&!mantra){const ds=played.filter(q=>q.r==='D').sort((a,b)=>b.v-a.v);const gk=played.find(q=>q.r==='P');
-  if(gk&&ds.length>=rules.minDef){const avg=(gk.v+ds[0].v+ds[1].v+ds[2].v)/4;let bonus=0;for(const [t,b] of rules.th)if(avg>=t)bonus=Math.max(bonus,b);tot+=bonus;
+  if(gk&&ds.length>=rules.minDef){const avg=(gk.v+ds[0].v+ds[1].v+ds[2].v)/4;let bonus=0;for(const [t,b] of rules.th)if(avg>=t)bonus=Math.max(bonus,b);tot+=bonus;mod=bonus;
    modDone=!gk.pend&&!ds.some(q=>q.pend);if(modDone)real+=bonus}}
- return {tot,real,pending,modDone}}
+ return {tot,real,pending,modDone,mod}}
 function deadlineOf(lg){if(!S.data||!S.data.matches||!S.data.matches.length||S.data.round!==saG(lg))return null;return Math.min(...S.data.matches.map(m=>new Date(m.date).getTime()).filter(x=>!isNaN(x)))||null}
 function saMatch(p){if(!p.club||!S.data||!CTX||S.data.round!==saG(CTX))return null;const k=norm(clubS(p.club));
  const m=(S.data.matches||[]).find(m=>norm(clubS(m.h))===k||norm(clubS(m.a))===k);return m?{h:clubS(m.h),a:clubS(m.a),home:norm(clubS(m.h))===k}:null}
@@ -567,6 +567,7 @@ function vForm(){
  if(dl&&!started){lg.sent=lg.sent||{};const ids=cur.lu.xi.map(p=>p.id),old=lg.sent[lg.g];
   if(!old||old.mod!==cur.lu.mod||old.xi.join()!==ids.join()||old.bench.join()!==cur.lu.bench.map(p=>p.id).join()){lg.sent[lg.g]={mod:cur.lu.mod,xi:ids,bench:cur.lu.bench.map(p=>p.id),at:now};save()}}
  const dlTxt=dl?new Date(dl).toLocaleString('it-IT',{weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'}):'';
+ const modL=x=>lg.rules.mod&&!isMantra(lg.rules)?`<div class="small" style="color:${x.mod==null?'var(--mute,#888)':x.modDone?'var(--acc)':'#ff9f1c'}">${x.mod==null?'modificatore: non scatta':'modificatore '+(x.mod>=0?'+':'')+fmt(x.mod)+(x.modDone?' (incluso)':' (provvisorio)')}</div>`:'';
  const oppBtn=hasOpp?`<button class="btn btn-s btn-w" style="margin-top:10px" data-act="oppXISheet">${a.opp&&a.opp.real?'Formazione di '+esc(opp.name)+': inserita da te · Modifica':'Inserisci la formazione vera di '+esc(opp.name)}</button>`:'';
  let liveCard='';
  if(started&&hasOpp&&a.opp){const g=saG(lg),me0=liveScore(cur.lu,lg.rules,g),op0=liveScore(a.opp,lg.rules,g),R0=lg.rules,G=t=>goals(t,R0);
@@ -579,7 +580,7 @@ function vForm(){
    txt=kw===0?`Se tutti prendono 6, <b>stai già vincendo</b> ${G(me0.tot)}–${G(op0.tot)}. A ${esc(who)} basta non combinare guai.`
     :kw>=25?`Servirebbe un miracolo: anche con 25 gol di ${esc(who)} non basta.`
     :`Per vincere, <b>${esc(who)}</b> ${n===1?'deve':'devono'} fare <b>${kw} gol</b>${n>1?' in totale':''}${each(kw)}.${kd>0&&kd<kw?` Per pareggiare ne bastano ${kd}.`:''}`}
-  liveCard=`<div class="card" style="border-color:var(--acc)"><h3>Che cosa serve</h3><div class="vs" style="margin:8px 0"><div><div class="small mute">${esc(me.name)}</div><div class="num">${fmt(me0.real)}</div><div class="small mute">${n?n+' da giocare':'finito'}</div></div><div class="mute">vs</div><div><div class="small mute">${esc(opp.name)}</div><div class="num">${fmt(op0.real)}</div><div class="small mute">${op0.pending.length?op0.pending.length+' da giocare':'finito'}</div></div></div><p style="margin:0">${txt}</p><p class="small mute" style="margin:8px 0 0">Il punteggio è quello vero fino a ora: voti inseriti da te o, se mancano, stimati${me0.modDone&&op0.modDone?'':' (il modificatore difesa si aggiunge quando hanno giocato portiere e difensori)'}. Per il conto dei gol, chi deve ancora giocare conta 6 senza bonus. ${a.opp&&a.opp.real?'La formazione dell\'avversario è quella che hai inserito tu.':'La formazione dell\'avversario è quella che prevedo io: se la conosci, inseriscila.'}</p>${oppBtn}</div>`}
+  liveCard=`<div class="card" style="border-color:var(--acc)"><h3>Che cosa serve</h3><div class="vs" style="margin:8px 0"><div><div class="small mute">${esc(me.name)}</div><div class="num">${fmt(me0.real)}</div>${modL(me0)}<div class="small mute">${n?n+' da giocare':'finito'}</div></div><div class="mute">vs</div><div><div class="small mute">${esc(opp.name)}</div><div class="num">${fmt(op0.real)}</div>${modL(op0)}<div class="small mute">${op0.pending.length?op0.pending.length+' da giocare':'finito'}</div></div></div><p style="margin:0">${txt}</p><p class="small mute" style="margin:8px 0 0">Il punteggio è quello vero fino a ora: voti inseriti da te o, se mancano, stimati${me0.modDone&&op0.modDone?'':' (il modificatore in arancione è provvisorio: entra nel punteggio quando hanno giocato portiere e difensori, ma conta già nel conto dei gol)'}. Per il conto dei gol, chi deve ancora giocare conta 6 senza bonus. ${a.opp&&a.opp.real?'La formazione dell\'avversario è quella che hai inserito tu.':'La formazione dell\'avversario è quella che prevedo io: se la conosci, inseriscila.'}</p>${oppBtn}</div>`}
  const accNote=!locked&&S.data&&S.data.predAcc&&S.data.round===saG(lg)?`<p class="small mute" style="margin:0 2px 12px">Le formazioni probabili finora sono state giuste al ${pct(S.data.predAcc)} e l'app ne tiene conto. Se sai qualcosa in più (conferenze stampa, allenamenti), segna il giocatore In dubbio o Out.</p>`:'';
  const lockNote=locked?`<div class="lock" style="background:#1c2410;margin:0 0 12px"><span class="grow"><b>Formazione consegnata.</b> La giornata è iniziata ${esc(dlTxt)}: questa è quella che ti consigliavo prima del calcio d'inizio e non cambia più. Per ogni giocatore vedi com'è andata.</span></div>`
   :started?`<div class="lock" style="margin:0 0 12px"><span class="grow">La giornata è iniziata ${esc(dlTxt)} e non avevo salvato la formazione di prima: questa è ricalcolata con quello che è già successo. Dalla prossima giornata la salvo da solo.</span></div>`:'';

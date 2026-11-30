@@ -3,7 +3,7 @@ name: Aggiorna dati
 on:
   schedule:
     - cron: '23 5 * * *'      # ogni mattina (ora UTC): aggiornamento completo
-    - cron: '41 10-21 * * *'  # ogni ora: formazioni ufficiali delle partite in arrivo
+    - cron: '*/15 10-22 * * *' # ogni 15 minuti: formazioni ufficiali e partite appena finite
   workflow_dispatch:           # avvio a mano dal tab Actions
 
 permissions:

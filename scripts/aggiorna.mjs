@@ -80,7 +80,7 @@ function penaltiesFrom(incidents) {
 async function main() {
   const meta = await readJSON('cache/meta.json', {});
   const hist = await readJSON('cache/history.json', { done: [], rows: [], pens: [] });
-  const fullRun = !meta.fullAt || hours(new Date(meta.fullAt), NOW) > 20 || process.env.FULL === '1';
+  let fullRun = !meta.fullAt || hours(new Date(meta.fullAt), NOW) > 20 || process.env.FULL === '1';
 
   // 1. Stagione e calendario completo
   let season = meta.season, events = meta.events || [];
@@ -95,6 +95,7 @@ async function main() {
     .sort((a, b) => a.date < b.date ? -1 : 1);
   const round = upcoming[0]?.round || Math.max(0, ...events.map(e => e.round || 0));
   const roundEvents = events.filter(e => e.round === round);
+  if (!fullRun && meta.round != null && round !== meta.round) fullRun = true; // è iniziata una nuova giornata: rose, quote e formazioni da rifare
   const teamIds = [...new Set(events.flatMap(e => [e.hid, e.aid]))];
 
   // 2. Rose delle 20 squadre, con disponibilità (infortunati, squalificati, in dubbio)
@@ -110,9 +111,13 @@ async function main() {
   for (const e of events) { teamName[e.hid] = e.h; teamName[e.aid] = e.a; }
 
   // 3. Statistiche delle partite finite (solo quelle non ancora salvate): voti, gol, assist, xG, titolari, rigori
-  if (fullRun) {
-    for (const e of events.filter(e => FINISHED(e.status) && !hist.done.includes(e.id))) {
+  const toFetch = fullRun ? events.filter(e => FINISHED(e.status) && !hist.done.includes(e.id))
+    : events.filter(e => e.round === round && !hist.done.includes(e.id) && hours(new Date(e.date), NOW) > 2.3);
+  if (toFetch.length) {
+    for (const e of toFetch) {
       const ps = await api(`/events/${e.id}/player-stats/`);
+      if (!fullRun && !(ps.player_stats || []).some(s => s.minutes_played > 0)) continue; // non ancora finita
+      if (!fullRun) e.status = 'finished';
       let starters = null;
       try {
         const lu = await api(`/events/${e.id}/lineups/`);
@@ -241,9 +246,18 @@ async function main() {
         }
       }
       tit = clamp(Math.round(tit / 5) * 5, lineup === 'ufficiale' ? 0 : 3, lineup === 'ufficiale' ? 99 : 95);
+      // giornata in corso, partita della sua squadra già giocata: vale quello che è successo
+      const myEv = roundEvents.find(e => e.hid === tidN || e.aid === tidN);
+      let giocata;
+      if (myEv && hist.done.includes(myEv.id)) {
+        const row = hist.rows.find(x => x.pid === p.id && x.ev === myEv.id);
+        lineup = 'giocata';
+        if (row) { tit = 99; sub = 0; st = 'T'; giocata = { min: row.min, voto: row.rating ? round2(votoDaRating(row.rating)) : null, g: row.g, a: row.a, y: row.y, r: row.r }; }
+        else { tit = 0; sub = 0; st = 'X'; giocata = { min: 0 }; }
+      }
       const sn = surname(p);
       out.push({ id: p.id, n: count[sn.toLowerCase()] > 1 ? `${sn} ${(p.name || '')[0] || ''}.` : sn, full: p.name, club: teamName[tidN] || '', r, tit, st,
-        fm: fm == null ? null : round2(fm), fm5: fm5 == null ? null : round2(fm5), pv, mv: round2(mvs), rig: penRank[p.id] || 0, lineup, sub: Math.round(sub * 100), svs, rientro: rientro || undefined });
+        fm: fm == null ? null : round2(fm), fm5: fm5 == null ? null : round2(fm5), pv, mv: round2(mvs), rig: penRank[p.id] || 0, lineup, sub: Math.round(sub * 100), svs, rientro: rientro || undefined, giocata });
     }
   }
 
@@ -252,7 +266,7 @@ async function main() {
     matches, players: out };
   await writeJSON('docs/data.json', data);
   if (fullRun) meta.fullAt = NOW.toISOString();
-  Object.assign(meta, { season, events, squads, matches, lineups });
+  Object.assign(meta, { season, events, squads, matches, lineups, round });
   await writeJSON('cache/meta.json', meta);
   console.log(`Fatto: ${out.length} giocatori, ${matches.length} partite (giornata ${round}), ${used} richieste.`);
 }

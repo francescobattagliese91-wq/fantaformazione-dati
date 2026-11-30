@@ -136,6 +136,18 @@ async function main() {
     await writeJSON('cache/history.json', hist);
   }
 
+  // Affidabilità delle formazioni probabili: titolari previsti (12-72 ore prima) che hanno davvero giocato titolari
+  meta.predAcc ||= [];
+  for (const [ev, pred] of Object.entries(meta.predLog || {})) {
+    if (!hist.done.includes(Number(ev))) continue;
+    const actual = new Set(hist.rows.filter(r => r.ev === Number(ev) && r.start).map(r => r.pid));
+    meta.predAcc.push({ ev: Number(ev), hit: pred.filter(id => actual.has(id)).length, tot: pred.length });
+    delete meta.predLog[ev];
+  }
+  meta.predAcc = meta.predAcc.slice(-60);
+  const accHit = meta.predAcc.reduce((s, x) => s + x.hit, 0), accTot = meta.predAcc.reduce((s, x) => s + x.tot, 0);
+  const predRate = (accHit + .72 * 66) / (accTot + 66); // si parte dal 72% misurato nella 13ª giornata
+
   // 4. Forza delle squadre dai risultati della stagione (serve quando mancano le quote)
   const played = events.filter(e => FINISHED(e.status) && e.hs != null && e.as != null);
   const avgH = played.length ? played.reduce((s, e) => s + e.hs, 0) / played.length : 1.45;
@@ -183,6 +195,7 @@ async function main() {
         (L.players || []).forEach(p => rec.start[p.id] = conf);
         (L.substitutes || []).forEach(p => rec.bench[p.id] = 1);
       }
+      if (lu.lineup_status === 'predicted' && h >= 12 && h <= 72) (meta.predLog ||= {})[e.id] = Object.keys(rec.start).map(Number);
       for (const side of ['home', 'away']) for (const u of (lu.unavailable_players?.[side] || []))
         rec.out[u.id] = String(u.status).toLowerCase() === 'doubtful' ? 'B' : 'X';
       lineups[e.id] = rec;
@@ -240,9 +253,11 @@ async function main() {
           if (lu.start[p.id] != null) { tit = 99; st = 'T'; } else if (lu.bench[p.id]) { tit = 0; st = 'T'; } else { tit = 0; sub = 0; st = 'X'; }
         } else if (lu.status === 'predicted') {
           lineup = 'probabile';
-          if (lu.start[p.id] != null) tit = Math.max(tit, 55 + 40 * clamp(lu.start[p.id], 0, 1));
-          else if (lu.bench[p.id]) tit = Math.min(tit, 15);
-          else tit = Math.min(tit, 10);
+          // la previsione vale quanto è stata affidabile finora (predRate), mescolata con la storia del giocatore
+          const hist01 = clamp(tit / 100, 0, 1), conf = clamp(lu.start[p.id] ?? 1, .5, 1);
+          if (lu.start[p.id] != null) tit = 100 * (.65 * predRate * (.85 + .15 * conf) + .35 * hist01);
+          else if (lu.bench[p.id]) tit = 100 * Math.min(hist01, 1 - predRate);
+          else tit = 100 * Math.min(hist01, .1);
         }
       }
       tit = clamp(Math.round(tit / 5) * 5, lineup === 'ufficiale' ? 0 : 3, lineup === 'ufficiale' ? 99 : 95);
@@ -261,7 +276,7 @@ async function main() {
     }
   }
 
-  const data = { v: 1, updated: NOW.toISOString(), season, round,
+  const data = { v: 1, updated: NOW.toISOString(), season, round, predAcc: round2(predRate),
     note: 'Valori stimati da Mister Algoritmo su dati BSD. Voti e fantamedie sono stime, non i voti ufficiali dei giornali.',
     matches, players: out };
   await writeJSON('docs/data.json', data);

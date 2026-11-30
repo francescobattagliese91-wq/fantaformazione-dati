@@ -1,0 +1,504 @@
+{
+ "aggiornato": "2026-11-30T11:30:00Z",
+ "giornata": 13,
+ "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
+ "giocatori": [
+  {
+   "club": "AC Milan",
+   "nome": "Maignan",
+   "stato": "T",
+   "tit": 95,
+   "nota": "Titolare sicuro."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Gila",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare in tutte le fonti."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "De Winter",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare in tutte le fonti."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Diawara",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Indicato titolare da tutte le fonti, a sinistra."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Tomori",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Ballottaggio per un posto in difesa: favorito nella maggior parte delle fonti."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Terracciano",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Non indicato tra i titolari."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Estupiñán",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Non indicato tra i titolari."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Jashari",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare in mezzo al campo."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Musah",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Titolare in mezzo al campo."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Rabiot",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Titolare."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Moreira",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Titolare in tutte le fonti."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Pulišić",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare, alle spalle della punta."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Hutchinson",
+   "stato": "T",
+   "tit": 25,
+   "nota": "Titolare solo in una fonte: più probabile la panchina."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Ramos",
+   "stato": "T",
+   "tit": 65,
+   "nota": "Favorito su Cissè per guidare l'attacco, ma è un ballottaggio."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Cisse",
+   "stato": "T",
+   "tit": 35,
+   "nota": "In ballottaggio con Ramos: più probabile che entri a partita in corso."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Caprile",
+   "stato": "T",
+   "tit": 95,
+   "nota": "Titolare sicuro."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Pedro",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Kofler",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare in tutte le fonti."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Rodríguez",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Obert",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Grandu",
+   "stato": "T",
+   "tit": 75,
+   "nota": "Titolare nella maggior parte delle fonti."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Romano",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Titolare."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Maldini",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare in tutte le fonti."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Mendy",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Recuperato: leggermente favorito su Nzola per l'attacco."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Nzola",
+   "stato": "T",
+   "tit": 45,
+   "nota": "In ballottaggio con Mendy per l'attacco."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Adopo",
+   "stato": "T",
+   "tit": 45,
+   "nota": "Recuperato, in corsa per un posto a centrocampo."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Winks",
+   "stato": "T",
+   "tit": 35,
+   "nota": "Si allena ancora solo in parte con il gruppo: in dubbio."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Deiola",
+   "stato": "T",
+   "tit": 60,
+   "nota": "Titolare in molte fonti, non in tutte."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Fazzini",
+   "stato": "T",
+   "tit": 50,
+   "nota": "Ballottaggio a centrocampo."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Fadera",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Non indicato tra i titolari."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Mina",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Recuperato ma non indicato tra i titolari."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Falcone",
+   "stato": "T",
+   "tit": 95,
+   "nota": "Titolare sicuro."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Veiga",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Gallo",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Gabriel",
+   "stato": "T",
+   "tit": 60,
+   "nota": "Non al meglio: favorito di poco su Siebert."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Gaspar",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Ballottaggio con Siebert per un posto al centro."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Siebert",
+   "stato": "T",
+   "tit": 45,
+   "nota": "Ballottaggio per un posto al centro della difesa."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Coulibaly",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare in tutte le fonti."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Ngom",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Titolare."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Maleh",
+   "stato": "T",
+   "tit": 65,
+   "nota": "Favorito su Berisha."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Berisha",
+   "stato": "T",
+   "tit": 30,
+   "nota": "In ballottaggio con Maleh."
+  },
+  {
+   "club": "Lecce",
+   "nome": "N’Dri",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Geubbels",
+   "stato": "T",
+   "tit": 60,
+   "nota": "Favorito di poco su Štulić."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Štulić",
+   "stato": "T",
+   "tit": 40,
+   "nota": "In ballottaggio con Geubbels."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Fatah",
+   "stato": "T",
+   "tit": 65,
+   "nota": "Favorito su Monteiro."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Monteiro",
+   "stato": "T",
+   "tit": 30,
+   "nota": "In ballottaggio con Fatah."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Pierotti",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indisponibile."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Kaba",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indisponibile."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Ilić",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indisponibile."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Sportiello",
+   "stato": "T",
+   "tit": 95,
+   "nota": "Titolare: Carnesecchi è operato al menisco."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Carnesecchi",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Operato al menisco."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Hien",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indisponibile."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Kossounou",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indisponibile."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Raspadori",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Non convocato per precauzione."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Bellanova",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Titolare in tutte le fonti."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Scalvini",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Titolare."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Kolašinac",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Ballottaggio con Kristensen."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Kristensen",
+   "stato": "T",
+   "tit": 40,
+   "nota": "In ballottaggio con Kolasinac."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Zappacosta",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Ballottaggio con Bernasconi sulla sinistra."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Bernasconi",
+   "stato": "T",
+   "tit": 35,
+   "nota": "In ballottaggio con Zappacosta."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Obrić",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Non indicato tra i titolari."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Kessié",
+   "stato": "T",
+   "tit": 75,
+   "nota": "Titolare nella maggior parte delle fonti."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Pašalić",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Ballottaggio a centrocampo."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Éderson",
+   "stato": "T",
+   "tit": 35,
+   "nota": "Possibile turno di riposo dopo la coppa: più probabile la panchina."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "De Ketelaere",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare sicuro."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Rowe",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Ballottaggio sulla fascia."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Zalewski",
+   "stato": "T",
+   "tit": 50,
+   "nota": "Ballottaggio sulla fascia."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Elmas",
+   "stato": "T",
+   "tit": 40,
+   "nota": "In ballottaggio per un posto sulla fascia."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Samardžić",
+   "stato": "T",
+   "tit": 25,
+   "nota": "Titolare solo in una fonte."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Krstović",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Nettamente favorito su Scamacca."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Scamacca",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Indietro nelle gerarchie rispetto a Krstovic."
+  }
+ ]
+}

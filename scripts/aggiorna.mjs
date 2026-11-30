@@ -216,6 +216,19 @@ async function main() {
   const surname = p => { const s = p.short || p.name || ''; const m = s.match(/^[A-ZÀ-Ý]\.\s+(.+)$/); return m ? m[1] : (p.name || s).split(' ').slice(-1)[0]; };
   const count = {}; for (const list of Object.values(squads)) for (const p of list) { const k = surname(p).toLowerCase(); count[k] = (count[k] || 0) + 1; }
 
+  // Notizie del giorno (notizie/notizie.json): valutazioni scritte da Mister Algoritmo leggendo le notizie
+  // su probabili formazioni, infortuni e conferenze. Valgono per la giornata indicata e per 3 giorni.
+  const nrm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/^(ac|as|ssc|us|fc|acf|ss|uc)\s+/, '').replace(/[^a-z0-9]/g, '');
+  let news = [];
+  try {
+    const nj = JSON.parse(await readFile('notizie/notizie.json', 'utf8'));
+    if (nj.giornata === round && hours(new Date(nj.aggiornato), NOW) < 72) news = nj.giocatori || [];
+    console.log(`Notizie: ${news.length} giocatori (${nj.aggiornato}, giornata ${nj.giornata})`);
+  } catch { console.log('Notizie: nessun file'); }
+  const newsFor = (club, p) => { const c = nrm(club), full = nrm(p.name), sn = nrm(surname(p));
+    return news.find(x => nrm(x.club) === c && (nrm(x.nome) === sn || full.endsWith(nrm(x.nome)) || nrm(x.nome) === full)); };
+  let newsUsed = 0;
+
   const out = [];
   for (const [tid, list] of Object.entries(squads)) {
     const tidN = Number(tid);
@@ -260,7 +273,13 @@ async function main() {
           else tit = 100 * Math.min(hist01, .1);
         }
       }
-      tit = clamp(Math.round(tit / 5) * 5, lineup === 'ufficiale' ? 0 : 3, lineup === 'ufficiale' ? 99 : 95);
+      const nw = newsFor(teamName[tidN], p); let nota;
+      if (nw && lineup !== 'ufficiale') {
+        newsUsed++; nota = nw.nota || undefined;
+        if (nw.stato === 'X') { tit = 0; sub = 0; st = 'X'; }
+        else { tit = clamp(Number(nw.tit) || 0, 0, 95); if (st === 'X' || st === 'B') st = 'T'; }
+      }
+      tit = clamp(Math.round(tit / 5) * 5, lineup === 'ufficiale' ? 0 : (nw && nw.stato === 'X' ? 0 : 3), lineup === 'ufficiale' ? 99 : 95);
       // giornata in corso, partita della sua squadra già giocata: vale quello che è successo
       const myEv = roundEvents.find(e => e.hid === tidN || e.aid === tidN);
       let giocata;
@@ -272,7 +291,7 @@ async function main() {
       }
       const sn = surname(p);
       out.push({ id: p.id, n: count[sn.toLowerCase()] > 1 ? `${sn} ${(p.name || '')[0] || ''}.` : sn, full: p.name, club: teamName[tidN] || '', r, tit, st,
-        fm: fm == null ? null : round2(fm), fm5: fm5 == null ? null : round2(fm5), pv, mv: round2(mvs), rig: penRank[p.id] || 0, lineup, sub: Math.round(sub * 100), svs, rientro: rientro || undefined, giocata });
+        fm: fm == null ? null : round2(fm), fm5: fm5 == null ? null : round2(fm5), pv, mv: round2(mvs), rig: penRank[p.id] || 0, lineup, sub: Math.round(sub * 100), svs, rientro: rientro || undefined, giocata, nota });
     }
   }
 
@@ -283,6 +302,7 @@ async function main() {
   if (fullRun) meta.fullAt = NOW.toISOString();
   Object.assign(meta, { season, events, squads, matches, lineups, round });
   await writeJSON('cache/meta.json', meta);
+  console.log(`Notizie applicate: ${newsUsed}`);
   console.log(`Fatto: ${out.length} giocatori, ${matches.length} partite (giornata ${round}), ${used} richieste.`);
 }
 

@@ -376,8 +376,9 @@ function evalLu(lu,rules,oppT,world){const t=simTeam(lu,rules,N,rng(42),world);c
  for(let i=0;i<N;i++){const a=goals(t[i],rules);r.g+=a;if(oppT){const b=goals(oppT[i],rules);if(a>b)r.w++;else if(a===b)r.d++;else r.l++}}
  r.g/=N;r.w/=N;r.d/=N;r.l/=N;r.score=oppT?3*r.w+r.d:r.mu;return r}
 function analyze(lg,me,opp){
- CTX=lg;CAL=calib(lg);const rules=lg.rules,mods=modsOf(rules),mantra=isMantra(rules),world=makeWorld(N);let oppBest=null,oppT=null;
- if(opp){let best=-1;for(const m of mods){const lu=lineup(opp,m,rules);if(!lu)continue;const mu=mean(simTeam(lu,rules,800,rng(7),world));if(mu>best){best=mu;oppBest=lu}}
+ CTX=lg;CAL=calib(lg);const rules=lg.rules,mods=modsOf(rules),mantra=isMantra(rules),world=makeWorld(N);let oppBest=null,oppT=null;const fixed=opp?oppFixed(lg,opp):null;
+ if(fixed){oppBest=fixed;oppT=simTeam(fixed,rules,N,rng(99),world)}
+ else if(opp){let best=-1;for(const m of mods){const lu=lineup(opp,m,rules);if(!lu)continue;const mu=mean(simTeam(lu,rules,800,rng(7),world));if(mu>best){best=mu;oppBest=lu}}
   if(oppBest)oppT=simTeam(oppBest,rules,N,rng(99),world)}
  const res=[];for(const m of mods){const lu=lineup(me,m,rules);if(lu)res.push(evalLu(lu,rules,oppT,world))}
  res.sort((a,b)=>b.score-a.score);
@@ -388,6 +389,13 @@ function analyze(lg,me,opp){
    const r=evalLu(lu,rules,oppT,world);if(r.score>top.score+1e-9)top=r}});}
  return {res,top,oppT,world,opp:oppBest,oppMu:oppT?mean(oppT):null,oppG:oppT?Array.from(oppT).reduce((s,x)=>s+goals(x,rules),0)/N:null};
 }
+/* Formazione vera dell'avversario, inserita a mano per la giornata (se no la prevedo io) */
+function oppXIOf(lg,opp,d){const players=opp.players,xi=d.xi.map(id=>players.find(p=>p.id===id));if(xi.length!==11||xi.some(x=>!x))return null;
+ if(xi.filter(p=>p.r==='P').length!==1)return null;const mantra=isMantra(lg.rules);
+ const mod=mantra?d.mod:['D','C','A'].map(r=>xi.filter(p=>p.r===r).length).join('-');if(!mod||(mantra&&!MANTRA[mod]))return null;
+ const base=lineup({players:xi},mod,lg.rules);if(!base||base.xi.length!==11)return null;
+ const bench=(d.bench||[]).map(id=>players.find(p=>p.id===id)).filter(p=>p&&!d.xi.includes(p.id));return {...base,bench,real:true}}
+function oppFixed(lg,opp){const d=lg.oppXI&&lg.oppXI[lg.g];if(!d||d.opp!==opp.id)return null;return oppXIOf(lg,opp,d)}
 function customLu(lg,me){const c=lg.custom;if(!S.pro||!c||c.g!==lg.g||!c.mod)return null;
  const xi=c.xi.map(id=>me.players.find(p=>p.id===id));if(xi.length!==11||xi.some(x=>!x))return null;
  const base=lineup({players:me.players},c.mod,lg.rules);if(!base)return null;
@@ -538,7 +546,7 @@ function vForm(){
  const head=`<div class="card"><div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><div class="stepper"><button class="btn-s" data-act="gStep" data-d="-1" aria-label="Giornata precedente">‹</button><span class="num">${lg.g}ª</span><button class="btn-s" data-act="gStep" data-d="1" aria-label="Giornata successiva">›</button></div><span class="mute small right">giornata${lg.rules.first>1?`<br>${lg.g+lg.rules.first-1}ª di Serie A`:''}</span></div>
 <button class="it" data-act="oppSheet" style="display:flex;width:100%;background:none;color:inherit;padding:12px 0 0;min-height:48px;justify-content:flex-start;gap:10px;font-weight:500"><span class="grow" style="text-align:left">${opp?'Giochi contro <b>'+esc(opp.name)+'</b>':'<b>Contro chi giochi?</b> Tocca per scegliere'}</span><span style="color:var(--acc2);font-weight:700">Cambia</span></button></div>`;
  if(!me)return head+`<div class="card empty"><h3>Scegli la tua squadra</h3><p class="mute">In Squadre tocca la tua e poi «È la mia squadra».</p><button class="btn btn-p" data-act="tab" data-t="teams">Vai alle squadre</button></div>`;
- const key=JSON.stringify([lg.rules,me.players,opp&&opp.players,lg.g,(lg.matches||{})[saG(lg)]]);
+ const key=JSON.stringify([lg.rules,me.players,opp&&opp.players,lg.g,(lg.matches||{})[saG(lg)],lg.oppXI&&lg.oppXI[lg.g]]);
  if(!ui.cache||ui.cache.key!==key)ui.cache={key,a:analyze(lg,me,opp&&opp.players.length?opp:null)};
  const a=ui.cache.a,rec=a.top;
  if(!rec)return head+`<div class="card empty"><h3>La rosa non basta ancora</h3><p class="mute">Servono almeno 1 portiere, 3 difensori, 3 centrocampisti e 1 attaccante, secondo i moduli scelti.</p><button class="btn btn-p" data-act="openMine">Completa la rosa</button></div>`;
@@ -554,6 +562,7 @@ function vForm(){
  if(dl&&!started){lg.sent=lg.sent||{};const ids=cur.lu.xi.map(p=>p.id),old=lg.sent[lg.g];
   if(!old||old.mod!==cur.lu.mod||old.xi.join()!==ids.join()||old.bench.join()!==cur.lu.bench.map(p=>p.id).join()){lg.sent[lg.g]={mod:cur.lu.mod,xi:ids,bench:cur.lu.bench.map(p=>p.id),at:now};save()}}
  const dlTxt=dl?new Date(dl).toLocaleString('it-IT',{weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'}):'';
+ const oppBtn=hasOpp?`<button class="btn btn-s btn-w" style="margin-top:10px" data-act="oppXISheet">${a.opp&&a.opp.real?'Formazione di '+esc(opp.name)+': inserita da te · Modifica':'Inserisci la formazione vera di '+esc(opp.name)}</button>`:'';
  let liveCard='';
  if(started&&hasOpp&&a.opp){const g=saG(lg),me0=liveScore(cur.lu,lg.rules,g),op0=liveScore(a.opp,lg.rules,g),R0=lg.rules,G=t=>goals(t,R0);
   const n=me0.pending.length,names=me0.pending.map(p=>p.n);const join=a=>a.length>1?a.slice(0,-1).join(', ')+' e '+a[a.length-1]:a[0];
@@ -565,7 +574,7 @@ function vForm(){
    txt=kw===0?`Se tutti prendono 6, <b>stai già vincendo</b> ${G(me0.tot)}–${G(op0.tot)}. A ${esc(who)} basta non combinare guai.`
     :kw>=25?`Servirebbe un miracolo: anche con 25 gol di ${esc(who)} non basta.`
     :`Per vincere, <b>${esc(who)}</b> ${n===1?'deve':'devono'} fare <b>${kw} gol</b>${n>1?' in totale':''}${each(kw)}.${kd>0&&kd<kw?` Per pareggiare ne bastano ${kd}.`:''}`}
-  liveCard=`<div class="card" style="border-color:var(--acc)"><h3>Che cosa serve</h3><div class="vs" style="margin:8px 0"><div><div class="small mute">${esc(me.name)}</div><div class="num">${fmt(me0.tot)}</div><div class="small mute">${n?n+' da giocare':'finito'}</div></div><div class="mute">vs</div><div><div class="small mute">${esc(opp.name)}</div><div class="num">${fmt(op0.tot)}</div><div class="small mute">${op0.pending.length?op0.pending.length+' da giocare':'finito'}</div></div></div><p style="margin:0">${txt}</p><p class="small mute" style="margin:8px 0 0">Per gioco: chi deve ancora giocare conta 6 senza bonus. Per chi ha giocato uso i voti veri se li hai inseriti, altrimenti quelli stimati. La formazione dell'avversario è quella che prevedo io.</p></div>`}
+  liveCard=`<div class="card" style="border-color:var(--acc)"><h3>Che cosa serve</h3><div class="vs" style="margin:8px 0"><div><div class="small mute">${esc(me.name)}</div><div class="num">${fmt(me0.tot)}</div><div class="small mute">${n?n+' da giocare':'finito'}</div></div><div class="mute">vs</div><div><div class="small mute">${esc(opp.name)}</div><div class="num">${fmt(op0.tot)}</div><div class="small mute">${op0.pending.length?op0.pending.length+' da giocare':'finito'}</div></div></div><p style="margin:0">${txt}</p><p class="small mute" style="margin:8px 0 0">Per gioco: chi deve ancora giocare conta 6 senza bonus. Per chi ha giocato uso i voti veri se li hai inseriti, altrimenti quelli stimati. ${a.opp&&a.opp.real?'La formazione dell\'avversario è quella che hai inserito tu.':'La formazione dell\'avversario è quella che prevedo io: se la conosci, inseriscila.'}</p>${oppBtn}</div>`}
  const accNote=!locked&&S.data&&S.data.predAcc&&S.data.round===saG(lg)?`<p class="small mute" style="margin:0 2px 12px">Le formazioni probabili finora sono state giuste al ${pct(S.data.predAcc)} e l'app ne tiene conto. Se sai qualcosa in più (conferenze stampa, allenamenti), segna il giocatore In dubbio o Out.</p>`:'';
  const lockNote=locked?`<div class="lock" style="background:#1c2410;margin:0 0 12px"><span class="grow"><b>Formazione consegnata.</b> La giornata è iniziata ${esc(dlTxt)}: questa è quella che ti consigliavo prima del calcio d'inizio e non cambia più. Per ogni giocatore vedi com'è andata.</span></div>`
   :started?`<div class="lock" style="margin:0 0 12px"><span class="grow">La giornata è iniziata ${esc(dlTxt)} e non avevo salvato la formazione di prima: questa è ricalcolata con quello che è già successo. Dalla prossima giornata la salvo da solo.</span></div>`:'';
@@ -575,7 +584,7 @@ function vForm(){
  const result=hasOpp?`<div class="card"><div class="vs"><div><div class="small mute">${esc(me.name)}</div><div class="num">${fmt(cur.mu)}</div><div class="small mute">${fmt(cur.g)} gol attesi</div></div><div class="mute">vs</div><div><div class="small mute">${esc(opp.name)}</div><div class="num">${fmt(a.oppMu)}</div><div class="small mute">${fmt(a.oppG)} gol attesi</div></div></div>
 <div style="display:flex;align-items:flex-end;gap:12px;margin:14px 0 8px"><div class="big" style="${cur.w<.34?'color:var(--lose)':''}">${pct(cur.w)}</div><div class="mute" style="padding-bottom:8px">probabilità di vittoria<br>${locked?'adesso, con quello che è già successo':cl?'con la tua formazione':'con il '+cur.lu.mod+' consigliato'}</div></div>
 <div class="bar"><i style="width:${cur.w*100}%;background:var(--win)"></i><i style="width:${cur.d*100}%;background:var(--draw)"></i><i style="width:${cur.l*100}%;background:var(--lose)"></i></div>
-<div class="legend"><span>Vinci ${pct(cur.w)}</span><span>Pari ${pct(cur.d)}</span><span>Perdi ${pct(cur.l)}</span></div>
+<div class="legend"><span>Vinci ${pct(cur.w)}</span><span>Pari ${pct(cur.d)}</span><span>Perdi ${pct(cur.l)}</span></div>${started?'':oppBtn}
 ${!locked&&!cl&&rec.lu.swap?`<p class="small mute" style="margin:10px 0 0">Rispetto al ${rec.lu.mod} base, conviene <b style="color:var(--ink)">${esc(rec.lu.swap[1].n)}</b> al posto di ${esc(rec.lu.swap[0].n)}${/\.$/.test(rec.lu.swap[0].n)?'':'.'}</p>`:''}${cl?`<div class="lock" style="background:#1c2410"><span class="grow">La consigliata (${rec.lu.mod}) vince il ${pct(rec.w)}</span><button class="btn btn-s" data-act="resetCustom">Usala</button></div>`:''}</div>`
  :`<div class="card"><p style="margin:0"><b>Punteggio atteso ${fmt(cur.mu)}</b> <span class="mute">· ${fmt(cur.g)} gol</span></p><p class="small mute">${opp?'Inserisci la rosa di '+esc(opp.name)+' per vedere la probabilità di vittoria.':'Scegli l\'avversario per vedere la probabilità di vittoria.'}</p>${opp?`<button class="btn btn-s" data-act="team" data-id="${opp.id}" data-go="1">Inserisci la rosa avversaria</button>`:''}</div>`;
  const bench=`<div class="card"><h3>Panchina, in ordine</h3><div class="list">${cur.lu.bench.map(p=>`<button class="it" data-act="player" data-team="${me.id}" data-id="${p.id}"><span class="dot r${p.r}">${p.r}</span><span class="grow">${esc(p.n)}${clubTag(p)}</span><span class="small mute right">${info(p)}</span></button>`).join('')||'<p class="mute small">Nessuno</p>'}</div></div>`;
@@ -624,6 +633,14 @@ function renderSheet(){
 <button class="btn btn-p btn-w" style="margin-top:12px" data-act="copyCode">Copia il codice</button><button class="btn btn-g btn-w" data-act="closeSheet">Chiudi</button>`);
  if(s.kind==='recv')return sheet(`<h2>Ricevi un codice</h2><p class="mute">Aggiorno le rose delle squadre con lo stesso nome e aggiungo quelle nuove. Titolari e fantamedie che hai già impostato restano.</p><textarea id="rCode" placeholder="FF1.…" style="min-height:100px"></textarea><button class="btn btn-p btn-w" style="margin-top:10px" data-act="recv">Aggiorna le rose</button><button class="btn btn-g btn-w" data-act="closeSheet">Annulla</button>`);
  const lg=ui.wiz?ui.wiz.lg:L();
+ if(s.kind==='oppXI'){const opp=teamById(lg,oppId(lg));if(!opp)return sheet('<p>Prima scegli l\'avversario.</p>');const d=s.d,mantra=isMantra(lg.rules);
+  const nP=d.xi.filter(id=>(opp.players.find(p=>p.id===id)||{}).r==='P').length;
+  const st=id=>d.xi.includes(id)?'T':d.bench.includes(id)?'B':'';
+  return sheet(`<h2>Formazione di ${esc(opp.name)}</h2><p class="mute small">${lg.g}ª giornata. Parto da quella che prevedo io: cambia chi gioca e chi va in panchina, come l'ha schierata davvero. La panchina segue l'ordine in cui la tocchi; tocca di nuovo per togliere.</p>
+${mantra?`<label class="f" for="oxMod">Modulo</label><select id="oxMod" data-oxmod="1" style="min-height:44px">${modsOf(lg.rules).concat(Object.keys(MANTRA).filter(m=>!modsOf(lg.rules).includes(m))).map(m=>`<option ${m===d.mod?'selected':''}>${m}</option>`).join('')}</select>`:''}
+<p style="margin:10px 0"><b style="${d.xi.length===11&&nP===1?'':'color:var(--lose)'}">Titolari ${d.xi.length}/11</b>${nP!==1&&d.xi.length?' · serve 1 portiere':''} · <span class="mute">panchina ${d.bench.length}</span>${!mantra&&d.xi.length===11?' · <span class="mute">'+['D','C','A'].map(r=>d.xi.filter(id=>(opp.players.find(p=>p.id===id)||{}).r===r).length).join('-')+'</span>':''}</p>
+${R.map(r=>opp.players.filter(p=>p.r===r).map(p=>{const x=st(p.id),bi=d.bench.indexOf(p.id);return `<div class="trow"><span class="dot r${r}" style="width:28px;height:28px">${r}</span><span class="grow" style="font-weight:600">${esc(p.n)}${p.club?`<br><span class="small mute" style="font-weight:500">${(()=>{const m=saMatch(p);return m?mFmt(m,ab3):esc(clubS(p.club))})()}</span>`:''}</span><button class="chip ${x==='T'?'on':''}" data-act="oxSet" data-id="${p.id}" data-s="T">Titolare</button><button class="chip ${x==='B'?'on':''}" data-act="oxSet" data-id="${p.id}" data-s="B">${x==='B'?'Panchina '+(bi+1):'Panchina'}</button></div>`}).join('')).join('')}
+<button class="btn btn-p btn-w" style="margin-top:12px" data-act="oxSave">Usa questa formazione</button>${lg.oppXI&&lg.oppXI[lg.g]?'<button class="btn btn-s btn-w" style="margin-top:8px" data-act="oxClear">Torna a quella prevista</button>':''}<button class="btn btn-g btn-w" data-act="closeSheet">Annulla</button>`)}
  if(s.kind==='votes'){const g=s.g||saG(lg),me=teamById(lg,lg.my),cal=calib(lg);if(!me)return sheet('<p>Prima scegli la tua squadra.</p>');
   return sheet(`<h2>Voti veri</h2><div class="stepper" style="margin:8px 0"><button class="btn-s" data-act="vG" data-d="-1" aria-label="Giornata precedente">‹</button><span class="num" style="font-size:22px;min-width:160px">${g}ª di Serie A</span><button class="btn-s" data-act="vG" data-d="1" aria-label="Giornata successiva">›</button></div>
 <p class="mute small">Scrivi il fantavoto (voto + bonus e malus) e, se vuoi, il voto puro. Lascia vuoto chi non ha preso voto. Servono a migliorare i prossimi consigli, non a fare i conti della lega.</p>
@@ -738,6 +755,15 @@ const A={
    const c=(f[9]||'').toUpperCase()[0];p.casa=c==='C'?true:c==='T'?false:null;const a=(f[10]||'M').toUpperCase()[0];p.avv=AVV[a]?a:'M';if(f[11])p.club=f[11];const al=(f[12]||'-').toUpperCase()[0];p.all=ALL[al]?al:'-';ok++});
   ui.sheet=null;commit();toast(ok?ok+' giocatori aggiornati'+(miss.length?', non trovati: '+miss.slice(0,3).join(', ')+(miss.length>3?'…':''):''):'Nessuna riga riconosciuta')},
  oppSheet:()=>{ui.sheet={kind:'opp'};renderSheet()},
+ oppXISheet:()=>{const lg=L(),opp=teamById(lg,oppId(lg));if(!opp)return;const sv=lg.oppXI&&lg.oppXI[lg.g]&&lg.oppXI[lg.g].opp===opp.id?lg.oppXI[lg.g]:null;const pr=ui.cache&&ui.cache.a&&ui.cache.a.opp;
+  const d=sv?{mod:sv.mod,xi:sv.xi.slice(),bench:(sv.bench||[]).slice()}:pr?{mod:pr.mod,xi:pr.xi.map(p=>p.id),bench:pr.bench.map(p=>p.id)}:{mod:modsOf(lg.rules)[0],xi:[],bench:[]};
+  ui.sheet={kind:'oppXI',d};renderSheet()},
+ oxSet:d=>{const x=ui.sheet.d,id=d.id;const had=d.s==='T'?x.xi.includes(id):x.bench.includes(id);x.xi=x.xi.filter(i=>i!==id);x.bench=x.bench.filter(i=>i!==id);
+  if(!had){if(d.s==='T'){if(x.xi.length>=11){toast('Hai già 11 titolari: togline uno');x.bench.push(id)}else x.xi.push(id)}else x.bench.push(id)}renderSheet()},
+ oxSave:()=>{const lg=L(),opp=teamById(lg,oppId(lg)),x=ui.sheet.d;if(!opp)return;const dd={opp:opp.id,mod:x.mod,xi:x.xi.slice(),bench:x.bench.slice()};
+  if(!oppXIOf(lg,opp,dd))return toast(x.xi.length!==11?'Servono 11 titolari':isMantra(lg.rules)?'Questi titolari non stanno nel '+x.mod+': cambia modulo':'Serve un portiere tra i titolari');
+  lg.oppXI=lg.oppXI||{};lg.oppXI[lg.g]=dd;ui.sheet=null;ui.cache=null;commit();toast('Uso la formazione vera di '+opp.name)},
+ oxClear:()=>{const lg=L();if(lg.oppXI)delete lg.oppXI[lg.g];ui.sheet=null;ui.cache=null;commit();toast('Torno alla formazione prevista')},
  calDay:d=>{ui.sheet={kind:'opp',g:+d.g};renderSheet()},
  setOpp:d=>{const lg=L(),g=+d.g;lg.ovr=lg.ovr||{};const o=(lg.order||[]).filter(id=>teamById(lg,id));
   if(o.length&&o[(g-1)%o.length]===d.id)delete lg.ovr[g];else lg.ovr[g]=d.id;ui.sheet=null;commit()},
@@ -822,6 +848,7 @@ document.addEventListener('change',e=>{
   const v=parseFloat(String(t.value).replace(',','.'));CTX=lg;CAL=null;if(x.pred==null)x.pred=Math.round(fmRaw(p)*100)/100;
   if(isNaN(v)){delete x[d.vote];if(x.fv==null&&x.v==null)delete p.votes[g]}else x[d.vote]=Math.max(-5,Math.min(30,v));
   ui.cache=null;save();render();return}
+ if(d.oxmod&&ui.sheet&&ui.sheet.d){ui.sheet.d.mod=t.value;renderSheet();return}
  if(d.calg){const lg=L(),g=+d.calg;lg.ovr=lg.ovr||{};const o=(lg.order||[]).filter(id=>teamById(lg,id));const def=o.length?o[(g-1)%o.length]:'';
   if(t.value===def||(!t.value&&!def))delete lg.ovr[g];else lg.ovr[g]=t.value||null;ui.cache=null;save();render();return}
  if(d.durl){S.dataUrl=t.value.trim();save();return}

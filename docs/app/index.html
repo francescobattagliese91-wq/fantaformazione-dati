@@ -163,7 +163,10 @@ if(!Array.isArray(S.extra))S.extra=[];
 const DATA_URL='https://francescobattagliese91-wq.github.io/fantaformazione-dati/data.json';
 if(!S.dataUrl)S.dataUrl=DATA_URL;
 S.leagues.forEach(l=>{l.rules.first??=1;l.rules.mode??='classic';l.rules.mmods??=['3-4-3','3-4-1-2','3-4-2-1','3-5-2','3-5-1-1','4-3-3','4-3-1-2','4-4-2','4-1-4-1','4-4-1-1','4-2-3-1'];l.teams.forEach(t=>t.players.forEach(p=>{if(p.st==='R'){p.st='T';p.tit=20}p.tit??=90;p.pv??=10;p.rig??=0;p.piaz??='-';p.avv??='M';if(p.fm5===undefined)p.fm5=null;if(p.casa===undefined)p.casa=null;p.all??='-';p.club??=''}));l.matches??={}});
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+let saveWarned=false;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));if(localStorage.getItem(KEY)===null)throw 0}catch(e){if(!saveWarned){saveWarned=true;setTimeout(()=>toast('Attenzione: il telefono non mi lascia salvare. Sei in navigazione privata o in un browser dentro un\'altra app?'),300)}}};
+const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent),STANDALONE=!!(navigator.standalone||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches));
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 const ui={unlocked:false,pin:'',view:'home',tab:'form',wiz:null,team:null,cache:null,sheet:null,q:'',pick:null,confirm:null};
 const L=()=>S.leagues.find(l=>l.id===S.active);
 const teamById=(lg,id)=>lg&&lg.teams.find(t=>t.id===id);
@@ -672,7 +675,7 @@ let lastSheet=null;
 function sheet(html){const k=ui.sheet&&(ui.sheet.kind+(ui.sheet.id||''));const anim=k!==lastSheet;lastSheet=k;$('#sheet').innerHTML=`<div class="sheetbg" data-act="closeSheet"><div class="sheet${anim?' anim':''}">${html}</div></div>`}
 function renderSheet(){
  CTX=ui.wiz?ui.wiz.lg:L();CAL=calib(CTX);const s=ui.sheet;if(!s){lastSheet=null;return $('#sheet').innerHTML=''}
- if(s.kind==='settings')return sheet(`<h2>Impostazioni</h2>
+ if(s.kind==='settings')return sheet(`<h2>Impostazioni</h2>${IOS&&!STANDALONE?'<div class="lock" style="margin:10px 0"><span class="grow"><b>Stai usando l\'app dal browser.</b> Su iPhone i dati del browser e quelli dell\'icona sono separati e il browser può cancellarli. Tocca Condividi → «Aggiungi alla schermata Home», apri l\'app dall\'icona e ripristina lì il backup.</span></div>':''}
 <div class="card" style="margin-top:12px"><div style="display:flex;align-items:center;gap:10px"><div class="grow"><b>Versione Pro</b><div class="small mute">Niente pubblicità, formazione modificabile.</div></div><button class="chip ${S.pro?'on':''}" data-act="togPro">${S.pro?'Attiva':'Prova'}</button></div><p class="small mute" style="margin-bottom:0">In questa anteprima Pro si attiva gratis per provarla. Nell'app sugli store sarà un acquisto.</p></div>
 <div class="card"><b>Dati automatici</b><div class="small mute">${S.data&&S.data.updated?'Aggiornati il '+new Date(S.data.updated).toLocaleString('it-IT',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' · '+S.data.round+'ª di Serie A · '+S.data.players.length+' giocatori':'Ancora nessun dato scaricato.'}</div>
 <div class="grid2" style="margin-top:10px"><button class="btn btn-p" data-act="dataNow">Aggiorna ora</button><label class="btn btn-s" for="dFile" style="cursor:pointer">Carica un file<input id="dFile" type="file" accept=".json,application/json" style="display:none"></label></div>
@@ -942,6 +945,7 @@ function relinkAll(){try{if(S.data&&S.data.players){let n=0;S.leagues.forEach(lg
 relinkAll();
 if(S.dataUrl&&(!S.data||Date.now()-new Date(S.data.updated)>600000))fetchData(false);
 render();
+try{if(IOS&&!STANDALONE&&!sessionStorage.getItem(KEY+'_hs')){sessionStorage.setItem(KEY+'_hs','1');setTimeout(()=>toast('Su iPhone aprila dall\'icona sulla schermata Home: dal browser i dati possono sparire'),800)}}catch(e){}
 }
 </script>
 </body></html>

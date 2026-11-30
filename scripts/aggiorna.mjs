@@ -267,7 +267,7 @@ async function main() {
       if (myEv && hist.done.includes(myEv.id)) {
         const row = hist.rows.find(x => x.pid === p.id && x.ev === myEv.id);
         lineup = 'giocata';
-        if (row) { tit = 99; sub = 0; st = 'T'; giocata = { min: row.min, voto: row.rating ? round2(votoDaRating(row.rating)) : null, g: row.g, a: row.a, y: row.y, r: row.r }; }
+        if (row) { tit = 99; sub = 0; st = 'T'; giocata = { min: row.min, voto: row.rating ? round2(votoDaRating(row.rating)) : null, g: row.g, a: row.a, y: row.y, r: row.r, c: gk ? row.conc : undefined }; }
         else { tit = 0; sub = 0; st = 'X'; giocata = { min: 0 }; }
       }
       const sn = surname(p);

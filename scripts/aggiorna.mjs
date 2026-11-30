@@ -1,4 +1,4 @@
-// FantaFormazione — aggiornamento automatico dei dati di Serie A.
+// Mister Algoritmo — aggiornamento automatico dei dati di Serie A.
 // Gira su GitHub Actions e legge da BSD (Bzzoiro Sports Data, calcio gratuito).
 // Scrive docs/data.json, il file che l'app scarica. Tiene in cache/ quello che non serve riscaricare.
 // Licenza BSD: si pubblicano solo valori calcolati (stime), non i dati grezzi.
@@ -248,7 +248,7 @@ async function main() {
   }
 
   const data = { v: 1, updated: NOW.toISOString(), season, round,
-    note: 'Valori stimati da FantaFormazione su dati BSD. Voti e fantamedie sono stime, non i voti ufficiali dei giornali.',
+    note: 'Valori stimati da Mister Algoritmo su dati BSD. Voti e fantamedie sono stime, non i voti ufficiali dei giornali.',
     matches, players: out };
   await writeJSON('docs/data.json', data);
   if (fullRun) meta.fullAt = NOW.toISOString();

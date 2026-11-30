@@ -1,4 +1,4 @@
-# FantaFormazione – dati automatici
+# Mister Algoritmo – dati automatici
 
 Ogni mattina GitHub scarica i dati di Serie A da BSD – Bzzoiro Sports Data (calcio gratuito), calcola titolarità, fantamedie stimate, rigoristi, infortuni e gol attesi dalle quote, e pubblica il file `docs/data.json`. L'app scarica quel file. Nei pomeriggi, ogni ora, controlla se sono uscite le formazioni ufficiali delle partite in arrivo.
 

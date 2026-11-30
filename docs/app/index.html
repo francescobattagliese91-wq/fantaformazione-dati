@@ -204,16 +204,18 @@ const clubS=c=>String(c||'').replace(/^(AC|AS|SSC|US|FC|ACF|SS|UC)\s+/i,'').trim
 function bmOf(p){const x=p.giocata;if(!x)return 0;return 3*(x.g||0)+(x.a||0)-.5*(x.y||0)-(x.r||0)-(p.r==='P'?(x.c||0):0)}
 function fvKnown(p,g){const v=(p.votes||{})[g];if(v&&v.fv!=null)return {fv:v.fv,v:v.v??(g===S.data?.round&&p.giocata?v.fv-bmOf(p):v.fv)};const x=p.giocata;if(!x||!(x.min>0))return null;
  const vo=x.voto??6;return {fv:vo+3*(x.g||0)+(x.a||0)-.5*(x.y||0)-(x.r||0)-(p.r==='P'?(x.c||0):0),v:vo}}
-function liveScore(lu,rules,g){const mantra=isMantra(rules);let tot=0,subs=0;const used=new Set(),played=[],pending=[];
- lu.xi.forEach((p,i)=>{const k=fvKnown(p,g);if(k){tot+=k.fv;played.push({r:p.r,v:k.v});return}
-  if(!p.giocata){pending.push(p);tot+=6;played.push({r:p.r,v:6});return}
+function liveScore(lu,rules,g){const mantra=isMantra(rules);let tot=0,real=0,subs=0;const used=new Set(),played=[],pending=[];
+ lu.xi.forEach((p,i)=>{const k=fvKnown(p,g);if(k){tot+=k.fv;real+=k.fv;played.push({r:p.r,v:k.v});return}
+  if(!p.giocata){pending.push(p);tot+=6;played.push({r:p.r,v:6,pend:1});return}
   if(subs>=rules.subs)return;
   for(const b of lu.bench){if(used.has(b.id)||fitOf(b,lu.slots[i],mantra)!==0)continue;const kb=fvKnown(b,g);
-   if(kb){used.add(b.id);subs++;tot+=kb.fv;played.push({r:b.r,v:kb.v});return}
-   if(!b.giocata&&pOf(b)>0){used.add(b.id);subs++;pending.push(b);tot+=6;played.push({r:b.r,v:6});return}}});
- if(rules.mod&&!mantra){const ds=played.filter(q=>q.r==='D').map(q=>q.v).sort((a,b)=>b-a);const gk=played.find(q=>q.r==='P');
-  if(gk&&ds.length>=rules.minDef){const avg=(gk.v+ds[0]+ds[1]+ds[2])/4;let bonus=0;for(const [t,b] of rules.th)if(avg>=t)bonus=Math.max(bonus,b);tot+=bonus}}
- return {tot,pending}}
+   if(kb){used.add(b.id);subs++;tot+=kb.fv;real+=kb.fv;played.push({r:b.r,v:kb.v});return}
+   if(!b.giocata&&pOf(b)>0){used.add(b.id);subs++;pending.push(b);tot+=6;played.push({r:b.r,v:6,pend:1});return}}});
+ let modDone=true;
+ if(rules.mod&&!mantra){const ds=played.filter(q=>q.r==='D').sort((a,b)=>b.v-a.v);const gk=played.find(q=>q.r==='P');
+  if(gk&&ds.length>=rules.minDef){const avg=(gk.v+ds[0].v+ds[1].v+ds[2].v)/4;let bonus=0;for(const [t,b] of rules.th)if(avg>=t)bonus=Math.max(bonus,b);tot+=bonus;
+   modDone=!gk.pend&&!ds.some(q=>q.pend);if(modDone)real+=bonus}}
+ return {tot,real,pending,modDone}}
 function deadlineOf(lg){if(!S.data||!S.data.matches||!S.data.matches.length||S.data.round!==saG(lg))return null;return Math.min(...S.data.matches.map(m=>new Date(m.date).getTime()).filter(x=>!isNaN(x)))||null}
 function saMatch(p){if(!p.club||!S.data||!CTX||S.data.round!==saG(CTX))return null;const k=norm(clubS(p.club));
  const m=(S.data.matches||[]).find(m=>norm(clubS(m.h))===k||norm(clubS(m.a))===k);return m?{h:clubS(m.h),a:clubS(m.a),home:norm(clubS(m.h))===k}:null}
@@ -577,7 +579,7 @@ function vForm(){
    txt=kw===0?`Se tutti prendono 6, <b>stai già vincendo</b> ${G(me0.tot)}–${G(op0.tot)}. A ${esc(who)} basta non combinare guai.`
     :kw>=25?`Servirebbe un miracolo: anche con 25 gol di ${esc(who)} non basta.`
     :`Per vincere, <b>${esc(who)}</b> ${n===1?'deve':'devono'} fare <b>${kw} gol</b>${n>1?' in totale':''}${each(kw)}.${kd>0&&kd<kw?` Per pareggiare ne bastano ${kd}.`:''}`}
-  liveCard=`<div class="card" style="border-color:var(--acc)"><h3>Che cosa serve</h3><div class="vs" style="margin:8px 0"><div><div class="small mute">${esc(me.name)}</div><div class="num">${fmt(me0.tot)}</div><div class="small mute">${n?n+' da giocare':'finito'}</div></div><div class="mute">vs</div><div><div class="small mute">${esc(opp.name)}</div><div class="num">${fmt(op0.tot)}</div><div class="small mute">${op0.pending.length?op0.pending.length+' da giocare':'finito'}</div></div></div><p style="margin:0">${txt}</p><p class="small mute" style="margin:8px 0 0">Per gioco: chi deve ancora giocare conta 6 senza bonus. Per chi ha giocato uso i voti veri se li hai inseriti, altrimenti quelli stimati. ${a.opp&&a.opp.real?'La formazione dell\'avversario è quella che hai inserito tu.':'La formazione dell\'avversario è quella che prevedo io: se la conosci, inseriscila.'}</p>${oppBtn}</div>`}
+  liveCard=`<div class="card" style="border-color:var(--acc)"><h3>Che cosa serve</h3><div class="vs" style="margin:8px 0"><div><div class="small mute">${esc(me.name)}</div><div class="num">${fmt(me0.real)}</div><div class="small mute">${n?n+' da giocare':'finito'}</div></div><div class="mute">vs</div><div><div class="small mute">${esc(opp.name)}</div><div class="num">${fmt(op0.real)}</div><div class="small mute">${op0.pending.length?op0.pending.length+' da giocare':'finito'}</div></div></div><p style="margin:0">${txt}</p><p class="small mute" style="margin:8px 0 0">Il punteggio è quello vero fino a ora: voti inseriti da te o, se mancano, stimati${me0.modDone&&op0.modDone?'':' (il modificatore difesa si aggiunge quando hanno giocato portiere e difensori)'}. Per il conto dei gol, chi deve ancora giocare conta 6 senza bonus. ${a.opp&&a.opp.real?'La formazione dell\'avversario è quella che hai inserito tu.':'La formazione dell\'avversario è quella che prevedo io: se la conosci, inseriscila.'}</p>${oppBtn}</div>`}
  const accNote=!locked&&S.data&&S.data.predAcc&&S.data.round===saG(lg)?`<p class="small mute" style="margin:0 2px 12px">Le formazioni probabili finora sono state giuste al ${pct(S.data.predAcc)} e l'app ne tiene conto. Se sai qualcosa in più (conferenze stampa, allenamenti), segna il giocatore In dubbio o Out.</p>`:'';
  const lockNote=locked?`<div class="lock" style="background:#1c2410;margin:0 0 12px"><span class="grow"><b>Formazione consegnata.</b> La giornata è iniziata ${esc(dlTxt)}: questa è quella che ti consigliavo prima del calcio d'inizio e non cambia più. Per ogni giocatore vedi com'è andata.</span></div>`
   :started?`<div class="lock" style="margin:0 0 12px"><span class="grow">La giornata è iniziata ${esc(dlTxt)} e non avevo salvato la formazione di prima: questa è ricalcolata con quello che è già successo. Dalla prossima giornata la salvo da solo.</span></div>`:'';

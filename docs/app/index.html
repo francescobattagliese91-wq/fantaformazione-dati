@@ -213,7 +213,7 @@ function liveScore(lu,rules,g){const mantra=isMantra(rules);let tot=0,real=0,sub
    if(!b.giocata&&pOf(b)>0){used.add(b.id);subs++;pending.push(b);tot+=6;played.push({r:b.r,v:6,pend:1});return}}});
  let modDone=true,mod=null;
  if(rules.mod&&!mantra){const ds=played.filter(q=>q.r==='D').sort((a,b)=>b.v-a.v);const gk=played.find(q=>q.r==='P');
-  if(gk&&ds.length>=rules.minDef){const avg=(gk.v+ds[0].v+ds[1].v+ds[2].v)/4;let bonus=0;for(const [t,b] of rules.th)if(avg>=t)bonus=Math.max(bonus,b);tot+=bonus;mod=bonus;
+  if(gk&&ds.length>=3&&(rules.modVoto?ds.length:lu.xi.filter(p=>p.r==='D').length)>=rules.minDef){const avg=(gk.v+ds[0].v+ds[1].v+ds[2].v)/4;let bonus=0;for(const [t,b] of rules.th)if(avg>=t)bonus=Math.max(bonus,b);tot+=bonus;mod=bonus;
    modDone=!gk.pend&&!ds.some(q=>q.pend);if(modDone)real+=bonus}}
  return {tot,real,pending,modDone,mod}}
 function deadlineOf(lg){if(!S.data||!S.data.matches||!S.data.matches.length||S.data.round!==saG(lg))return null;return Math.min(...S.data.matches.map(m=>new Date(m.date).getTime()).filter(x=>!isNaN(x)))||null}
@@ -353,7 +353,7 @@ function simTeam(Lu,rules,N,rand,world){
  const g0=S.data&&S.data.round;
  const pre=x=>{const c=ctxOf(x),w=world.get(c),mv=mvU(x),B=fmU(x)-mv,k=g0?fvKnown(x,g0):null;
   return {r:x.r,p:k?1:pOf(x),fixed:k,mv,w,sh:x.r==='P'?0:Math.min(.8,Math.max(0,B+.15)/(3*w.lf)),extra:x.r==='P'?B+w.la:Math.min(0,B+.15)}};
- const xi=Lu.xi.map(pre),bench=Lu.bench.map(pre);
+ const xi=Lu.xi.map(pre),bench=Lu.bench.map(pre),xiD=Lu.xi.filter(p=>p.r==='D').length;
  /* per ogni casella: panchinari che possono entrare (in ordine di panchina), prima i pari ruolo poi i fuori ruolo con malus */
  const cand=Lu.slots.map(slot=>{const ok=[],adapt=[];Lu.bench.forEach((b,j)=>{const f=fitOf(b,slot,mantra,Lu.mod);if(f===0)ok.push(j);else if(f===1)adapt.push(j)});return ok.concat(adapt.map(j=>-1-j))});
  const out=new Float64Array(N),bp=new Uint8Array(bench.length),used=new Uint8Array(bench.length);
@@ -369,7 +369,7 @@ function simTeam(Lu,rules,N,rand,world){
   for(const pass of [0,1])for(const i of missing){if(subs>=rules.subs||missing.done&&missing.done[i])continue;
    for(const c of cand[i]){const adapt=c<0,j=adapt?-1-c:c;if(adapt!==!!pass)continue;if(!bp[j]||used[j])continue;used[j]=1;subs++;play(bench[j],adapt?1:0);(missing.done||(missing.done={}))[i]=1;break}}
   if(rules.mod&&!mantra){const ds=played.filter(q=>q.r==='D').map(q=>q.v).sort((a,b)=>b-a);const gk=played.find(q=>q.r==='P');
-   if(gk&&ds.length>=rules.minDef){const avg=(gk.v+ds[0]+ds[1]+ds[2])/4;let bonus=0;for(const [t,b] of rules.th)if(avg>=t)bonus=Math.max(bonus,b);tot+=bonus}}
+   if(gk&&ds.length>=3&&(rules.modVoto?ds.length:xiD)>=rules.minDef){const avg=(gk.v+ds[0]+ds[1]+ds[2])/4;let bonus=0;for(const [t,b] of rules.th)if(avg>=t)bonus=Math.max(bonus,b);tot+=bonus}}
   out[s]=tot;
  }
  return out;
@@ -517,7 +517,7 @@ ${q('fascia','Ogni quanti punti in più arriva un altro gol?',[[4,'4'],[5,'5'],[
 ${q('subs','Quante sostituzioni dalla panchina?',[[3,'3'],[5,'5'],[11,'Tutte']],'')}
 ${q('first','La 1ª giornata della lega è quale giornata di Serie A?',[[1,'1ª'],[2,'2ª'],[3,'3ª']],'')}
 ${mt?'<div class="q"><h3>Modificatore difesa</h3><p class="small mute">Nel Mantra i modificatori del Classic non si usano. Il D-Factor non è ancora gestito.</p></div>':`<div class="q"><h3>C'è il modificatore difesa?</h3><div class="chips"><button class="chip ${r.mod?'on':''}" data-act="rMod" data-v="1">Sì</button><button class="chip ${r.mod?'':'on'}" data-act="rMod" data-v="0">No</button></div>
-${r.mod?`<p class="small mute">Media voto, senza bonus, di portiere e 3 migliori difensori.</p><h3 style="margin-top:10px">Vale con almeno quanti difensori?</h3><div class="chips">${[3,4].map(v=>`<button class="chip ${r.minDef===v?'on':''}" data-act="rSet" data-k="minDef" data-v="${v}">${v} difensori</button>`).join('')}</div>
+${r.mod?`<p class="small mute">Media voto, senza bonus, di portiere e 3 migliori difensori.</p><h3 style="margin-top:10px">Vale con almeno quanti difensori?</h3><div class="chips">${[3,4].map(v=>`<button class="chip ${r.minDef===v?'on':''}" data-act="rSet" data-k="minDef" data-v="${v}">${v} difensori</button>`).join('')}</div><h3 style="margin-top:10px">I difensori contano se…</h3><div class="chips"><button class="chip ${r.modVoto?'':'on'}" data-act="rSet" data-k="modVoto" data-v="0">sono schierati</button><button class="chip ${r.modVoto?'on':''}" data-act="rSet" data-k="modVoto" data-v="1">prendono voto</button></div><p class="small mute">Schierati: basta averli messi in formazione, poi la media usa i 3 migliori voti (ne servono almeno 3 a voto). Prendono voto: chi non gioca e non viene sostituito da un difensore non conta.</p>
 <h3 style="margin-top:14px">Quanto vale?</h3>${r.th.map((t,i)=>`<div class="grid2" style="margin-top:6px"><input aria-label="Media almeno" type="number" step="0.25" data-th="${i}" data-j="0" value="${t[0]}"><input aria-label="Bonus" type="number" step="0.5" data-th="${i}" data-j="1" value="${t[1]}"></div>`).join('')}<p class="small mute">A sinistra la media da raggiungere, a destra i punti di bonus.</p>`:''}</div>
 `}<div class="q" style="margin-bottom:0"><h3>Quali moduli si possono usare?</h3><div class="chips">${(mt?MMODS:MODS).map(m=>`<button class="chip ${(mt?r.mmods:r.mods).includes(m)?'on':''}" data-act="togModule" data-m="${m}">${m}</button>`).join('')}</div></div></div>`;
 }

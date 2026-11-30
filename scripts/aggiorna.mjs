@@ -103,7 +103,7 @@ async function main() {
     squads = {};
     for (const tid of teamIds) {
       const j = await api(`/teams/${tid}/squad/?played_within_days=365`);
-      squads[tid] = (j.players || []).map(p => ({ id: p.id, name: p.name, short: p.short_name, pos: p.position, av: p.availability }));
+      squads[tid] = (j.players || []).map(p => ({ id: p.id, name: p.name, short: p.short_name, pos: p.position, av: p.availability, lp: p.last_played_at || null }));
     }
   }
   const teamName = {};
@@ -218,23 +218,32 @@ async function main() {
       const tRecent = last5.length >= 3 ? mine.filter(x => last5.includes(x.ev) && x.start).length / last5.length : null;
       let tit = 100 * (tRecent == null ? tSeason : .4 * tSeason + .6 * tRecent);
       let st = p.av === 'injured' || p.av === 'suspended' ? 'X' : p.av === 'doubtful' ? 'B' : 'T';
+      // subentri: quanto spesso entra quando non parte titolare, e quanto spesso prende voto quando entra (almeno 25 minuti)
+      const starts = mine.filter(x => x.start).length, subs = mine.filter(x => !x.start);
+      const benchGames = Math.max(0, tg - starts);
+      let sub = clamp((subs.length + 1) / (benchGames + 3), .05, .9);
+      const svs = round2((subs.filter(x => x.min >= 25).length + 1) / (subs.length + 2));
+      // rientro da uno stop lungo: ora disponibile ma senza minuti da più di 3 settimane
+      const lastPlayed = p.lp ? new Date(p.lp) : null;
+      const rientro = st !== 'X' && tSeason >= .3 && (!lastPlayed || hours(lastPlayed, NOW) > 21 * 24);
+      if (rientro) { tit *= .6; sub = Math.min(.9, sub + .2); }
       let lineup = null;
       if (lu) {
         if (lu.out[p.id]) st = lu.out[p.id];
         if (lu.status === 'confirmed') {
           lineup = 'ufficiale';
-          if (lu.start[p.id] != null) { tit = 99; st = 'T'; } else if (lu.bench[p.id]) { tit = 15; st = 'T'; } else { tit = 0; st = 'X'; }
+          if (lu.start[p.id] != null) { tit = 99; st = 'T'; } else if (lu.bench[p.id]) { tit = 0; st = 'T'; } else { tit = 0; sub = 0; st = 'X'; }
         } else if (lu.status === 'predicted') {
           lineup = 'probabile';
           if (lu.start[p.id] != null) tit = Math.max(tit, 55 + 40 * clamp(lu.start[p.id], 0, 1));
-          else if (lu.bench[p.id]) tit = Math.min(tit, 30);
+          else if (lu.bench[p.id]) tit = Math.min(tit, 15);
           else tit = Math.min(tit, 10);
         }
       }
       tit = clamp(Math.round(tit / 5) * 5, lineup === 'ufficiale' ? 0 : 3, lineup === 'ufficiale' ? 99 : 95);
       const sn = surname(p);
       out.push({ id: p.id, n: count[sn.toLowerCase()] > 1 ? `${sn} ${(p.name || '')[0] || ''}.` : sn, full: p.name, club: teamName[tidN] || '', r, tit, st,
-        fm: fm == null ? null : round2(fm), fm5: fm5 == null ? null : round2(fm5), pv, mv: round2(mvs), rig: penRank[p.id] || 0, lineup });
+        fm: fm == null ? null : round2(fm), fm5: fm5 == null ? null : round2(fm5), pv, mv: round2(mvs), rig: penRank[p.id] || 0, lineup, sub: Math.round(sub * 100), svs, rientro: rientro || undefined });
     }
   }
 

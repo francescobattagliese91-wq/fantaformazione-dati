@@ -95,6 +95,7 @@ async function main() {
     .sort((a, b) => a.date < b.date ? -1 : 1);
   const round = upcoming[0]?.round || Math.max(0, ...events.map(e => e.round || 0));
   const roundEvents = events.filter(e => e.round === round);
+  const prevEvents = events.filter(e => e.round === round - 1);
   if (!fullRun && meta.round != null && round !== meta.round) fullRun = true; // è iniziata una nuova giornata: rose, quote e formazioni da rifare
   const teamIds = [...new Set(events.flatMap(e => [e.hid, e.aid]))];
 
@@ -289,13 +290,20 @@ async function main() {
         if (row) { tit = 99; sub = 0; st = 'T'; giocata = { min: row.min, voto: row.rating ? round2(votoDaRating(row.rating)) : null, g: row.g, a: row.a, y: row.y, r: row.r, c: gk ? row.conc : undefined }; }
         else { tit = 0; sub = 0; st = 'X'; giocata = { min: 0 }; }
       }
+      // giornata precedente: com'è andata (serve all'app per la pagella e per chi guarda ancora la giornata appena finita)
+      const pEv = prevEvents.find(e => e.hid === tidN || e.aid === tidN);
+      let gp;
+      if (pEv && hist.done.includes(pEv.id)) {
+        const row = hist.rows.find(x => x.pid === p.id && x.ev === pEv.id);
+        gp = row ? { min: row.min, voto: row.rating ? round2(votoDaRating(row.rating)) : null, g: row.g, a: row.a, y: row.y, r: row.r, c: gk ? row.conc : undefined } : { min: 0 };
+      }
       const sn = surname(p);
       out.push({ id: p.id, n: count[sn.toLowerCase()] > 1 ? `${sn} ${(p.name || '')[0] || ''}.` : sn, full: p.name, club: teamName[tidN] || '', r, tit, st,
-        fm: fm == null ? null : round2(fm), fm5: fm5 == null ? null : round2(fm5), pv, mv: round2(mvs), rig: penRank[p.id] || 0, lineup, sub: Math.round(sub * 100), svs, rientro: rientro || undefined, giocata, nota });
+        fm: fm == null ? null : round2(fm), fm5: fm5 == null ? null : round2(fm5), pv, mv: round2(mvs), rig: penRank[p.id] || 0, lineup, sub: Math.round(sub * 100), svs, rientro: rientro || undefined, giocata, gp, nota });
     }
   }
 
-  const data = { v: 1, updated: NOW.toISOString(), season, round, predAcc: round2(predRate),
+  const data = { v: 1, updated: NOW.toISOString(), season, round, prevRound: round - 1, predAcc: round2(predRate),
     note: 'Valori stimati da Mister Algoritmo su dati BSD. Voti e fantamedie sono stime, non i voti ufficiali dei giornali.',
     matches, players: out };
   await writeJSON('docs/data.json', data);

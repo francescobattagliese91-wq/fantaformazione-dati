@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-01T08:43:04Z",
+ "aggiornato": "2026-12-02T08:46:21Z",
  "giornata": 14,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -70,8 +70,8 @@
    "club": "Bologna",
    "nome": "Miranda",
    "stato": "T",
-   "tit": 25,
-   "nota": "Tornato in gruppo, prima la panchina."
+   "tit": 30,
+   "nota": "Possibile rientro col Roma, prima la panchina."
   },
   {
    "club": "Bologna",
@@ -125,9 +125,9 @@
   {
    "club": "Bologna",
    "nome": "De Silvestri",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Ancora a parte, non pronto."
+   "stato": "T",
+   "tit": 5,
+   "nota": "Problema al polpaccio, in forte dubbio."
   },
   {
    "club": "Bologna",
@@ -238,8 +238,8 @@
    "club": "AS Roma",
    "nome": "Malen",
    "stato": "T",
-   "tit": 80,
-   "nota": "Allarme fisico rientrato, guida l'attacco."
+   "tit": 75,
+   "nota": "Colpo al tendine, da monitorare ma va verso il sì."
   },
   {
    "club": "AS Roma",
@@ -399,8 +399,8 @@
    "club": "Como",
    "nome": "Valle",
    "stato": "T",
-   "tit": 60,
-   "nota": "Favorito a sinistra, possibile cambio."
+   "tit": 55,
+   "nota": "Contusione, comunque recuperabile."
   },
   {
    "club": "Como",
@@ -420,15 +420,15 @@
    "club": "Como",
    "nome": "Milla",
    "stato": "T",
-   "tit": 50,
-   "nota": "Ballottaggio con Caqueret."
+   "tit": 10,
+   "nota": "Problema muscolare, tempi da definire."
   },
   {
    "club": "Como",
    "nome": "Caqueret",
    "stato": "T",
-   "tit": 40,
-   "nota": "Ballottaggio con Milla."
+   "tit": 75,
+   "nota": "Favorito con Milla acciaccato."
   },
   {
    "club": "Como",
@@ -637,15 +637,15 @@
    "club": "Inter",
    "nome": "Jones",
    "stato": "T",
-   "tit": 60,
-   "nota": "Ballottaggio con Zieliński."
+   "tit": 45,
+   "nota": "Ha giocato in Coppa, Zieliński più fresco."
   },
   {
    "club": "Inter",
    "nome": "Zieliński",
    "stato": "T",
-   "tit": 40,
-   "nota": "Ballottaggio con Jones."
+   "tit": 55,
+   "nota": "Riposato in Coppa, leggermente favorito."
   },
   {
    "club": "Inter",
@@ -672,8 +672,8 @@
    "club": "Inter",
    "nome": "Bonny",
    "stato": "T",
-   "tit": 10,
-   "nota": "Rientra in gruppo, al massimo panchina."
+   "tit": 15,
+   "nota": "Possibile convocazione, partirà dalla panchina."
   },
   {
    "club": "Inter",
@@ -697,6 +697,20 @@
    "nota": "Ancora indisponibile."
   },
   {
+   "club": "Inter",
+   "nome": "Stones",
+   "stato": "T",
+   "tit": 30,
+   "nota": "Titolare in Coppa martedì, verso il turnover."
+  },
+  {
+   "club": "Inter",
+   "nome": "Pavard",
+   "stato": "T",
+   "tit": 15,
+   "nota": "In gol in Coppa, poi panchina."
+  },
+  {
    "club": "SSC Napoli",
    "nome": "Milinković-Savić",
    "stato": "T",
@@ -714,8 +728,8 @@
    "club": "SSC Napoli",
    "nome": "Beukema",
    "stato": "T",
-   "tit": 85,
-   "nota": "Titolare per tutte le fonti."
+   "tit": 65,
+   "nota": "Favorito su Marín."
   },
   {
    "club": "SSC Napoli",
@@ -728,22 +742,22 @@
    "club": "SSC Napoli",
    "nome": "Spinazzola",
    "stato": "T",
-   "tit": 50,
-   "nota": "Ballottaggio con Di Lorenzo."
+   "tit": 55,
+   "nota": "Favorito sulla fascia."
   },
   {
    "club": "SSC Napoli",
    "nome": "Di Lorenzo",
    "stato": "T",
-   "tit": 50,
-   "nota": "Rientrato, si gioca il posto."
+   "tit": 40,
+   "nota": "Ripreso in parte col gruppo, convocazione possibile."
   },
   {
    "club": "SSC Napoli",
    "nome": "Anguissa",
    "stato": "T",
-   "tit": 85,
-   "nota": "Titolare per tutte le fonti."
+   "tit": 75,
+   "nota": "Titolare, ballottaggio solo se rientra De Bruyne."
   },
   {
    "club": "SSC Napoli",
@@ -791,8 +805,8 @@
    "club": "SSC Napoli",
    "nome": "De Bruyne",
    "stato": "T",
-   "tit": 10,
-   "nota": "Ancora da valutare, verso la panchina."
+   "tit": 30,
+   "nota": "Affaticamento, lavora a parte: in dubbio."
   },
   {
    "club": "SSC Napoli",
@@ -830,6 +844,20 @@
    "nota": "Ancora indisponibile."
   },
   {
+   "club": "SSC Napoli",
+   "nome": "Marín",
+   "stato": "T",
+   "tit": 35,
+   "nota": "Una fonte lo indica titolare."
+  },
+  {
+   "club": "SSC Napoli",
+   "nome": "Badiashile",
+   "stato": "T",
+   "tit": 5,
+   "nota": "Ripreso in parte col gruppo, al massimo panchina."
+  },
+  {
    "club": "Lecce",
    "nome": "Falcone",
    "stato": "T",
@@ -839,9 +867,9 @@
   {
    "club": "Lecce",
    "nome": "Veiga",
-   "stato": "T",
-   "tit": 85,
-   "nota": "Titolare, ma diffidato."
+   "stato": "X",
+   "tit": 0,
+   "nota": "Squalificato, salta il Napoli."
   },
   {
    "club": "Lecce",
@@ -854,15 +882,15 @@
    "club": "Lecce",
    "nome": "Siebert",
    "stato": "T",
-   "tit": 55,
-   "nota": "Ballottaggio con Tiago Gabriel, diffidato."
+   "tit": 75,
+   "nota": "Con Gabriel a parte, favorito al centro. Diffidato."
   },
   {
    "club": "Lecce",
    "nome": "Gabriel",
    "stato": "T",
-   "tit": 45,
-   "nota": "Ballottaggio con Siebert."
+   "tit": 30,
+   "nota": "Lavoro personalizzato in settimana."
   },
   {
    "club": "Lecce",
@@ -903,8 +931,8 @@
    "club": "Lecce",
    "nome": "Fatah",
    "stato": "T",
-   "tit": 70,
-   "nota": "Favorito in attacco."
+   "tit": 50,
+   "nota": "Lavoro personalizzato dopo l'Atalanta, da valutare."
   },
   {
    "club": "Lecce",
@@ -947,6 +975,27 @@
    "stato": "X",
    "tit": 0,
    "nota": "Infortunato, rientro a fine dicembre."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Dembélé",
+   "stato": "T",
+   "tit": 45,
+   "nota": "Candidato a destra al posto di Veiga."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Ndaba",
+   "stato": "T",
+   "tit": 40,
+   "nota": "Alternativa per sostituire Veiga."
+  },
+  {
+   "club": "Lecce",
+   "nome": "Štulić",
+   "stato": "T",
+   "tit": 40,
+   "nota": "Pronto se Fatah non recupera."
   },
   {
    "club": "Genoa",
@@ -1056,9 +1105,9 @@
   {
    "club": "Genoa",
    "nome": "Østigård",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Ricoverato per un piccolo intervento, salta il Torino."
+   "stato": "T",
+   "tit": 15,
+   "nota": "Da valutare dopo il ricovero, difficile."
   },
   {
    "club": "Genoa",
@@ -1098,9 +1147,9 @@
   {
    "club": "Torino",
    "nome": "Cacciamani",
-   "stato": "T",
-   "tit": 65,
-   "nota": "Favorito a sinistra."
+   "stato": "X",
+   "tit": 0,
+   "nota": "Elongazione al bicipite femorale, salta il Genoa."
   },
   {
    "club": "Torino",
@@ -1161,9 +1210,9 @@
   {
    "club": "Torino",
    "nome": "Israel",
-   "stato": "T",
-   "tit": 15,
-   "nota": "Rientra ora, dietro Perri."
+   "stato": "X",
+   "tit": 0,
+   "nota": "Ancora in infermeria."
   },
   {
    "club": "Torino",
@@ -1178,6 +1227,20 @@
    "stato": "X",
    "tit": 0,
    "nota": "Problema al ginocchio."
+  },
+  {
+   "club": "Torino",
+   "nome": "Biraghi",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Candidato a sinistra senza Cacciamani."
+  },
+  {
+   "club": "Torino",
+   "nome": "Fortini",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Tornato disponibile, alternativa a sinistra."
   },
   {
    "club": "Lazio",
@@ -1259,16 +1322,16 @@
   {
    "club": "Lazio",
    "nome": "Marušić",
-   "stato": "T",
-   "tit": 15,
-   "nota": "Rientra ora, partirà dalla panchina."
+   "stato": "X",
+   "tit": 0,
+   "nota": "Ricaduta muscolare, fuori fino a fine dicembre."
   },
   {
    "club": "Lazio",
    "nome": "Taylor",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Ancora fuori."
+   "stato": "T",
+   "tit": 10,
+   "nota": "Affaticamento, monitorato."
   },
   {
    "club": "Lazio",
@@ -1358,8 +1421,8 @@
    "club": "Atalanta",
    "nome": "De Ketelaere",
    "stato": "T",
-   "tit": 90,
-   "nota": "Titolare per tutte le fonti."
+   "tit": 70,
+   "nota": "Contusione al ginocchio, da valutare."
   },
   {
    "club": "Atalanta",
@@ -1386,8 +1449,8 @@
    "club": "Atalanta",
    "nome": "Hien",
    "stato": "T",
-   "tit": 15,
-   "nota": "In recupero, verso la panchina."
+   "tit": 10,
+   "nota": "Difficile il recupero per la Lazio."
   },
   {
    "club": "Atalanta",
@@ -1402,6 +1465,13 @@
    "stato": "X",
    "tit": 0,
    "nota": "Operato al menisco, fuori fino a gennaio."
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Raspadori",
+   "stato": "T",
+   "tit": 5,
+   "nota": "Problema ai flessori, in dubbio."
   },
   {
    "club": "Juventus",
@@ -1506,7 +1576,7 @@
    "nome": "González",
    "stato": "T",
    "tit": 20,
-   "nota": "Tornato in gruppo, prima la panchina."
+   "nota": "Recuperabile, partirà dalla panchina."
   },
   {
    "club": "Juventus",
@@ -1656,6 +1726,13 @@
    "nota": "Infortunato fino a gennaio."
   },
   {
+   "club": "Udinese",
+   "nome": "Palma",
+   "stato": "T",
+   "tit": 25,
+   "nota": "Affaticamento, da valutare."
+  },
+  {
    "club": "AC Milan",
    "nome": "Maignan",
    "stato": "T",
@@ -1743,8 +1820,8 @@
    "club": "AC Milan",
    "nome": "Loftus-Cheek",
    "stato": "T",
-   "tit": 20,
-   "nota": "Rientrato, verso la panchina."
+   "tit": 10,
+   "nota": "Problema al flessore, al massimo panchina."
   },
   {
    "club": "AC Milan",
@@ -1787,6 +1864,20 @@
    "stato": "X",
    "tit": 0,
    "nota": "Infortunato a lungo."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Tomori",
+   "stato": "T",
+   "tit": 35,
+   "nota": "Di nuovo disponibile, sfida Diawara."
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Pavlović",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Problema renale, non disponibile."
   },
   {
    "club": "Parma",
@@ -1909,10 +2000,17 @@
   },
   {
    "club": "Parma",
-   "nome": "Drobnic ",
+   "nome": "Drobnic",
    "stato": "X",
    "tit": 0,
    "nota": "Problema al piede, non recuperato."
+  },
+  {
+   "club": "Parma",
+   "nome": "Carlos D.",
+   "stato": "T",
+   "tit": 5,
+   "nota": "Problema muscolare da verificare."
   },
   {
    "club": "Venezia",
@@ -2135,15 +2233,15 @@
    "club": "Fiorentina",
    "nome": "De Gea",
    "stato": "T",
-   "tit": 55,
-   "nota": "Condizioni da verificare, Christensen pronto."
+   "tit": 45,
+   "nota": "Niente lesione al polpaccio, ma presenza al 50%."
   },
   {
    "club": "Fiorentina",
    "nome": "Christensen",
    "stato": "T",
-   "tit": 45,
-   "nota": "Pronto se De Gea non recupera."
+   "tit": 55,
+   "nota": "Pronto a giocare se De Gea non recupera."
   },
   {
    "club": "Fiorentina",
@@ -2198,8 +2296,8 @@
    "club": "Fiorentina",
    "nome": "Brescianini",
    "stato": "T",
-   "tit": 75,
-   "nota": "Titolare per tutte le fonti."
+   "tit": 50,
+   "nota": "Ballottaggio con Atta."
   },
   {
    "club": "Fiorentina",
@@ -2244,6 +2342,13 @@
    "nota": "Rottura del crociato."
   },
   {
+   "club": "Fiorentina",
+   "nome": "Atta",
+   "stato": "T",
+   "tit": 50,
+   "nota": "Si candida a tornare titolare in mezzo."
+  },
+  {
    "club": "Cagliari",
    "nome": "Caprile",
    "stato": "T",
@@ -2261,15 +2366,15 @@
    "club": "Cagliari",
    "nome": "Kofler",
    "stato": "T",
-   "tit": 60,
-   "nota": "Ballottaggio con Mina."
+   "tit": 50,
+   "nota": "Fastidio al ginocchio da approfondire."
   },
   {
    "club": "Cagliari",
    "nome": "Mina",
    "stato": "T",
-   "tit": 35,
-   "nota": "Si gioca il posto con Kofler."
+   "tit": 20,
+   "nota": "Problema al quadricipite, in dubbio."
   },
   {
    "club": "Cagliari",
@@ -2361,6 +2466,13 @@
    "stato": "X",
    "tit": 0,
    "nota": "Rottura del crociato."
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Grandu",
+   "stato": "T",
+   "tit": 30,
+   "nota": "Alternativa se mancano Kofler o Mina."
   }
  ]
 }

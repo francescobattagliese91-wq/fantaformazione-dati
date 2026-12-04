@@ -477,7 +477,10 @@ function demoLeague(){
 }
 
 /* ---------- viste ---------- */
-function render(){try{render0()}catch(e){$('#app').innerHTML=`<div class="wrap"><div class="card"><h2>Qualcosa non va</h2><p class="mute">${esc(e.message)}</p><button class="btn btn-s btn-w" data-act="home">Torna alle leghe</button></div></div>`;console.error(e)}}
+let lastRoute='';function toTop(){ui.skipRestore=true;window.scrollTo(0,0)}
+function render(){const route=[S.active,ui.view,ui.tab,ui.team,!!ui.wiz,ui.unlocked].join('|'),y=window.scrollY||0,same=route===lastRoute;lastRoute=route;ui.skipRestore=false;
+ try{render0()}catch(e){$('#app').innerHTML=`<div class="wrap"><div class="card"><h2>Qualcosa non va</h2><p class="mute">${esc(e.message)}</p><button class="btn btn-s btn-w" data-act="home">Torna alle leghe</button></div></div>`;console.error(e)}
+ if(same&&y>0){const go=()=>{if(!ui.skipRestore&&Math.abs((window.scrollY||0)-y)>2)window.scrollTo(0,y)};go();requestAnimationFrame(go);setTimeout(go,60)}}
 function render0(){
  CTX=ui.wiz?ui.wiz.lg:L();CAL=calib(CTX);
  const app=$('#app');
@@ -554,6 +557,12 @@ function rosterTaken(lg,n,teamId){const k=norm(n);for(const t of lg.teams)if(t.i
 
 /* ---------- incolla la rosa: riconosce giocatori da testo copiato (Leghe, note, screenshot con Testo attivo) ---------- */
 const ROLEW={p:'P',por:'P',portiere:'P',portieri:'P',d:'D',dif:'D',difensore:'D',difensori:'D',c:'C',cen:'C',centrocampista:'C',centrocampisti:'C',a:'A',att:'A',attaccante:'A',attaccanti:'A'};
+async function loadTess(){if(window.Tesseract)return window.Tesseract;await new Promise((ok,ko)=>{const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';sc.onload=ok;sc.onerror=ko;document.head.appendChild(sc)});return window.Tesseract}
+async function ocrFiles(files){if(!files.length||!ui.sheet||ui.sheet.kind!=='paste')return;const sh=ui.sheet;const setMsg=m=>{sh.ocr=m;if(ui.sheet===sh)renderSheet()};
+ try{const cur=$('#pasteTxt');if(cur)sh.txt=cur.value;setMsg('Preparo la lettura (la prima volta scarica qualche MB)…');const T=await loadTess();const w=await T.createWorker('ita');let all='';
+  for(let i=0;i<files.length;i++){setMsg(`Leggo lo screenshot ${i+1} di ${files.length}…`);const {data}=await w.recognize(files[i]);all+='\n'+(data&&data.text||'')}
+  await w.terminate();sh.txt=((sh.txt||'')+'\n'+all).trim();sh.res=parseRoster(sh.txt);sh.ocr=`Letto: ${sh.res.out.length} giocatori riconosciuti. Controlla l'elenco qui sotto.`;if(ui.sheet===sh)renderSheet()}
+ catch(e){console.error(e);setMsg('Non sono riuscito a leggere lo screenshot (serve la connessione la prima volta). Prova con «Seleziona tutto» e «Copia» da Foto.')}}
 function parseRoster(txt){
  const D=S.data&&S.data.players||[],clubs=[...new Set(D.map(x=>x.club).filter(Boolean))];
  const clubOf=w=>{const n=norm(w);if(n.length<3)return null;return clubs.find(c=>norm(clubS(c))===n||norm(c)===n||(n.length===3&&norm(clubS(c)).slice(0,3)===n&&!/^[a-z]\.?$/.test(w)))||null};
@@ -719,6 +728,7 @@ function renderSheet(){
  if(s.kind==='paste'){const t=curTeam();if(!t)return sheet('<p>Prima scegli la squadra.</p>');const pr=s.res;
   const has=x=>t.players.some(p=>x.pid?p.pid===x.pid:norm(p.n)===norm(x.n));
   return sheet(`<h2>Incolla la rosa di ${esc(t.name)}</h2><p class="mute small">Copia la rosa da dove ce l'hai (Leghe, una nota, WhatsApp) e incollala qui: un giocatore per riga, con ruolo e squadra se ci sono. Da uno screenshot: tieni il dito sul testo della foto, «Seleziona tutto», «Copia».</p>
+<label class="btn btn-s btn-w" style="margin:10px 0 8px;display:flex;align-items:center;justify-content:center;cursor:pointer">📷 Leggi da screenshot<input type="file" accept="image/*" multiple data-ocr="1" style="display:none"></label>${s.ocr?`<p class="small" style="color:var(--acc)">${esc(s.ocr)}</p>`:''}<p class="small mute" style="margin:0 0 8px">Fai gli screenshot della rosa su Leghe (anche più di uno) e caricali: leggo io i nomi. In alternativa, su iPhone apri lo screenshot in Foto, tieni il dito sul testo, «Seleziona tutto» e «Copia».</p>
 <textarea id="pasteTxt" style="min-height:140px" placeholder="P Caprile CAG&#10;D Dimarco INT&#10;C Moreira MIL&#10;…">${esc(s.txt||'')}</textarea><button class="btn btn-s btn-w" style="margin-top:8px" data-act="pasteRead">Riconosci i giocatori</button>
 ${pr?`<div class="card" style="margin-top:12px"><b>${pr.out.length} giocatori riconosciuti</b>${R.map(r=>{const ps=pr.out.filter(x=>x.r===r);return ps.length?`<div class="list" style="margin-top:6px">${ps.map(x=>`<div class="it" style="gap:8px;min-height:40px"><span class="dot r${r}" style="width:24px;height:24px;font-size:11px">${r}</span><span class="grow">${esc(x.n)}${x.club?` <span class="small mute">${esc(clubS(x.club))}</span>`:''}${x.pid?'':' <span class="small" style="color:#ff9f1c">non trovato nei dati: lo aggiungo come scritto</span>'}</span>${has(x)?'<span class="small mute">già in rosa</span>':`<button class="btn-g" style="min-height:36px" data-act="pasteDrop" data-i="${pr.out.indexOf(x)}" aria-label="Togli ${esc(x.n)}">✕</button>`}</div>`).join('')}</div>`:''}).join('')}
 ${pr.skip.length?`<p class="small" style="color:#ff9f1c;margin-top:10px">Righe non capite (aggiungile con la ricerca): ${esc(pr.skip.slice(0,12).join(' · '))}${pr.skip.length>12?' …':''}</p>`:''}</div>
@@ -801,9 +811,9 @@ const A={
  backup:()=>copy(JSON.stringify({leagues:S.leagues,extra:S.extra}),'Backup copiato: incollalo nelle Note'),
  restore:()=>{try{const d=JSON.parse($('#restore').value);if(!Array.isArray(d.leagues))throw 0;S.leagues=d.leagues;S.extra=d.extra||[];S.active=null;ui.sheet=null;ui.view='home';commit();toast('Backup ripristinato')}catch(e){toast('Il testo non è un backup valido')}},
  logout:()=>{ui.unlocked=false;ui.sheet=null;try{sessionStorage.removeItem(KEY+'_u')}catch(e){}commit()},
- open:d=>{S.active=d.id;ui.view='league';ui.tab='form';ui.team=null;ui.pick=null;ui.q='';commit();scrollTo(0,0)},
+ open:d=>{S.active=d.id;ui.view='league';ui.tab='form';ui.team=null;ui.pick=null;ui.q='';commit();toTop()},
  home:()=>{ui.view='home';ui.pick=null;commit()},
- tab:d=>{ui.tab=d.t;ui.team=null;ui.pick=null;ui.q='';render();scrollTo(0,0)},
+ tab:d=>{ui.tab=d.t;ui.team=null;ui.pick=null;ui.q='';render();toTop()},
  wizStart:()=>{ui.wiz={};ui.pick=null;ui.q='';render()},
  wizBack:()=>{const w=ui.wiz;ui.pick=null;if(!w.flow)ui.wiz=null;else if(w.i===0)ui.wiz={};else w.i--;render()},
  wizMethod:d=>{if(d.m==='demo'){const lg=demoLeague();S.leagues.push(lg);relinkAll();S.active=lg.id;ui.wiz=null;ui.view='league';ui.tab='form';commit();toast('Lega di prova pronta');return}
@@ -813,15 +823,15 @@ const A={
  wStar:d=>{const lg=ui.wiz.lg;lg.my=lg.teams[+d.i].id;render()},
  wAddT:()=>{ui.wiz.lg.teams.push({id:uid(),name:'',owner:'',players:[]});render();const ins=document.querySelectorAll('[data-tn]');ins[ins.length-1].focus()},
  wDelT:d=>{const lg=ui.wiz.lg,t=lg.teams[+d.i];lg.teams.splice(+d.i,1);if(lg.my===t.id)lg.my=null;render()},
- wCode:async()=>{const w=ui.wiz;w.code=$('#wCode').value;try{const x=await decodeLeague(w.code);Object.assign(w.lg,x);w.i++;render();scrollTo(0,0)}catch(e){toast('Il codice non è valido o è incompleto')}},
+ wCode:async()=>{const w=ui.wiz;w.code=$('#wCode').value;try{const x=await decodeLeague(w.code);Object.assign(w.lg,x);w.i++;render();toTop()}catch(e){toast('Il codice non è valido o è incompleto')}},
  wMine:d=>{ui.wiz.lg.my=d.id;render()},
  wNext:()=>{const w=ui.wiz,lg=w.lg,step=w.flow[w.i];
   if(step==='teams'){lg.teams=lg.teams.filter(t=>t.name.trim());if(lg.teams.length<2){while(lg.teams.length<2)lg.teams.push({id:uid(),name:'',owner:'',players:[]});render();return toast('Servono almeno due squadre')}
    if(!lg.my||!teamById(lg,lg.my)){render();return toast('Tocca ★ accanto alla tua squadra')}if(!lg.name.trim())lg.name='La mia lega'}
   if(step==='order')lg.g=Math.min(38,Math.max(1,Math.round(+lg.g||1)));
-  if(w.i===w.flow.length-1){S.leagues.push(lg);relinkAll();S.active=lg.id;ui.wiz=null;ui.view='league';ui.tab='form';ui.q='';commit();scrollTo(0,0);return}
-  w.i++;ui.q='';render();scrollTo(0,0)},
- pickStart:()=>{ui.pick=[];render();scrollTo(0,0)},
+  if(w.i===w.flow.length-1){S.leagues.push(lg);relinkAll();S.active=lg.id;ui.wiz=null;ui.view='league';ui.tab='form';ui.q='';commit();toTop();return}
+  w.i++;ui.q='';render();toTop()},
+ pickStart:()=>{ui.pick=[];render();toTop()},
  pickUndo:()=>{ui.pick.pop();render()},
  pickOpp:d=>{const lg=tgtL();ui.pick.push(d.id);const others=lg.teams.filter(t=>t.id!==lg.my&&t.name.trim());
   if(ui.pick.length>=others.length){lg.order=ui.pick;ui.pick=null;lg.ovr={};commit();toast('Calendario pronto per tutte le 38 giornate')}else render()},
@@ -830,7 +840,7 @@ const A={
  rMod:d=>{tgtL().rules.mod=d.v==='1';commit()},
  togModule:d=>{const r=tgtL().rules,mt=isMantra(r),k=mt?'mmods':'mods',all=mt?MMODS:MODS;r[k]=r[k]||[...all];if(r[k].includes(d.m)){if(r[k].length===1)return toast('Serve almeno un modulo');r[k]=r[k].filter(x=>x!==d.m)}else r[k]=all.filter(m=>m===d.m||r[k].includes(m));commit()},
  gStep:d=>{const lg=L();lg.g=Math.min(38,Math.max(1,lg.g+ +d.d));commit()},
- setG:d=>{L().g=+d.g;ui.sheet=null;ui.tab='form';commit();scrollTo(0,0)},
+ setG:d=>{L().g=+d.g;ui.sheet=null;ui.tab='form';commit();toTop()},
  matchSheet:()=>{ui.sheet={kind:'matches'};renderSheet()},
  delMatch:d=>{const lg=L();lg.matches[saG(lg)].splice(+d.i,1);commit()},
  addMatches:()=>{const lg=L();lg.matches=lg.matches||{};const day=lg.matches[saG(lg)]=lg.matches[saG(lg)]||[];let n=0;
@@ -899,14 +909,14 @@ const A={
  pDel:()=>{const lg=tgtL(),t=teamById(lg,ui.sheet.teamId);t.players=t.players.filter(p=>p.id!==ui.sheet.id);if(lg.custom)lg.custom.xi=lg.custom.xi.filter(x=>x!==ui.sheet.id);ui.sheet=null;commit()},
  swap:d=>{const lg=L(),me=teamById(lg,lg.my);const base=customLu(lg,me)||ui.cache.a.top.lu;let xi=base.xi.map(p=>p.id);const mod=base.mod;
   if(xi.includes(d.a))xi=xi.map(x=>x===d.a?d.b:x);else xi=xi.map(x=>x===d.b?d.a:x);
-  lg.custom={g:lg.g,mod,xi};ui.sheet=null;commit();toast('Formazione cambiata')},
- useMod:d=>{const lg=L(),r=ui.cache.a.res.find(x=>x.lu.mod===d.m);if(!r)return;lg.custom={g:lg.g,mod:r.lu.mod,xi:r.lu.xi.map(p=>p.id)};commit();scrollTo(0,0);toast('Ora giochi con il '+d.m)},
+  lg.custom={g:lg.g,mod,xi};ui.sheet=null;ui.flash=[d.a,d.b];commit();toast('Formazione cambiata');setTimeout(()=>{ui.flash=[]},1600)},
+ useMod:d=>{const lg=L(),r=ui.cache.a.res.find(x=>x.lu.mod===d.m);if(!r)return;lg.custom={g:lg.g,mod:r.lu.mod,xi:r.lu.xi.map(p=>p.id)};commit();toTop();toast('Ora giochi con il '+d.m)},
  resetCustom:()=>{L().custom=null;commit()},
- openMine:()=>{ui.tab='teams';ui.team=L().my;render();scrollTo(0,0)},
- team:d=>{ui.tab='teams';ui.team=d.id;ui.q='';render();scrollTo(0,0)},
+ openMine:()=>{ui.tab='teams';ui.team=L().my;render();toTop()},
+ team:d=>{ui.tab='teams';ui.team=d.id;ui.q='';render();toTop()},
  teamBack:()=>{ui.team=null;ui.q='';render()},
  setMy:()=>{const lg=L();lg.my=ui.team;lg.order=[];lg.ovr={};lg.custom=null;commit();toast('Ora è la tua squadra: rifai l\'ordine nel Calendario')},
- addTeam:()=>{const t={id:uid(),name:'Nuova squadra',owner:'',players:[]};L().teams.push(t);ui.team=t.id;commit();scrollTo(0,0)},
+ addTeam:()=>{const t={id:uid(),name:'Nuova squadra',owner:'',players:[]};L().teams.push(t);ui.team=t.id;commit();toTop()},
  delTeam:()=>{const lg=L();if(ui.confirm!=='team'){ui.confirm='team';return toast('Tocca di nuovo per eliminare la squadra')}ui.confirm=null;
   lg.teams=lg.teams.filter(t=>t.id!==ui.team);lg.order=(lg.order||[]).filter(id=>id!==ui.team);if(lg.my===ui.team)lg.my=null;ui.team=null;commit()},
  addP:d=>{const t=curTeam();if(!t)return;const n=d.n.trim();if(n.length<2)return;
@@ -952,6 +962,7 @@ document.addEventListener('input',e=>{
 });
 document.addEventListener('change',e=>{
  const t=e.target,d=t.dataset,tgt=tgtL();
+ if(d.ocr){ocrFiles([...t.files]);t.value='';return}
  const num=()=>{const v=parseFloat(String(t.value).replace(',','.'));return isNaN(v)?null:v};
  if(d.r&&tgt){const v=num();if(v==null)return;tgt.rules[d.r]=v;commit();return}
  if(d.th!=null&&tgt){const v=num();if(v==null)return;tgt.rules.th[+d.th][+d.j]=v;commit();return}

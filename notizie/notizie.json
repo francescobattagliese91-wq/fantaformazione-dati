@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T08:48:09Z",
+ "aggiornato": "2026-12-05T12:45:05Z",
  "giornata": 14,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -28,22 +28,22 @@
    "club": "Monza",
    "nome": "Goglichidze",
    "stato": "T",
-   "tit": 55,
-   "nota": "Leggermente avanti, ma Ziolkowski lo insidia"
+   "tit": 45,
+   "nota": "Due fonti su tre gli preferiscono Ziolkowski al centro"
   },
   {
    "club": "Monza",
    "nome": "Carboni A.",
    "stato": "T",
-   "tit": 60,
-   "nota": "Favorito su Lucchesi sul centro-sinistra"
+   "tit": 65,
+   "nota": "Titolare per due fonti su tre"
   },
   {
    "club": "Monza",
    "nome": "Lucchesi",
    "stato": "T",
-   "tit": 40,
-   "nota": "Primo cambio di Carboni, titolare per una sola fonte"
+   "tit": 35,
+   "nota": "Titolare per una sola testata"
   },
   {
    "club": "Monza",
@@ -57,7 +57,7 @@
    "nome": "Touré I.",
    "stato": "T",
    "tit": 15,
-   "nota": "Alternativa sulla fascia, nessuno lo vede dal via"
+   "nota": "Alternativa a Colombo"
   },
   {
    "club": "Monza",
@@ -70,15 +70,15 @@
    "club": "Monza",
    "nome": "Colombo L.",
    "stato": "T",
-   "tit": 70,
-   "nota": "Probabile conferma in mediana"
+   "tit": 90,
+   "nota": "Titolare in tutte le probabili"
   },
   {
    "club": "Monza",
    "nome": "Akinsanmiro",
    "stato": "T",
-   "tit": 55,
-   "nota": "Ballottaggio a centrocampo, metà fonti lo schierano"
+   "tit": 85,
+   "nota": "In mediana per tutte le fonti"
   },
   {
    "club": "Monza",
@@ -91,22 +91,22 @@
    "club": "Monza",
    "nome": "Robinson",
    "stato": "T",
-   "tit": 80,
-   "nota": "Quasi sempre titolare sulla trequarti"
+   "tit": 40,
+   "nota": "Titolare sulla trequarti per una sola fonte"
   },
   {
    "club": "Monza",
    "nome": "Mota",
    "stato": "T",
-   "tit": 60,
-   "nota": "Avanti su Colpani dietro la punta"
+   "tit": 65,
+   "nota": "Dietro Varela per la maggioranza delle fonti"
   },
   {
    "club": "Monza",
    "nome": "Colpani",
    "stato": "T",
-   "tit": 35,
-   "nota": "Juric ci pensa per la trequarti"
+   "tit": 15,
+   "nota": "Nessuna fonte lo schiera dall'inizio"
   },
   {
    "club": "Monza",
@@ -125,9 +125,9 @@
   {
    "club": "Monza",
    "nome": "Maye",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Torna tra i convocati, condizione da valutare"
   },
   {
    "club": "Monza",
@@ -139,9 +139,9 @@
   {
    "club": "Monza",
    "nome": "Folorunsho",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Ancora fermo per infortunio"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Convocato dopo l'infortunio, parte dalla panchina"
   },
   {
    "club": "Como",
@@ -175,14 +175,14 @@
    "club": "Como",
    "nome": "Valle",
    "stato": "T",
-   "tit": 75,
-   "nota": "Recuperato, favorito a sinistra"
+   "tit": 85,
+   "nota": "Terzino sinistro in tutte le probabili"
   },
   {
    "club": "Como",
    "nome": "Kaiki",
    "stato": "T",
-   "tit": 25,
+   "tit": 15,
    "nota": "Alternativa a Valle"
   },
   {
@@ -210,8 +210,8 @@
    "club": "Como",
    "nome": "Ricci",
    "stato": "T",
-   "tit": 80,
-   "nota": "Sostituisce Milla accanto a Perrone"
+   "tit": 90,
+   "nota": "Al posto di Milla accanto a Perrone"
   },
   {
    "club": "Como",
@@ -238,15 +238,15 @@
    "club": "Como",
    "nome": "Caqueret",
    "stato": "T",
-   "tit": 60,
-   "nota": "Più fonti lo mettono a sinistra davanti a Baturina"
+   "tit": 65,
+   "nota": "Avanti su Baturina per due fonti su tre"
   },
   {
    "club": "Como",
    "nome": "Baturina",
    "stato": "T",
-   "tit": 40,
-   "nota": "Recuperato ma non al top, sfida con Caqueret"
+   "tit": 35,
+   "nota": "Di nuovo convocato, titolare per una sola fonte"
   },
   {
    "club": "Como",
@@ -286,9 +286,9 @@
   {
    "club": "Como",
    "nome": "Kambwala",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
+   "stato": "T",
+   "tit": 5,
+   "nota": "Notizie discordanti sulla convocazione, al massimo panchina"
   },
   {
    "club": "Frosinone",
@@ -315,15 +315,15 @@
    "club": "Frosinone",
    "nome": "Monterisi",
    "stato": "T",
-   "tit": 60,
-   "nota": "Favorito, ma Cittadini resta in corsa"
+   "tit": 70,
+   "nota": "Titolare per le fonti più aggiornate"
   },
   {
    "club": "Frosinone",
    "nome": "Cittadini",
    "stato": "T",
-   "tit": 40,
-   "nota": "Alternativa a Monterisi, qualcuno li vede alla pari"
+   "tit": 30,
+   "nota": "Ballottaggio con Monterisi, più indietro"
   },
   {
    "club": "Frosinone",
@@ -371,29 +371,29 @@
    "club": "Frosinone",
    "nome": "Zerbin",
    "stato": "T",
-   "tit": 70,
-   "nota": "In vantaggio su Fini"
+   "tit": 85,
+   "nota": "Gioca a sinistra con Kvernadze fuori"
   },
   {
    "club": "Frosinone",
    "nome": "Fini",
    "stato": "T",
-   "tit": 30,
-   "nota": "Ballottaggio con Zerbin, più indietro"
+   "tit": 15,
+   "nota": "Nessuna fonte lo schiera titolare"
   },
   {
    "club": "Frosinone",
    "nome": "Bobček",
    "stato": "T",
-   "tit": 70,
-   "nota": "Leggermente avanti su Raimondo"
+   "tit": 85,
+   "nota": "Confermato dopo la tripletta"
   },
   {
    "club": "Frosinone",
    "nome": "Raimondo",
    "stato": "T",
-   "tit": 30,
-   "nota": "Alternativa in attacco"
+   "tit": 15,
+   "nota": "Recuperato, parte dalla panchina"
   },
   {
    "club": "Frosinone",
@@ -434,8 +434,8 @@
    "club": "Inter",
    "nome": "Pavard",
    "stato": "T",
-   "tit": 90,
-   "nota": "Sostituisce Bisseck sul centro-destra"
+   "tit": 85,
+   "nota": "Rientra titolare al posto di Bisseck"
   },
   {
    "club": "Inter",
@@ -462,14 +462,14 @@
    "club": "Inter",
    "nome": "Spence",
    "stato": "T",
-   "tit": 75,
-   "nota": "Avanti su Diouf a destra"
+   "tit": 80,
+   "nota": "Preferito a Diouf dalle fonti più recenti"
   },
   {
    "club": "Inter",
    "nome": "Diouf",
    "stato": "T",
-   "tit": 25,
+   "tit": 20,
    "nota": "Alternativa a Spence"
   },
   {
@@ -483,22 +483,22 @@
    "club": "Inter",
    "nome": "Zieliński",
    "stato": "T",
-   "tit": 80,
-   "nota": "Regista al posto di Çalhanoğlu"
+   "tit": 85,
+   "nota": "Regista con Çalhanoğlu fuori"
   },
   {
    "club": "Inter",
    "nome": "Sučić",
    "stato": "T",
-   "tit": 55,
-   "nota": "Ballottaggio aperto con Jones"
+   "tit": 70,
+   "nota": "Titolare per tutte, Jones resta un'ipotesi"
   },
   {
    "club": "Inter",
    "nome": "Jones",
    "stato": "T",
-   "tit": 45,
-   "nota": "Alcune fonti lo preferiscono a Sučić"
+   "tit": 30,
+   "nota": "Solo una testata lo vede ancora titolare"
   },
   {
    "club": "Inter",
@@ -518,15 +518,15 @@
    "club": "Inter",
    "nome": "Martínez L.",
    "stato": "T",
-   "tit": 85,
-   "nota": "Torna la coppia con Thuram"
+   "tit": 90,
+   "nota": "Titolare in coppia con Thuram"
   },
   {
    "club": "Inter",
    "nome": "Thuram M.",
    "stato": "T",
-   "tit": 85,
-   "nota": "Titolare accanto a Lautaro"
+   "tit": 90,
+   "nota": "Titolare in coppia con Lautaro"
   },
   {
    "club": "Inter",
@@ -581,43 +581,43 @@
    "club": "SSC Napoli",
    "nome": "Marianucci",
    "stato": "T",
-   "tit": 50,
-   "nota": "Alcune fonti lo vedono titolare al posto di Beukema"
+   "tit": 30,
+   "nota": "Titolare per una sola testata"
   },
   {
    "club": "SSC Napoli",
    "nome": "Beukema",
    "stato": "T",
-   "tit": 50,
-   "nota": "Ballottaggio con Marianucci"
+   "tit": 70,
+   "nota": "Centrale per la maggioranza delle fonti"
   },
   {
    "club": "SSC Napoli",
    "nome": "Favasuli",
    "stato": "T",
-   "tit": 45,
-   "nota": "Terzino destro se Allegri sceglie il 4-4-2"
+   "tit": 35,
+   "nota": "Titolare se Allegri sceglie il 4-2-4"
   },
   {
    "club": "SSC Napoli",
    "nome": "Di Lorenzo",
    "stato": "T",
-   "tit": 30,
-   "nota": "Appena rientrato, più probabile la panchina"
+   "tit": 65,
+   "nota": "Torna titolare a destra per due fonti su tre"
   },
   {
    "club": "SSC Napoli",
    "nome": "Spinazzola",
    "stato": "T",
-   "tit": 85,
-   "nota": "Terzino sinistro quasi per tutti"
+   "tit": 70,
+   "nota": "Terzino sinistro per due fonti su tre"
   },
   {
    "club": "SSC Napoli",
    "nome": "Olivera",
    "stato": "T",
    "tit": 30,
-   "nota": "Titolare per una sola fonte"
+   "nota": "Alternativa a Spinazzola"
   },
   {
    "club": "SSC Napoli",
@@ -630,8 +630,8 @@
    "club": "SSC Napoli",
    "nome": "Anguissa",
    "stato": "T",
-   "tit": 45,
-   "nota": "Non al meglio, fonti divise"
+   "tit": 70,
+   "nota": "Recuperato in extremis, verso il posto da titolare"
   },
   {
    "club": "SSC Napoli",
@@ -651,15 +651,15 @@
    "club": "SSC Napoli",
    "nome": "Politano",
    "stato": "T",
-   "tit": 85,
-   "nota": "Esterno destro titolare"
+   "tit": 75,
+   "nota": "Esterno destro per la maggioranza"
   },
   {
    "club": "SSC Napoli",
    "nome": "Lang",
    "stato": "T",
-   "tit": 85,
-   "nota": "Titolare a sinistra per tutti"
+   "tit": 90,
+   "nota": "Titolare in tutte le probabili"
   },
   {
    "club": "SSC Napoli",
@@ -672,8 +672,8 @@
    "club": "SSC Napoli",
    "nome": "Lucca",
    "stato": "T",
-   "tit": 55,
-   "nota": "Possibile coppia con Højlund nel 4-4-2"
+   "tit": 25,
+   "nota": "L'idea del doppio centravanti ha perso quota"
   },
   {
    "club": "SSC Napoli",
@@ -791,15 +791,15 @@
    "club": "Lecce",
    "nome": "Ngom",
    "stato": "T",
-   "tit": 90,
-   "nota": "Completa la mediana"
+   "tit": 75,
+   "nota": "In mediana per la maggioranza delle fonti"
   },
   {
    "club": "Lecce",
    "nome": "Maleh",
    "stato": "T",
-   "tit": 15,
-   "nota": "Riserva a centrocampo"
+   "tit": 25,
+   "nota": "Titolare per una sola fonte al posto di Ngom"
   },
   {
    "club": "Lecce",
@@ -1993,7 +1993,7 @@
   },
   {
    "club": "Parma",
-   "nome": "Drobnic ",
+   "nome": "Drobnic",
    "stato": "X",
    "tit": 0,
    "nota": "Indisponibile"

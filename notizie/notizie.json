@@ -1,260 +1,8 @@
 {
- "aggiornato": "2026-12-06T08:44:47Z",
+ "aggiornato": "2026-12-06T12:39:05Z",
  "giornata": 14,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
-  {
-   "club": "Genoa",
-   "nome": "Bijlow",
-   "stato": "T",
-   "tit": 95,
-   "nota": "Titolare fisso in porta"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Marcandalli",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Confermato nella difesa a tre"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Vásquez J.",
-   "stato": "T",
-   "tit": 95,
-   "nota": "Titolare sul centro-sinistra"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Otoa",
-   "stato": "T",
-   "tit": 70,
-   "nota": "Titolare per due fonti su tre, Ehizibue può prendere il suo posto"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Østigård",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Fermo per febbre, salta qualche partita"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Ehizibue",
-   "stato": "T",
-   "tit": 75,
-   "nota": "Braccetto o esterno: quasi tutti lo vedono in campo"
-  },
-  {
-   "club": "Genoa",
-   "nome": "J. Traorè",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Titolare in mediana"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Frendrup",
-   "stato": "T",
-   "tit": 80,
-   "nota": "Titolare in mediana per tutte le fonti"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Wiafe",
-   "stato": "T",
-   "tit": 30,
-   "nota": "Titolare solo col centrocampo a cinque"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Ellertsson",
-   "stato": "T",
-   "tit": 85,
-   "nota": "Titolare per tutte le fonti, cambia solo la fascia"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Messias",
-   "stato": "T",
-   "tit": 85,
-   "nota": "Trequartista titolare"
-  },
-  {
-   "club": "Genoa",
-   "nome": "El Shaarawy",
-   "stato": "T",
-   "tit": 75,
-   "nota": "Titolare per due fonti, Vitinha lo insidia"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Mitaj",
-   "stato": "T",
-   "tit": 60,
-   "nota": "Due fonti lo schierano a sinistra, ballottaggio aperto"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Vitinha",
-   "stato": "T",
-   "tit": 25,
-   "nota": "Alternativa a El Shaarawy o Messias"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Osmajić",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Un po' affaticato ma titolare per tutti"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Baldanzi",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Piccolo fastidio, al massimo panchina"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Colombo L.",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "Torino",
-   "nome": "Perri",
-   "stato": "T",
-   "tit": 95,
-   "nota": "Titolare in porta"
-  },
-  {
-   "club": "Torino",
-   "nome": "Comuzzo",
-   "stato": "T",
-   "tit": 95,
-   "nota": "Centrale titolare"
-  },
-  {
-   "club": "Torino",
-   "nome": "Coco",
-   "stato": "T",
-   "tit": 95,
-   "nota": "Centrale titolare"
-  },
-  {
-   "club": "Torino",
-   "nome": "Patterson",
-   "stato": "T",
-   "tit": 55,
-   "nota": "Pronto a destra se Belghali non recupera"
-  },
-  {
-   "club": "Torino",
-   "nome": "Belghali",
-   "stato": "T",
-   "tit": 45,
-   "nota": "Acciaccato: per una fonte non ce la fa, per altre gioca"
-  },
-  {
-   "club": "Torino",
-   "nome": "Mandragora",
-   "stato": "T",
-   "tit": 95,
-   "nota": "Perno del centrocampo"
-  },
-  {
-   "club": "Torino",
-   "nome": "Casadei",
-   "stato": "T",
-   "tit": 70,
-   "nota": "Favorito su Bragança"
-  },
-  {
-   "club": "Torino",
-   "nome": "Bragança",
-   "stato": "T",
-   "tit": 35,
-   "nota": "Ballottaggio con Casadei e Fitz-Jim"
-  },
-  {
-   "club": "Torino",
-   "nome": "Gineitis",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Terzino sinistro con Cacciamani fuori"
-  },
-  {
-   "club": "Torino",
-   "nome": "Cömert",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Nessuna fonte lo vede titolare"
-  },
-  {
-   "club": "Torino",
-   "nome": "Vlašić",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Titolare per tutti"
-  },
-  {
-   "club": "Torino",
-   "nome": "Fortini",
-   "stato": "T",
-   "tit": 70,
-   "nota": "Titolare per due fonti su tre"
-  },
-  {
-   "club": "Torino",
-   "nome": "Aboukhlal",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Parte dalla panchina"
-  },
-  {
-   "club": "Torino",
-   "nome": "Adams C.",
-   "stato": "T",
-   "tit": 90,
-   "nota": "In coppia con Simeone"
-  },
-  {
-   "club": "Torino",
-   "nome": "Simeone",
-   "stato": "T",
-   "tit": 95,
-   "nota": "Punta titolare sicura"
-  },
-  {
-   "club": "Torino",
-   "nome": "Cacciamani",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Problema muscolare alla coscia"
-  },
-  {
-   "club": "Torino",
-   "nome": "Ismajli",
-   "stato": "T",
-   "tit": 15,
-   "nota": "Una sola fonte lo schiera, condizioni da verificare"
-  },
-  {
-   "club": "Torino",
-   "nome": "Israel",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Ancora indisponibile"
-  },
-  {
-   "club": "Torino",
-   "nome": "Rodríguez R.",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Fuori squadra"
-  },
   {
    "club": "Lazio",
    "nome": "Mandas",
@@ -610,7 +358,7 @@
    "nome": "Cabal",
    "stato": "X",
    "tit": 0,
-   "nota": "Problema all'adduttore da operare, fuori a lungo"
+   "nota": "Infortunato in Coppa Italia, fuori dai convocati"
   },
   {
    "club": "Juventus",
@@ -652,7 +400,7 @@
    "nome": "González",
    "stato": "T",
    "tit": 10,
-   "nota": "Di nuovo in gruppo, panchina"
+   "nota": "Torna tra i convocati in campionato"
   },
   {
    "club": "Juventus",
@@ -839,65 +587,65 @@
   {
    "club": "AC Milan",
    "nome": "Gila",
-   "stato": "T",
-   "tit": 95,
-   "nota": "Titolare nella difesa a tre"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Fuori per infiammazione al tendine rotuleo"
   },
   {
    "club": "AC Milan",
    "nome": "De Winter",
    "stato": "T",
-   "tit": 85,
-   "nota": "Titolare, piccolo dubbio con Diawara"
+   "tit": 90,
+   "nota": "Confermato al centro della difesa"
   },
   {
    "club": "AC Milan",
    "nome": "Diawara",
    "stato": "T",
-   "tit": 30,
-   "nota": "Alternativa a Pavlović"
+   "tit": 75,
+   "nota": "Favorito come braccetto sinistro"
   },
   {
    "club": "AC Milan",
    "nome": "Pavlović",
    "stato": "T",
-   "tit": 75,
-   "nota": "Favorito su Diawara come braccetto"
+   "tit": 25,
+   "nota": "Appena rientrato in gruppo, si va verso la panchina"
   },
   {
    "club": "AC Milan",
    "nome": "Hutchinson",
    "stato": "T",
-   "tit": 80,
-   "nota": "Titolare a destra in tutte le probabili"
+   "tit": 25,
+   "nota": "Scivola in panchina con il rientro di Bartesaghi"
   },
   {
    "club": "AC Milan",
    "nome": "Estupiñán",
    "stato": "T",
    "tit": 10,
-   "nota": "Nessuna fonte lo vede titolare"
+   "nota": "Parte dalla panchina"
   },
   {
    "club": "AC Milan",
    "nome": "Musah",
    "stato": "T",
-   "tit": 95,
-   "nota": "Titolare in mediana"
+   "tit": 90,
+   "nota": "Confermato in mezzo al campo"
   },
   {
    "club": "AC Milan",
    "nome": "Jashari",
    "stato": "T",
-   "tit": 45,
-   "nota": "Ballottaggio quasi alla pari con Modrić"
+   "tit": 20,
+   "nota": "Ballottaggio perso con Modrić"
   },
   {
    "club": "AC Milan",
    "nome": "Modrić",
    "stato": "T",
-   "tit": 55,
-   "nota": "Leggermente favorito su Jashari secondo l'ultima lettura"
+   "tit": 80,
+   "nota": "Tornato in gruppo, le fonti lo vedono in regia dal 1º"
   },
   {
    "club": "AC Milan",
@@ -938,15 +686,15 @@
    "club": "AC Milan",
    "nome": "Bartesaghi",
    "stato": "T",
-   "tit": 10,
-   "nota": "Rientrato, partirà dalla panchina"
+   "tit": 70,
+   "nota": "Recuperato, indicato titolare sulla fascia sinistra"
   },
   {
    "club": "AC Milan",
    "nome": "Tomori",
    "stato": "T",
-   "tit": 10,
-   "nota": "Nessuna fonte lo vede titolare"
+   "tit": 85,
+   "nota": "Rientra nella difesa a tre al posto di Gila"
   },
   {
    "club": "AC Milan",
@@ -1008,15 +756,15 @@
    "club": "Parma",
    "nome": "Ndiaye",
    "stato": "T",
-   "tit": 70,
-   "nota": "Preferito a Diego Carlos dalla maggioranza"
+   "tit": 80,
+   "nota": "Indicato titolare nella difesa a tre"
   },
   {
    "club": "Parma",
    "nome": "Carlos D.",
    "stato": "T",
-   "tit": 40,
-   "nota": "Recuperato, titolare per alcune fonti"
+   "tit": 30,
+   "nota": "Ndiaye favorito in difesa"
   },
   {
    "club": "Parma",
@@ -1043,15 +791,15 @@
    "club": "Parma",
    "nome": "Caviglia",
    "stato": "T",
-   "tit": 50,
-   "nota": "Ballottaggio a tre con Bernabé e Sierro"
+   "tit": 40,
+   "nota": "In corsa con Bernabé per una maglia"
   },
   {
    "club": "Parma",
    "nome": "Bernabé",
    "stato": "T",
-   "tit": 35,
-   "nota": "Titolare per una sola fonte"
+   "tit": 55,
+   "nota": "Più fonti lo vedono in mediana dal 1º"
   },
   {
    "club": "Parma",
@@ -1078,8 +826,8 @@
    "club": "Parma",
    "nome": "Touré E.",
    "stato": "T",
-   "tit": 65,
-   "nota": "Titolare per le fonti lette, Lontani incalza"
+   "tit": 70,
+   "nota": "Favorito al fianco di Elphege"
   },
   {
    "club": "Parma",
@@ -1656,25 +1404,18 @@
    "nota": "Assente a lungo"
   },
   {
-   "club": "Genoa",
-   "nome": "Venturino",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Di nuovo disponibile dopo il lungo stop, al massimo spezzone"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Meichtry",
+   "club": "Juventus",
+   "nome": "Zhegrova",
    "stato": "T",
    "tit": 10,
-   "nota": "Solo alternativa in mezzo al campo"
+   "nota": "Convocato, possibile ingresso a gara in corso"
   },
   {
-   "club": "Torino",
-   "nome": "Fitz-Jim",
+   "club": "Juventus",
+   "nome": "Gatti",
    "stato": "T",
    "tit": 10,
-   "nota": "Outsider per un posto in mediana"
+   "nota": "Convocato, parte dalla panchina"
   }
  ]
 }

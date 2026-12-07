@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07T08:38:57Z",
+ "aggiornato": "2026-12-07T12:44:25Z",
  "giornata": 14,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -21,15 +21,15 @@
    "club": "Venezia",
    "nome": "Moreno",
    "stato": "T",
-   "tit": 60,
-   "nota": "Recuperato ma non al meglio, una fonte lo lascia fuori"
+   "tit": 55,
+   "nota": "In campo per tre fonti, insidia Bella-Kotchap"
   },
   {
    "club": "Venezia",
    "nome": "Bella-Kotchap",
    "stato": "T",
-   "tit": 40,
-   "nota": "Pronto se Moreno non ce la fa"
+   "tit": 45,
+   "nota": "Due fonti lo danno titolare al posto di Moreno"
   },
   {
    "club": "Venezia",
@@ -56,15 +56,15 @@
    "club": "Venezia",
    "nome": "Busio",
    "stato": "T",
-   "tit": 50,
-   "nota": "Testa a testa con Basic, fonti divise"
+   "tit": 60,
+   "nota": "Leggermente avanti su Basic per le fonti di oggi"
   },
   {
    "club": "Venezia",
    "nome": "Bašić",
    "stato": "T",
-   "tit": 50,
-   "nota": "Testa a testa con Busio, fonti divise"
+   "tit": 40,
+   "nota": "Titolare solo per due fonti"
   },
   {
    "club": "Venezia",
@@ -77,15 +77,15 @@
    "club": "Venezia",
    "nome": "Haps",
    "stato": "T",
-   "tit": 75,
-   "nota": "Titolare sulla fascia sinistra per la maggioranza"
+   "tit": 40,
+   "nota": "Fonti divise, Mazzocchi leggermente avanti"
   },
   {
    "club": "Venezia",
    "nome": "Mazzocchi",
    "stato": "T",
-   "tit": 25,
-   "nota": "Titolare per una sola fonte"
+   "tit": 60,
+   "nota": "Favorito su Haps per la maggioranza delle fonti"
   },
   {
    "club": "Venezia",
@@ -98,15 +98,15 @@
    "club": "Venezia",
    "nome": "Yeboah",
    "stato": "T",
-   "tit": 50,
-   "nota": "Ballottaggio aperto con Lauberbach"
+   "tit": 60,
+   "nota": "Tre fonti su cinque lo danno accanto ad Adams"
   },
   {
    "club": "Venezia",
    "nome": "Lauberbach",
    "stato": "T",
-   "tit": 50,
-   "nota": "Ballottaggio aperto con Yeboah, scelta all'ultimo"
+   "tit": 40,
+   "nota": "Alternativa a Yeboah, scelta all ultimo"
   },
   {
    "club": "Venezia",
@@ -147,36 +147,36 @@
    "club": "Sassuolo",
    "nome": "Ćaleta-Car",
    "stato": "T",
-   "tit": 80,
-   "nota": "Titolare, Candé unica alternativa"
+   "tit": 90,
+   "nota": "Titolare per tutte le fonti"
   },
   {
    "club": "Sassuolo",
    "nome": "Candé",
    "stato": "T",
-   "tit": 20,
-   "nota": "Alternativa a Ćaleta-Car"
+   "tit": 10,
+   "nota": "Riserva in difesa"
   },
   {
    "club": "Sassuolo",
    "nome": "Doig",
    "stato": "T",
-   "tit": 85,
-   "nota": "Titolare a sinistra per tutte le fonti"
+   "tit": 80,
+   "nota": "Titolare a sinistra, Obrador alternativa"
   },
   {
    "club": "Sassuolo",
    "nome": "Obrador",
    "stato": "T",
-   "tit": 15,
-   "nota": "Alternativa a Doig"
+   "tit": 20,
+   "nota": "Titolare per una sola fonte"
   },
   {
    "club": "Sassuolo",
    "nome": "Van der Brempt",
    "stato": "T",
-   "tit": 25,
-   "nota": "Gioca solo se D'Aversa passa alla difesa a tre"
+   "tit": 15,
+   "nota": "Gioca solo con la difesa a tre, ipotesi minoritaria"
   },
   {
    "club": "Sassuolo",
@@ -196,15 +196,15 @@
    "club": "Sassuolo",
    "nome": "Sulemana I.",
    "stato": "T",
-   "tit": 30,
-   "nota": "Titolare per una fonte, insidia Bakola"
+   "tit": 25,
+   "nota": "Titolare per una sola fonte"
   },
   {
    "club": "Sassuolo",
    "nome": "Bakola",
    "stato": "T",
-   "tit": 40,
-   "nota": "Fonti divise per la mezzala, leggermente avanti"
+   "tit": 70,
+   "nota": "Titolare a centrocampo per quasi tutte le fonti"
   },
   {
    "club": "Sassuolo",
@@ -224,15 +224,15 @@
    "club": "Sassuolo",
    "nome": "Bowie",
    "stato": "T",
-   "tit": 35,
-   "nota": "Una fonte lo dà avanti su Esposito"
+   "tit": 20,
+   "nota": "Solo una fonte lo preferisce a Esposito"
   },
   {
    "club": "Sassuolo",
    "nome": "Esposito",
    "stato": "T",
-   "tit": 60,
-   "nota": "Favorito come punta centrale"
+   "tit": 80,
+   "nota": "Punta centrale per quasi tutte le fonti"
   },
   {
    "club": "Sassuolo",
@@ -273,15 +273,15 @@
    "club": "Fiorentina",
    "nome": "De Gea",
    "stato": "T",
-   "tit": 85,
-   "nota": "Polpaccio a posto, titolare per tutte le fonti"
+   "tit": 80,
+   "nota": "In formazione ovunque, ma un paio di fonti lo danno in dubbio"
   },
   {
    "club": "Fiorentina",
    "nome": "Christensen",
    "stato": "T",
-   "tit": 15,
-   "nota": "Gioca solo in caso di ricaduta di De Gea"
+   "tit": 20,
+   "nota": "Pronto se De Gea non recupera del tutto"
   },
   {
    "club": "Fiorentina",
@@ -308,15 +308,15 @@
    "club": "Fiorentina",
    "nome": "Mário",
    "stato": "T",
-   "tit": 75,
-   "nota": "Favorito a sinistra"
+   "tit": 85,
+   "nota": "Favorito a sinistra su Valdepeñas"
   },
   {
    "club": "Fiorentina",
    "nome": "Valdepeñas",
    "stato": "T",
-   "tit": 25,
-   "nota": "Titolare per una sola fonte"
+   "tit": 15,
+   "nota": "Alternativa a Mario"
   },
   {
    "club": "Fiorentina",
@@ -329,29 +329,29 @@
    "club": "Fiorentina",
    "nome": "Fagioli",
    "stato": "T",
-   "tit": 30,
-   "nota": "Probabile panchina, titolare per una sola fonte"
+   "tit": 20,
+   "nota": "Alternativa a Oulai"
   },
   {
    "club": "Fiorentina",
    "nome": "Oulaï",
    "stato": "T",
-   "tit": 70,
-   "nota": "Avanti su Fagioli per le fonti più recenti"
+   "tit": 80,
+   "nota": "Avanti su Fagioli per tutte le fonti"
   },
   {
    "club": "Fiorentina",
    "nome": "Brescianini",
    "stato": "T",
-   "tit": 25,
-   "nota": "Alternativa a Gonçalves, probabile panchina"
+   "tit": 20,
+   "nota": "Titolare solo se si passa al 4-3-3"
   },
   {
    "club": "Fiorentina",
    "nome": "Gonçalves",
    "stato": "T",
-   "tit": 75,
-   "nota": "Trequartista titolare nel 4-2-3-1"
+   "tit": 80,
+   "nota": "Trequartista se resta il 4-2-3-1"
   },
   {
    "club": "Fiorentina",
@@ -476,15 +476,15 @@
    "club": "Cagliari",
    "nome": "Fadera",
    "stato": "T",
-   "tit": 50,
-   "nota": "Favorito sulla trequarti per due fonti"
+   "tit": 45,
+   "nota": "Due fonti lo vedono titolare sulla trequarti"
   },
   {
    "club": "Cagliari",
    "nome": "Fazzini",
    "stato": "T",
    "tit": 30,
-   "nota": "Alternativa a Fadera"
+   "nota": "Titolare per una fonte"
   },
   {
    "club": "Cagliari",
@@ -504,15 +504,15 @@
    "club": "Cagliari",
    "nome": "Nzola",
    "stato": "T",
-   "tit": 25,
-   "nota": "Titolare solo nel tridente, altrimenti panchina"
+   "tit": 20,
+   "nota": "Titolare solo nel tridente, ipotesi minoritaria"
   },
   {
    "club": "Cagliari",
    "nome": "Grandu",
    "stato": "T",
-   "tit": 15,
-   "nota": "Titolare per una sola fonte"
+   "tit": 10,
+   "nota": "Nessuna fonte recente lo indica titolare"
   },
   {
    "club": "Cagliari",
@@ -524,9 +524,9 @@
   {
    "club": "Cagliari",
    "nome": "Kofler",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Allenamento parziale, al massimo in panchina"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indicato tra gli indisponibili"
   },
   {
    "club": "Cagliari",

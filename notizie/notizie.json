@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08T08:42:02Z",
+ "aggiornato": "2026-12-08T12:39:03Z",
  "giornata": 15,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -1819,9 +1819,9 @@
   {
    "club": "Parma",
    "nome": "Romero",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Problema alla spalla, rientro previsto a gennaio"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Superata la lussazione alla spalla, torna tra i disponibili"
   },
   {
    "club": "Parma",
@@ -1883,8 +1883,8 @@
    "club": "Fiorentina",
    "nome": "Viery",
    "stato": "T",
-   "tit": 15,
-   "nota": "Verso il rientro, ipotesi terzino sinistro"
+   "tit": 10,
+   "nota": "Ancora out per il flessore, rientro più probabile dopo"
   },
   {
    "club": "Fiorentina",
@@ -2079,8 +2079,8 @@
    "club": "SSC Napoli",
    "nome": "De Bruyne",
    "stato": "T",
-   "tit": 50,
-   "nota": "Rientrato, verso il posto in Champions: occhio al minutaggio"
+   "tit": 45,
+   "nota": "Affaticamento muscolare, da valutare dopo la Champions"
   },
   {
    "club": "SSC Napoli",
@@ -2914,6 +2914,34 @@
    "stato": "T",
    "tit": 5,
    "nota": "Fastidio fisico, in dubbio"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Turati",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Colpo alla testa, tenuto fuori per precauzione"
+  },
+  {
+   "club": "Torino",
+   "nome": "Israel",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, rientro previsto più avanti"
+  },
+  {
+   "club": "Udinese",
+   "nome": "Ebosse",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Acciaccato alla caviglia, in dubbio"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Milik",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Non inserito nella lista per la Serie A"
   }
  ]
 }

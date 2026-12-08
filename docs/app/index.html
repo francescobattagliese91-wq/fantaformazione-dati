@@ -575,7 +575,9 @@ function parseRoster(txt,opt){const OCR=!!(opt&&opt.ocr);
  const bse=y=>norm(String(y.n).replace(/\s+[A-Za-zÀ-ÿ]\.$/,'')),lw=y=>{const w=String(y.full||'').trim().split(/\s+/);return norm(w[w.length-1]||'')};
  const strict=(name,r,club)=>{const nm=norm(name.replace(/\s+[A-Za-zÀ-ÿ]{1,3}\.?$/,''));const tries=[nm,...name.split(/\s+/).filter(w=>w.replace(/[^A-Za-zÀ-ÿ]/g,'').length>=4).map(norm)];
   for(const t of tries){if(t.length<3)continue;let c=D.filter(y=>bse(y)===t||lw(y)===t||norm(y.full||'')===t);if(club&&c.length>1){const f=c.filter(y=>y.club===club);if(f.length)c=f}if(r&&c.length>1){const f=c.filter(y=>y.r===r);if(f.length)c=f}
-   if(c.length===1)return c[0];if(c.length>1)return null}return null};
+   if(c.length===1)return c[0];if(c.length>1)return null}
+  if(club){for(const t of tries){if(t.length<5)continue;const c=D.filter(y=>y.club===club&&norm(String(y.full||'').split(/\s+/)[0])===t);if(c.length===1)return c[0]}}
+  return null};
  const look=(name,r,club)=>{if(OCR)return strict(name,r,club);let x=findData({n:name,r:r||'',club:club||''},{players:D});
   if(!x){const ws=name.split(/\s+/).filter(w=>w.replace('.','').length>=4);for(const w of ws.reverse()){let c2=D.filter(y=>norm(String(y.n).replace(/\s+[A-Za-zÀ-ÿ]\.$/,''))===norm(w)||norm(y.full||'').endsWith(norm(w)));
    if(club&&c2.length>1){const f=c2.filter(y=>y.club===club);if(f.length)c2=f}if(r&&c2.length>1){const f=c2.filter(y=>y.r===r);if(f.length)c2=f}if(c2.length===1){x=c2[0];break}}}
@@ -591,9 +593,15 @@ function parseRoster(txt,opt){const OCR=!!(opt&&opt.ocr);
   if(ws.length===1&&clubOf(ws[0])){const o=out[out.length-1];if(o&&!o.pid){const x=look(o.n,o.r,clubOf(ws[0]));if(x)Object.assign(o,{n:x.n,club:x.club,pid:x.id})}return}
   const name=ws.join(' ');if(name.replace(/[^A-Za-zÀ-ÿ]/g,'').length<3){skip.push(line.trim());return}
   const x=look(name,r||lastR,club);
-  if(x){if(!out.some(o=>o.pid===x.id))out.push({n:x.n,r:OCR?(r||pendR||x.r):(r||lastR||x.r),club:x.club,pid:x.id});pendR=null}
+  if(x){if(!out.some(o=>o.pid===x.id))out.push({n:x.n,r:OCR?(r||pendR||x.r):(r||lastR||x.r),exp:!!(r||pendR),club:x.club,pid:x.id});pendR=null}
   else if(!OCR&&(r||lastR))out.push({n:name,r:r||lastR,club:club||'',pid:null});
   else skip.push(line.trim())});
+ if(OCR&&out.length>=4){/* Leghe elenca la rosa in ordine di ruolo (P, D, C, A): correggo i ruoli fuori posto con l'ordine */
+  const RO=['P','D','C','A'],n=out.length,cost=(o,k)=>o.r===RO[k]?0:o.exp?3:1;const dp=out.map(()=>[0,0,0,0]),bk=out.map(()=>[0,0,0,0]);
+  for(let k=0;k<4;k++)dp[0][k]=cost(out[0],k);
+  for(let i=1;i<n;i++)for(let k=0;k<4;k++){let b=0;for(let j=1;j<=k;j++)if(dp[i-1][j]<dp[i-1][b])b=j;dp[i][k]=dp[i-1][b]+cost(out[i],k);bk[i][k]=b}
+  let k=0;for(let j=1;j<4;j++)if(dp[n-1][j]<dp[n-1][k])k=j;const bad=dp[n-1][k];
+  if(bad<=Math.max(2,Math.round(n*.25))){for(let i=n-1;i>=0;i--){if(out[i].r!==RO[k])out[i].fix=1;out[i].r=RO[k];k=bk[i][k]}}}
  return {out,skip}}
 function vRoster(t){
  if(!t)return '<p class="mute">Prima scegli la tua squadra.</p>';

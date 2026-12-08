@@ -559,16 +559,24 @@ function rosterTaken(lg,n,teamId){const k=norm(n);for(const t of lg.teams)if(t.i
 /* ---------- incolla la rosa: riconosce giocatori da testo copiato (Leghe, note, screenshot con Testo attivo) ---------- */
 const ROLEW={p:'P',por:'P',portiere:'P',portieri:'P',d:'D',dif:'D',difensore:'D',difensori:'D',c:'C',cen:'C',centrocampista:'C',centrocampisti:'C',a:'A',att:'A',attaccante:'A',attaccanti:'A'};
 async function loadTess(){if(window.Tesseract)return window.Tesseract;await new Promise((ok,ko)=>{const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';sc.onload=ok;sc.onerror=ko;document.head.appendChild(sc)});return window.Tesseract}
+async function prepImg(f){try{const url=URL.createObjectURL(f);const im=await new Promise((ok,ko)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=ko;i.src=url});
+ const k=im.width<1400?2:1,c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;const x=c.getContext('2d');x.drawImage(im,0,0,c.width,c.height);
+ const d=x.getImageData(0,0,c.width,c.height),a=d.data;let sum=0;for(let i=0;i<a.length;i+=4){const g=.299*a[i]+.587*a[i+1]+.114*a[i+2];a[i]=a[i+1]=a[i+2]=g;sum+=g}
+ const dark=sum/(a.length/4)<128;for(let i=0;i<a.length;i+=4){let g=a[i];if(dark)g=255-g;g=g<150?0:255;a[i]=a[i+1]=a[i+2]=g}x.putImageData(d,0,0);URL.revokeObjectURL(url);return c}catch(e){return f}}
 async function ocrFiles(files){if(!files.length||!ui.sheet||ui.sheet.kind!=='paste')return;const sh=ui.sheet;const setMsg=m=>{sh.ocr=m;if(ui.sheet===sh)renderSheet()};
  try{const cur=$('#pasteTxt');if(cur)sh.txt=cur.value;setMsg('Preparo la lettura (la prima volta scarica qualche MB)…');const T=await loadTess();const w=await T.createWorker('ita');let all='';
-  for(let i=0;i<files.length;i++){setMsg(`Leggo lo screenshot ${i+1} di ${files.length}…`);const {data}=await w.recognize(files[i]);all+='\n'+(data&&data.text||'')}
-  await w.terminate();sh.txt=((sh.txt||'')+'\n'+all).trim();sh.res=parseRoster(sh.txt);sh.ocr=`Letto: ${sh.res.out.length} giocatori riconosciuti. Controlla l'elenco qui sotto.`;if(ui.sheet===sh)renderSheet()}
+  for(let i=0;i<files.length;i++){setMsg(`Leggo lo screenshot ${i+1} di ${files.length}…`);const {data}=await w.recognize(await prepImg(files[i]));all+='\n'+(data&&data.text||'')}
+  await w.terminate();sh.txt=((sh.txt||'')+'\n'+all).trim();sh.res=parseRoster(sh.txt,{ocr:true});sh.ocrMode=true;sh.ocr=`Letto: ${sh.res.out.length} giocatori riconosciuti. Controlla l'elenco qui sotto.`;if(ui.sheet===sh)renderSheet()}
  catch(e){console.error(e);setMsg('Non sono riuscito a leggere lo screenshot (serve la connessione la prima volta). Prova con «Seleziona tutto» e «Copia» da Foto.')}}
-function parseRoster(txt){
+function parseRoster(txt,opt){const OCR=!!(opt&&opt.ocr);
  const D=S.data&&S.data.players||[],clubs=[...new Set(D.map(x=>x.club).filter(Boolean))];
  const clubOf=w=>{const n=norm(w);if(n.length<3)return null;return clubs.find(c=>norm(clubS(c))===n||norm(c)===n||(n.length===3&&norm(clubS(c)).slice(0,3)===n&&!/^[a-z]\.?$/.test(w)))||null};
- const out=[],skip=[];let lastR=null;
- const look=(name,r,club)=>{let x=findData({n:name,r:r||'',club:club||''},{players:D});
+ const out=[],skip=[];let lastR=null,pendR=null;
+ const bse=y=>norm(String(y.n).replace(/\s+[A-Za-zÀ-ÿ]\.$/,'')),lw=y=>{const w=String(y.full||'').trim().split(/\s+/);return norm(w[w.length-1]||'')};
+ const strict=(name,r,club)=>{const nm=norm(name.replace(/\s+[A-Za-zÀ-ÿ]{1,3}\.?$/,''));const tries=[nm,...name.split(/\s+/).filter(w=>w.replace(/[^A-Za-zÀ-ÿ]/g,'').length>=4).map(norm)];
+  for(const t of tries){if(t.length<3)continue;let c=D.filter(y=>bse(y)===t||lw(y)===t||norm(y.full||'')===t);if(club&&c.length>1){const f=c.filter(y=>y.club===club);if(f.length)c=f}if(r&&c.length>1){const f=c.filter(y=>y.r===r);if(f.length)c=f}
+   if(c.length===1)return c[0];if(c.length>1)return null}return null};
+ const look=(name,r,club)=>{if(OCR)return strict(name,r,club);let x=findData({n:name,r:r||'',club:club||''},{players:D});
   if(!x){const ws=name.split(/\s+/).filter(w=>w.replace('.','').length>=4);for(const w of ws.reverse()){let c2=D.filter(y=>norm(String(y.n).replace(/\s+[A-Za-zÀ-ÿ]\.$/,''))===norm(w)||norm(y.full||'').endsWith(norm(w)));
    if(club&&c2.length>1){const f=c2.filter(y=>y.club===club);if(f.length)c2=f}if(r&&c2.length>1){const f=c2.filter(y=>y.r===r);if(f.length)c2=f}if(c2.length===1){x=c2[0];break}}}
   return x};
@@ -577,14 +585,14 @@ function parseRoster(txt){
   let ws=raw.split(/\s+/),r=null,club=null;
   if(ws.length&&ROLEW[ws[0].toLowerCase()]&&!/\.$/.test(ws[0])){r=ROLEW[ws[0].toLowerCase()];ws=ws.slice(1)}
   if(ws.length&&ROLEW[ws[ws.length-1].toLowerCase()]&&ws.length>1&&!/\.$/.test(ws[ws.length-1])&&ws[ws.length-1].length>1){r=r||ROLEW[ws[ws.length-1].toLowerCase()];ws=ws.slice(0,-1)}
-  if(r&&ws.length)lastR=r;
+  if(r&&ws.length&&!OCR)lastR=r;if(OCR&&r&&!ws.length){if(/^[PDCA]$/.test(raw.trim()))pendR=r;r=null}
   const ci=ws.findIndex((w,i)=>i>0&&clubOf(w));if(ci>0){club=clubOf(ws[ci]);ws=ws.slice(0,ci)}
   if(!ws.length){if(r)lastR=r;else if(club&&out.length&&!out[out.length-1].pid){const o=out[out.length-1],x=look(o.n,o.r,club);if(x)Object.assign(o,{n:x.n,club:x.club,pid:x.id})}return}
   if(ws.length===1&&clubOf(ws[0])){const o=out[out.length-1];if(o&&!o.pid){const x=look(o.n,o.r,clubOf(ws[0]));if(x)Object.assign(o,{n:x.n,club:x.club,pid:x.id})}return}
   const name=ws.join(' ');if(name.replace(/[^A-Za-zÀ-ÿ]/g,'').length<3){skip.push(line.trim());return}
   const x=look(name,r||lastR,club);
-  if(x){if(!out.some(o=>o.pid===x.id))out.push({n:x.n,r:r||lastR||x.r,club:x.club,pid:x.id})}
-  else if(r||lastR)out.push({n:name,r:r||lastR,club:club||'',pid:null});
+  if(x){if(!out.some(o=>o.pid===x.id))out.push({n:x.n,r:OCR?(r||pendR||x.r):(r||lastR||x.r),club:x.club,pid:x.id});pendR=null}
+  else if(!OCR&&(r||lastR))out.push({n:name,r:r||lastR,club:club||'',pid:null});
   else skip.push(line.trim())});
  return {out,skip}}
 function vRoster(t){
@@ -873,7 +881,7 @@ const A={
   const b=document.querySelector(`[data-act="svT"][data-pid="${d.pid}"][data-team="${d.team}"]`);if(b){b.classList.toggle('on',on);const inp=b.parentNode.querySelector('input[data-vote]');if(inp&&on)inp.value=''}},
  pasteSheet:()=>{ui.sheet={kind:'paste'};renderSheet()},
  pasteDrop:d=>{ui.sheet.res.out.splice(+d.i,1);renderSheet()},
- pasteRead:()=>{const v=$('#pasteTxt').value;ui.sheet.txt=v;ui.sheet.res=parseRoster(v);renderSheet()},
+ pasteRead:()=>{const v=$('#pasteTxt').value;ui.sheet.txt=v;ui.sheet.res=parseRoster(v,{ocr:!!ui.sheet.ocrMode});renderSheet()},
  pasteAdd:()=>{const t=curTeam(),pr=ui.sheet&&ui.sheet.res;if(!t||!pr)return;let n=0;
   pr.out.forEach(x=>{if(t.players.some(p=>x.pid?p.pid===x.pid:norm(p.n)===norm(x.n)))return;const np=newPlayer(x.n,x.r);const dx=x.pid&&S.data?S.data.players.find(y=>y.id===x.pid):null;if(dx)fillFromData(np,dx);else np.club=x.club||'';t.players.push(np);n++});
   ui.sheet=null;ui.cache=null;commit();toast(n+' giocatori aggiunti')},

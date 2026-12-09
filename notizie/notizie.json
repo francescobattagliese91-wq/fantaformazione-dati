@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09T08:45:58Z",
+ "aggiornato": "2026-12-09T12:41:05Z",
  "giornata": 15,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -119,8 +119,8 @@
    "club": "Udinese",
    "nome": "Ebosse",
    "stato": "T",
-   "tit": 8,
-   "nota": "Acciaccato alla caviglia, recupero in forse"
+   "tit": 5,
+   "nota": "Botta alla caviglia, quasi certamente out"
   },
   {
    "club": "Udinese",
@@ -272,9 +272,9 @@
   {
    "club": "Frosinone",
    "nome": "Bîrligea",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Problema al bicipite femorale, difficile vederlo in campo"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Problema al flessore, non recupera"
   },
   {
    "club": "Frosinone",
@@ -322,8 +322,8 @@
    "club": "Cagliari",
    "nome": "Grandu",
    "stato": "T",
-   "tit": 55,
-   "nota": "Leggermente avanti a sinistra su Idrissi"
+   "tit": 50,
+   "nota": "Avanti a sinistra se Kofler non recupera"
   },
   {
    "club": "Cagliari",
@@ -336,8 +336,8 @@
    "club": "Cagliari",
    "nome": "Kofler",
    "stato": "T",
-   "tit": 10,
-   "nota": "Ancora sotto osservazione, al massimo panchina"
+   "tit": 40,
+   "nota": "Fastidio al ginocchio, una testata lo dà titolare"
   },
   {
    "club": "Cagliari",
@@ -504,8 +504,8 @@
    "club": "Venezia",
    "nome": "Sohm",
    "stato": "T",
-   "tit": 60,
-   "nota": "Recuperato dal malessere, favorito ma diffidato"
+   "tit": 65,
+   "nota": "Recuperato, favorito ma diffidato"
   },
   {
    "club": "Venezia",
@@ -567,8 +567,8 @@
    "club": "Venezia",
    "nome": "Correia",
    "stato": "T",
-   "tit": 12,
-   "nota": "Di nuovo disponibile ma parte dietro"
+   "tit": 5,
+   "nota": "Problema al flessore, molto difficile che ci sia"
   },
   {
    "club": "Venezia",
@@ -602,22 +602,22 @@
    "club": "Lecce",
    "nome": "Dembélé",
    "stato": "T",
-   "tit": 45,
-   "nota": "Può prendere il posto di Gaspar al centro"
+   "tit": 20,
+   "nota": "Altra opzione al centro della difesa"
   },
   {
    "club": "Lecce",
    "nome": "Jean",
    "stato": "T",
-   "tit": 40,
+   "tit": 30,
    "nota": "In corsa per sostituire Gaspar squalificato"
   },
   {
    "club": "Lecce",
    "nome": "Gabriel",
    "stato": "T",
-   "tit": 20,
-   "nota": "Solo in parte in gruppo, più probabile la panchina"
+   "tit": 50,
+   "nota": "Recuperabile dal problema muscolare, se la gioca per il centro"
   },
   {
    "club": "Lecce",
@@ -1147,9 +1147,9 @@
   {
    "club": "Bologna",
    "nome": "El Azzouzi O.",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Condizioni incerte, al massimo panchina"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Problema all'adduttore, non disponibile"
   },
   {
    "club": "Bologna",
@@ -1204,15 +1204,15 @@
    "club": "Lazio",
    "nome": "Tavares",
    "stato": "T",
-   "tit": 55,
-   "nota": "Ha finito il recupero, Gattuso spera di schierarlo dall'inizio"
+   "tit": 45,
+   "nota": "Problema al flessore, recupero in bilico"
   },
   {
    "club": "Lazio",
    "nome": "Pedraza",
    "stato": "T",
-   "tit": 45,
-   "nota": "Pronto a giocare a sinistra se Tavares non è al meglio"
+   "tit": 55,
+   "nota": "Leggermente favorito se Tavares non recupera"
   },
   {
    "club": "Lazio",
@@ -1232,14 +1232,14 @@
    "club": "Lazio",
    "nome": "Taylor",
    "stato": "T",
-   "tit": 70,
-   "nota": "Indicato titolare dalle fonti, ma va verificata la risposta fisica"
+   "tit": 65,
+   "nota": "Affaticamento, rientrato in parte in gruppo: da valutare"
   },
   {
    "club": "Lazio",
    "nome": "Rovella",
    "stato": "T",
-   "tit": 30,
+   "tit": 35,
    "nota": "Pronto se Taylor non dà garanzie"
   },
   {
@@ -1456,15 +1456,15 @@
    "club": "Inter",
    "nome": "Provedel",
    "stato": "T",
-   "tit": 60,
-   "nota": "Martínez gioca in Champions, probabile ritorno di Provedel"
+   "tit": 72,
+   "nota": "Martínez ha una contusione alla coscia: Provedel favorito"
   },
   {
    "club": "Inter",
    "nome": "Martínez J.",
    "stato": "T",
-   "tit": 40,
-   "nota": "Titolare a Dortmund, poi possibile alternanza"
+   "tit": 25,
+   "nota": "Contusione alla coscia, in dubbio per il Torino"
   },
   {
    "club": "Inter",
@@ -1581,9 +1581,9 @@
   {
    "club": "Inter",
    "nome": "Bastoni",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Problema al quadricipite, minima speranza di esserci"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Problema al quadricipite, salta il Torino"
   },
   {
    "club": "Inter",
@@ -1723,7 +1723,7 @@
    "nome": "Rodríguez R.",
    "stato": "T",
    "tit": 5,
-   "nota": "Fastidio ai flessori, indicato come indisponibile da più fonti"
+   "nota": "Problema al tendine, fortemente in dubbio"
   },
   {
    "club": "Torino",
@@ -2135,22 +2135,22 @@
    "club": "SSC Napoli",
    "nome": "Anguissa",
    "stato": "T",
-   "tit": 58,
-   "nota": "Riposato in Champions, favorito per il turnover"
+   "tit": 55,
+   "nota": "Pronto a giocare se De Bruyne o Gilmour rifiatano"
   },
   {
    "club": "SSC Napoli",
    "nome": "De Bruyne",
    "stato": "T",
-   "tit": 45,
-   "nota": "Rientrato e a segno col Brugge, ballottaggio con Anguissa"
+   "tit": 50,
+   "nota": "Fonti divise: titolare per alcune, in dubbio fisico per altre"
   },
   {
    "club": "SSC Napoli",
    "nome": "Lobotka",
-   "stato": "T",
-   "tit": 8,
-   "nota": "Vicino al rientro dalla caviglia, al massimo panchina"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Distorsione alla caviglia, rientro nella seconda metà di dicembre"
   },
   {
    "club": "SSC Napoli",
@@ -2197,9 +2197,9 @@
   {
    "club": "SSC Napoli",
    "nome": "Santos",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Vicino al rientro, al massimo un posto in panchina"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Lesione al flessore, fuori fino a fine mese"
   },
   {
    "club": "SSC Napoli",
@@ -2233,8 +2233,8 @@
    "club": "AC Milan",
    "nome": "Tomori",
    "stato": "T",
-   "tit": 70,
-   "nota": "Titolare in quasi tutte le probabili"
+   "tit": 60,
+   "nota": "Favorito, ma Gila e Pavlović spingono"
   },
   {
    "club": "AC Milan",
@@ -2253,9 +2253,9 @@
   {
    "club": "AC Milan",
    "nome": "Gila",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
+   "stato": "T",
+   "tit": 25,
+   "nota": "Infiammazione al tendine, recuperabile ma rischia la panchina"
   },
   {
    "club": "AC Milan",
@@ -2415,8 +2415,8 @@
    "club": "Atalanta",
    "nome": "Kessié",
    "stato": "T",
-   "tit": 65,
-   "nota": "Lombalgia, terapie in settimana: se recupera gioca, ma è un dubbio"
+   "tit": 58,
+   "nota": "Mal di schiena, resta in dubbio fino alla rifinitura"
   },
   {
    "club": "Atalanta",
@@ -2477,9 +2477,9 @@
   {
    "club": "Atalanta",
    "nome": "Raspadori",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Rientra dal problema alla coscia, ancora indietro"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Problema al flessore, salta il Genoa"
   },
   {
    "club": "Atalanta",
@@ -2493,7 +2493,7 @@
    "nome": "Kolašinac",
    "stato": "T",
    "tit": 15,
-   "nota": "Recuperato, si allena col gruppo ma parte dietro"
+   "nota": "Fastidio muscolare, recuperabile ma parte dietro"
   },
   {
    "club": "Atalanta",
@@ -2639,15 +2639,15 @@
    "club": "Genoa",
    "nome": "Baldanzi",
    "stato": "T",
-   "tit": 20,
-   "nota": "Polpaccio a posto, attende l'ultimo controllo: probabile panchina"
+   "tit": 15,
+   "nota": "Fastidio al polpaccio smaltito, partirà dalla panchina"
   },
   {
    "club": "Genoa",
    "nome": "Otoa",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Distorsione alla caviglia, De Rossi prova a recuperarlo"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Distorsione alla caviglia, difficile che ci sia"
   },
   {
    "club": "Genoa",
@@ -2737,8 +2737,8 @@
    "club": "Juventus",
    "nome": "Cambiaso",
    "stato": "T",
-   "tit": 85,
-   "nota": "Esterno sinistro titolare"
+   "tit": 70,
+   "nota": "Titolare per quasi tutte le fonti, Douglas Luiz l'alternativa"
   },
   {
    "club": "Juventus",
@@ -2772,15 +2772,15 @@
    "club": "Juventus",
    "nome": "Woltemade",
    "stato": "T",
-   "tit": 60,
-   "nota": "Fastidio al ginocchio, salta l'Europa League per esserci col Monza"
+   "tit": 50,
+   "nota": "Ginocchio da valutare: fonti divise tra lui ed Ekhator"
   },
   {
    "club": "Juventus",
    "nome": "Ekhator",
    "stato": "T",
-   "tit": 40,
-   "nota": "Prima scelta in attacco se Woltemade non recupera"
+   "tit": 50,
+   "nota": "Punta titolare se Woltemade non dà garanzie"
   },
   {
    "club": "Juventus",
@@ -2800,8 +2800,8 @@
    "club": "Juventus",
    "nome": "Luiz",
    "stato": "T",
-   "tit": 10,
-   "nota": "Alternativa in mediana"
+   "tit": 30,
+   "nota": "Una testata lo vede in mediana al posto di Cambiaso"
   },
   {
    "club": "Juventus",
@@ -2969,14 +2969,14 @@
    "nome": "Akinsanmiro",
    "stato": "T",
    "tit": 10,
-   "nota": "Si allena a parte, da valutare"
+   "nota": "Acciaccato, in dubbio per la Juve"
   },
   {
    "club": "Monza",
    "nome": "Ngonge",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Problema fisico, in dubbio"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Problema muscolare, rientro a fine dicembre"
   },
   {
    "club": "Monza",

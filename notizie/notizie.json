@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-11T08:41:27Z",
+ "aggiornato": "2026-12-11T12:47:02Z",
  "giornata": 15,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -28,15 +28,15 @@
    "club": "Udinese",
    "nome": "Alaba",
    "stato": "T",
-   "tit": 70,
-   "nota": "Zanetti lo candida: quasi tutti lo vedono titolare, ruolo da capire"
+   "tit": 78,
+   "nota": "Ultime voci lo danno titolare, ruolo tra difesa e mediana"
   },
   {
    "club": "Udinese",
    "nome": "Kabasele",
    "stato": "T",
-   "tit": 52,
-   "nota": "Metà delle fonti lo schiera, rischia se Alaba gioca dietro"
+   "tit": 50,
+   "nota": "Rischia se Alaba viene schierato in difesa"
   },
   {
    "club": "Udinese",
@@ -49,8 +49,8 @@
    "club": "Udinese",
    "nome": "Vojvoda",
    "stato": "T",
-   "tit": 65,
-   "nota": "Favorito sulla fascia, ma alcune fonti lo lasciano fuori"
+   "tit": 62,
+   "nota": "Favorito sulla fascia, una fonte lo lascia in panchina"
   },
   {
    "club": "Udinese",
@@ -70,8 +70,8 @@
    "club": "Udinese",
    "nome": "Zarraga",
    "stato": "T",
-   "tit": 58,
-   "nota": "Rischia il posto se Alaba viene schierato a centrocampo"
+   "tit": 50,
+   "nota": "Rischia se Alaba gioca in mezzo al campo"
   },
   {
    "club": "Udinese",
@@ -168,22 +168,22 @@
    "club": "Frosinone",
    "nome": "Monterisi",
    "stato": "T",
-   "tit": 82,
-   "nota": "Quasi sempre titolare, ma diffidato"
+   "tit": 75,
+   "nota": "Titolare per quasi tutte le fonti, diffidato"
   },
   {
    "club": "Frosinone",
    "nome": "Calvani",
    "stato": "T",
-   "tit": 58,
-   "nota": "Leggermente avanti su Cittadini"
+   "tit": 60,
+   "nota": "Leggermente avanti su Cittadini al centro"
   },
   {
    "club": "Frosinone",
    "nome": "Cittadini",
    "stato": "T",
-   "tit": 48,
-   "nota": "Ballottaggio aperto al centro della difesa"
+   "tit": 50,
+   "nota": "Ballottaggio aperto con Calvani"
   },
   {
    "club": "Frosinone",
@@ -259,8 +259,8 @@
    "club": "Frosinone",
    "nome": "Kvernadze",
    "stato": "T",
-   "tit": 8,
-   "nota": "Notizie discordanti: forse convocato ma al massimo panchina"
+   "tit": 5,
+   "nota": "Probabilmente non disponibile, al massimo panchina"
   },
   {
    "club": "Frosinone",
@@ -315,8 +315,8 @@
    "club": "Cagliari",
    "nome": "Kofler",
    "stato": "T",
-   "tit": 35,
-   "nota": "Lavora in parte col gruppo, due fonti lo danno titolare"
+   "tit": 30,
+   "nota": "Fastidio al ginocchio, lavora solo in parte col gruppo"
   },
   {
    "club": "Cagliari",
@@ -357,8 +357,8 @@
    "club": "Cagliari",
    "nome": "Fazzini",
    "stato": "T",
-   "tit": 78,
-   "nota": "Titolare per tutte le fonti, con qualche alternativa"
+   "tit": 65,
+   "nota": "Titolare per la maggioranza, ma una fonte preferisce Fadera"
   },
   {
    "club": "Cagliari",
@@ -371,8 +371,8 @@
    "club": "Cagliari",
    "nome": "Fadera",
    "stato": "T",
-   "tit": 12,
-   "nota": "Probabile panchina"
+   "tit": 35,
+   "nota": "Una fonte lo dà favorito su Fazzini"
   },
   {
    "club": "Cagliari",
@@ -1113,8 +1113,8 @@
    "club": "Bologna",
    "nome": "Miranda",
    "stato": "T",
-   "tit": 82,
-   "nota": "Recuperato, verso il rientro dal primo minuto"
+   "tit": 85,
+   "nota": "Recuperato, titolare a sinistra"
   },
   {
    "club": "Bologna",
@@ -1343,16 +1343,16 @@
   {
    "club": "AS Roma",
    "nome": "Mancini",
-   "stato": "T",
-   "tit": 70,
-   "nota": "Distorsione alla caviglia, dovrebbe farcela: decisione all'ultimo"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Lesione alla caviglia: salta il derby, stop lungo"
   },
   {
    "club": "AS Roma",
    "nome": "Balerdi",
    "stato": "T",
-   "tit": 30,
-   "nota": "Pronto se Mancini non recupera"
+   "tit": 92,
+   "nota": "Prende il posto dell'infortunato Mancini"
   },
   {
    "club": "AS Roma",
@@ -1379,8 +1379,8 @@
    "club": "AS Roma",
    "nome": "Ghilardi",
    "stato": "T",
-   "tit": 15,
-   "nota": "Idea per limitare Isaksen, ma resta indietro"
+   "tit": 20,
+   "nota": "Unica alternativa a Balerdi in difesa"
   },
   {
    "club": "AS Roma",
@@ -1582,15 +1582,15 @@
    "club": "Inter",
    "nome": "Esposito F.",
    "stato": "T",
-   "tit": 90,
-   "nota": "Senza Thuram gioca accanto a Lautaro"
+   "tit": 92,
+   "nota": "Senza Thuram titolare accanto a Lautaro"
   },
   {
    "club": "Inter",
    "nome": "Thuram M.",
    "stato": "T",
-   "tit": 2,
-   "nota": "Problema ai flessori, quasi certo il forfait"
+   "tit": 3,
+   "nota": "Problema al flessore, forfait quasi certo"
   },
   {
    "club": "Inter",
@@ -1751,7 +1751,7 @@
    "nome": "Cacciamani",
    "stato": "T",
    "tit": 3,
-   "nota": "In dubbio, difficile che ci sia"
+   "nota": "Lavora a parte, al massimo convocato"
   },
   {
    "club": "Torino",
@@ -2863,14 +2863,14 @@
    "club": "Monza",
    "nome": "Varela",
    "stato": "T",
-   "tit": 45,
-   "nota": "Problema muscolare, salta gli allenamenti: forte dubbio"
+   "tit": 52,
+   "nota": "Problema muscolare, filtra ottimismo ma resta in dubbio"
   },
   {
    "club": "Monza",
    "nome": "Cutrone",
    "stato": "T",
-   "tit": 55,
+   "tit": 48,
    "nota": "Pronto a partire titolare se Varela non recupera"
   },
   {

@@ -226,8 +226,11 @@ async function main() {
     if (nj.giornata === round && hours(new Date(nj.aggiornato), NOW) < 72) news = nj.giocatori || [];
     console.log(`Notizie: ${news.length} giocatori (${nj.aggiornato}, giornata ${nj.giornata})`);
   } catch { console.log('Notizie: nessun file'); }
-  const newsFor = (club, p) => { const c = nrm(club), full = nrm(p.name), sn = nrm(surname(p));
-    return news.find(x => nrm(x.club) === c && (nrm(x.nome) === sn || full.endsWith(nrm(x.nome)) || nrm(x.nome) === full)); };
+  const splitN = n => { const t = String(n || '').trim(); let m = t.match(/^(.*\S)\s+([A-Za-zÀ-ÿ]{1,3})\.$/); if (m) return { sur: nrm(m[1]), ini: nrm(m[2]) }; m = t.match(/^([A-Za-zÀ-ÿ]{1,3})\.\s*(.+)$/); if (m) return { sur: nrm(m[2]), ini: nrm(m[1]) }; return { sur: nrm(t), ini: '' }; };
+  const newsFor = (club, p) => { const c = nrm(club), full = nrm(p.name), sn = nrm(surname(p)), sh = nrm(p.short || '');
+    return news.find(x => { if (nrm(x.club) !== c) return false; const { sur, ini } = splitN(x.nome); if (!sur) return false;
+      const okName = sur === sn || sur === full || full.endsWith(sur) || (sh && sh.endsWith(sur));
+      return okName && (!ini || full.startsWith(ini) || sh.startsWith(ini)); }); };
   let newsUsed = 0;
 
   const out = [];

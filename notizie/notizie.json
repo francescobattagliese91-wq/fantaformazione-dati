@@ -1,281 +1,8 @@
 {
- "aggiornato": "2026-12-11T12:47:02Z",
+ "aggiornato": "2026-12-12T08:40:48Z",
  "giornata": 15,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
-  {
-   "club": "Udinese",
-   "nome": "Okoye",
-   "stato": "T",
-   "tit": 95,
-   "nota": "Titolare fisso in porta"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Solet",
-   "stato": "T",
-   "tit": 93,
-   "nota": "Titolare per tutte le fonti"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Abankwah",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare, in difesa o da esterno se gioca Palma"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Alaba",
-   "stato": "T",
-   "tit": 78,
-   "nota": "Ultime voci lo danno titolare, ruolo tra difesa e mediana"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Kabasele",
-   "stato": "T",
-   "tit": 50,
-   "nota": "Rischia se Alaba viene schierato in difesa"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Palma",
-   "stato": "T",
-   "tit": 28,
-   "nota": "Due quotidiani lo mettono nel terzetto difensivo"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Vojvoda",
-   "stato": "T",
-   "tit": 62,
-   "nota": "Favorito sulla fascia, una fonte lo lascia in panchina"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Karlström",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare in mediana, diffidato"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Kamara",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare per tutte le fonti"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Zarraga",
-   "stato": "T",
-   "tit": 50,
-   "nota": "Rischia se Alaba gioca in mezzo al campo"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Lovrić",
-   "stato": "T",
-   "tit": 82,
-   "nota": "Ora indicato titolare da tutte le fonti"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Gómez",
-   "stato": "T",
-   "tit": 18,
-   "nota": "Alternativa a Lovrić, più probabile la panchina"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Chakvetadze",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Nessuna fonte lo dà titolare"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Ekkelenkamp",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare per tutte le fonti"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Zaniolo",
-   "stato": "T",
-   "tit": 94,
-   "nota": "Unico punto fermo in attacco"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Bayo",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Panchina, utile solo a gara in corso"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Davis",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, rientro previsto a gennaio"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Gueye",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato fino a gennaio"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Zanoli",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Piotrowski",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Bertola",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, non disponibile"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Palmisani",
-   "stato": "T",
-   "tit": 95,
-   "nota": "Titolare fisso in porta"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Oyono",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare per tutte le fonti"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Monterisi",
-   "stato": "T",
-   "tit": 75,
-   "nota": "Titolare per quasi tutte le fonti, diffidato"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Calvani",
-   "stato": "T",
-   "tit": 60,
-   "nota": "Leggermente avanti su Cittadini al centro"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Cittadini",
-   "stato": "T",
-   "tit": 50,
-   "nota": "Ballottaggio aperto con Calvani"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Bracaglia",
-   "stato": "T",
-   "tit": 88,
-   "nota": "Titolare a sinistra per tutte le fonti"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Terzić",
-   "stato": "T",
-   "tit": 12,
-   "nota": "Probabile panchina"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Calò",
-   "stato": "T",
-   "tit": 93,
-   "nota": "Titolare per tutte le fonti"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Masini",
-   "stato": "T",
-   "tit": 85,
-   "nota": "Titolare per quasi tutte le fonti"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Cichella",
-   "stato": "T",
-   "tit": 15,
-   "nota": "Alternativa a Masini"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Ghedjemis",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare per tutte le fonti"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Schmid",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare per tutte le fonti"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Zerbin",
-   "stato": "T",
-   "tit": 85,
-   "nota": "Gioca al posto di Kvernadze"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Bobček",
-   "stato": "T",
-   "tit": 70,
-   "nota": "Tutte le fonti lo danno titolare, Raimondo vicino"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Raimondo",
-   "stato": "T",
-   "tit": 30,
-   "nota": "Rientrato, sfida aperta con Bobček"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Kvernadze",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Probabilmente non disponibile, al massimo panchina"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "El Azzouzi A.",
-   "stato": "T",
-   "tit": 4,
-   "nota": "Non più tra gli assenti per alcune fonti, al massimo panchina"
-  },
-  {
-   "club": "Frosinone",
-   "nome": "Bîrligea",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
   {
    "club": "Cagliari",
    "nome": "Caprile",
@@ -308,15 +35,15 @@
    "club": "Cagliari",
    "nome": "Grandu",
    "stato": "T",
-   "tit": 48,
-   "nota": "Favorito per l'ultimo posto in difesa"
+   "tit": 55,
+   "nota": "Favorito a sinistra in difesa, Kofler l'alternativa"
   },
   {
    "club": "Cagliari",
    "nome": "Kofler",
    "stato": "T",
-   "tit": 30,
-   "nota": "Fastidio al ginocchio, lavora solo in parte col gruppo"
+   "tit": 35,
+   "nota": "Insidia Grandu sulla fascia sinistra"
   },
   {
    "club": "Cagliari",
@@ -357,8 +84,8 @@
    "club": "Cagliari",
    "nome": "Fazzini",
    "stato": "T",
-   "tit": 65,
-   "nota": "Titolare per la maggioranza, ma una fonte preferisce Fadera"
+   "tit": 62,
+   "nota": "Avanti nel ballottaggio con Fadera"
   },
   {
    "club": "Cagliari",
@@ -392,8 +119,8 @@
    "club": "Cagliari",
    "nome": "Nzola",
    "stato": "T",
-   "tit": 78,
-   "nota": "Favorito in attacco per quasi tutte le fonti"
+   "tit": 72,
+   "nota": "Più fonti lo vedono titolare in attacco"
   },
   {
    "club": "Cagliari",
@@ -469,8 +196,8 @@
    "club": "Venezia",
    "nome": "Moreno",
    "stato": "T",
-   "tit": 85,
-   "nota": "Titolare per tutte le fonti, diffidato"
+   "tit": 82,
+   "nota": "Titolare in difesa per quasi tutte le fonti"
   },
   {
    "club": "Venezia",
@@ -482,9 +209,9 @@
   {
    "club": "Venezia",
    "nome": "Franjić",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Condizioni da verificare"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato"
   },
   {
    "club": "Venezia",
@@ -511,15 +238,15 @@
    "club": "Venezia",
    "nome": "Dagasso",
    "stato": "T",
-   "tit": 58,
-   "nota": "Leggero vantaggio su Sohm"
+   "tit": 42,
+   "nota": "Ballottaggio aperto con Sohm"
   },
   {
    "club": "Venezia",
    "nome": "Sohm",
    "stato": "T",
-   "tit": 42,
-   "nota": "Due fonti lo preferiscono a Dagasso, diffidato"
+   "tit": 58,
+   "nota": "Leggermente avanti su Dagasso a centrocampo"
   },
   {
    "club": "Venezia",
@@ -553,15 +280,15 @@
    "club": "Venezia",
    "nome": "Adams A.",
    "stato": "T",
-   "tit": 66,
-   "nota": "Avanti su Adorante per la maggioranza delle fonti"
+   "tit": 70,
+   "nota": "Favorito su Adorante accanto a Yeboah"
   },
   {
    "club": "Venezia",
    "nome": "Adorante",
    "stato": "T",
-   "tit": 38,
-   "nota": "In corsa per una maglia in attacco"
+   "tit": 32,
+   "nota": "Parte probabilmente dalla panchina"
   },
   {
    "club": "Venezia",
@@ -672,8 +399,8 @@
    "club": "Lecce",
    "nome": "Geubbels",
    "stato": "T",
-   "tit": 66,
-   "nota": "Favorito come punta, Štulić resta in corsa"
+   "tit": 72,
+   "nota": "Favorito su Štulić al centro dell'attacco"
   },
   {
    "club": "Lecce",
@@ -734,9 +461,9 @@
   {
    "club": "Lecce",
    "nome": "Kaba",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Lavora in parte col gruppo, al massimo panchina"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato"
   },
   {
    "club": "Sassuolo",
@@ -748,9 +475,9 @@
   {
    "club": "Sassuolo",
    "nome": "Turati",
-   "stato": "T",
-   "tit": 2,
-   "nota": "Da valutare dopo il colpo alla testa, comunque riserva"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato"
   },
   {
    "club": "Sassuolo",
@@ -791,15 +518,15 @@
    "club": "Sassuolo",
    "nome": "Doig",
    "stato": "T",
-   "tit": 58,
-   "nota": "Leggermente avanti su Obrador a sinistra"
+   "tit": 62,
+   "nota": "Avanti su Obrador sulla sinistra"
   },
   {
    "club": "Sassuolo",
    "nome": "Obrador",
    "stato": "T",
-   "tit": 42,
-   "nota": "Ballottaggio aperto con Doig"
+   "tit": 38,
+   "nota": "Alternativa a Doig"
   },
   {
    "club": "Sassuolo",
@@ -924,36 +651,36 @@
    "club": "Como",
    "nome": "Chalobah",
    "stato": "T",
-   "tit": 75,
-   "nota": "Avanti su Kempf per la maggioranza delle fonti"
+   "tit": 65,
+   "nota": "Favorito su Kempf in difesa"
   },
   {
    "club": "Como",
    "nome": "Kempf",
    "stato": "T",
-   "tit": 25,
-   "nota": "Probabile panchina"
+   "tit": 35,
+   "nota": "Alternativa a Chalobah"
   },
   {
    "club": "Como",
    "nome": "Valle",
    "stato": "T",
-   "tit": 52,
-   "nota": "Recuperato, sfida apertissima con Kaiki"
+   "tit": 45,
+   "nota": "Ballottaggio con Kaiki"
   },
   {
    "club": "Como",
    "nome": "Kaiki",
    "stato": "T",
-   "tit": 48,
-   "nota": "Ballottaggio alla pari con Valle a sinistra"
+   "tit": 55,
+   "nota": "Leggermente avanti su Valle a sinistra"
   },
   {
    "club": "Como",
    "nome": "Perrone",
    "stato": "T",
-   "tit": 80,
-   "nota": "Titolare in mediana per quasi tutte le fonti"
+   "tit": 75,
+   "nota": "Favorito su Ricci in mediana"
   },
   {
    "club": "Como",
@@ -966,15 +693,15 @@
    "club": "Como",
    "nome": "Ricci",
    "stato": "T",
-   "tit": 48,
-   "nota": "In corsa per un posto se Da Cunha scala in mezzo"
+   "tit": 40,
+   "nota": "Insidia Perrone"
   },
   {
    "club": "Como",
    "nome": "Diao",
    "stato": "T",
-   "tit": 55,
-   "nota": "Più fonti lo schierano esterno destro"
+   "tit": 60,
+   "nota": "Avanti nel ballottaggio sulla trequarti"
   },
   {
    "club": "Como",
@@ -1113,8 +840,8 @@
    "club": "Bologna",
    "nome": "Miranda",
    "stato": "T",
-   "tit": 85,
-   "nota": "Recuperato, titolare a sinistra"
+   "tit": 80,
+   "nota": "Titolare a sinistra per quasi tutti"
   },
   {
    "club": "Bologna",
@@ -1127,29 +854,29 @@
    "club": "Bologna",
    "nome": "Bernardeschi",
    "stato": "T",
-   "tit": 52,
-   "nota": "Ultime voci lo danno leggermente avanti su Orsolini"
+   "tit": 42,
+   "nota": "Ballottaggio con Orsolini"
   },
   {
    "club": "Bologna",
    "nome": "Orsolini",
    "stato": "T",
-   "tit": 48,
-   "nota": "Ballottaggio alla pari con Bernardeschi"
+   "tit": 58,
+   "nota": "Leggero vantaggio su Bernardeschi"
   },
   {
    "club": "Bologna",
    "nome": "Odgaard",
    "stato": "T",
-   "tit": 52,
-   "nota": "Titolare nelle ultime gare, lieve vantaggio su Piccoli"
+   "tit": 55,
+   "nota": "Favorito di poco su Piccoli"
   },
   {
    "club": "Bologna",
    "nome": "Piccoli",
    "stato": "T",
-   "tit": 46,
-   "nota": "Sfida aperta con Odgaard per il ruolo di punta"
+   "tit": 45,
+   "nota": "Ballottaggio con Odgaard in attacco"
   },
   {
    "club": "Bologna",
@@ -1225,15 +952,15 @@
    "club": "Lazio",
    "nome": "Pedraza",
    "stato": "T",
-   "tit": 55,
-   "nota": "Leggermente avanti: Tavares non al meglio"
+   "tit": 48,
+   "nota": "Se la gioca con Tavares"
   },
   {
    "club": "Lazio",
    "nome": "Tavares",
    "stato": "T",
-   "tit": 45,
-   "nota": "Recuperato ma non al top, può entrare a gara in corso"
+   "tit": 52,
+   "nota": "Rientrato, ballottaggio stretto con Pedraza"
   },
   {
    "club": "Lazio",
@@ -1351,8 +1078,8 @@
    "club": "AS Roma",
    "nome": "Balerdi",
    "stato": "T",
-   "tit": 92,
-   "nota": "Prende il posto dell'infortunato Mancini"
+   "tit": 93,
+   "nota": "Titolare al posto dell'infortunato Mancini"
   },
   {
    "club": "AS Roma",
@@ -1414,15 +1141,15 @@
    "club": "AS Roma",
    "nome": "Dybala",
    "stato": "T",
-   "tit": 55,
-   "nota": "Fonti divise con Mora, alcune lo vedono in panchina"
+   "tit": 52,
+   "nota": "In ballottaggio sulla trequarti"
   },
   {
    "club": "AS Roma",
    "nome": "Mora",
    "stato": "T",
-   "tit": 45,
-   "nota": "In corsa con Dybala sulla trequarti"
+   "tit": 30,
+   "nota": "Alternativa per la trequarti"
   },
   {
    "club": "AS Roma",
@@ -1435,8 +1162,8 @@
    "club": "AS Roma",
    "nome": "Pisilli",
    "stato": "T",
-   "tit": 12,
-   "nota": "Alternativa in mezzo o sulla trequarti"
+   "tit": 25,
+   "nota": "Possibile sorpresa sulla trequarti"
   },
   {
    "club": "AS Roma",
@@ -1477,15 +1204,15 @@
    "club": "Inter",
    "nome": "Provedel",
    "stato": "T",
-   "tit": 85,
-   "nota": "Scelto come portiere per quasi tutte le fonti"
+   "tit": 72,
+   "nota": "Favorito in porta, ma Martínez è in corsa"
   },
   {
    "club": "Inter",
    "nome": "Martínez J.",
    "stato": "T",
-   "tit": 15,
-   "nota": "Probabile panchina"
+   "tit": 30,
+   "nota": "Possibile scelta tra i pali"
   },
   {
    "club": "Inter",
@@ -1526,8 +1253,8 @@
    "club": "Inter",
    "nome": "Diouf",
    "stato": "T",
-   "tit": 15,
-   "nota": "Probabile panchina"
+   "tit": 22,
+   "nota": "Alternativa a Spence"
   },
   {
    "club": "Inter",
@@ -1547,8 +1274,8 @@
    "club": "Inter",
    "nome": "Stanković A.",
    "stato": "T",
-   "tit": 20,
-   "nota": "Una fonte lo vede titolare"
+   "tit": 25,
+   "nota": "Può giocare a centrocampo"
   },
   {
    "club": "Inter",
@@ -1666,8 +1393,8 @@
    "club": "Torino",
    "nome": "Ismajli",
    "stato": "T",
-   "tit": 40,
-   "nota": "Recuperato, gioca se c'è la difesa a tre"
+   "tit": 55,
+   "nota": "In corsa per una maglia in difesa"
   },
   {
    "club": "Torino",
@@ -1687,8 +1414,8 @@
    "club": "Torino",
    "nome": "Gineitis",
    "stato": "T",
-   "tit": 75,
-   "nota": "Titolare per più fonti"
+   "tit": 70,
+   "nota": "Titolare in mediana per gran parte delle fonti"
   },
   {
    "club": "Torino",
@@ -1827,36 +1554,36 @@
    "club": "Parma",
    "nome": "Bernabé",
    "stato": "T",
-   "tit": 50,
-   "nota": "Fonti divise a metà con Ordoñez"
+   "tit": 48,
+   "nota": "Se la gioca con Ordoñez"
   },
   {
    "club": "Parma",
    "nome": "Ordoñez",
    "stato": "T",
-   "tit": 50,
-   "nota": "Ballottaggio alla pari con Bernabé"
+   "tit": 52,
+   "nota": "Ballottaggio aperto con Bernabé"
   },
   {
    "club": "Parma",
    "nome": "Elphege",
    "stato": "T",
-   "tit": 80,
-   "nota": "In attacco per quasi tutte le fonti"
+   "tit": 75,
+   "nota": "Probabile titolare in attacco"
   },
   {
    "club": "Parma",
    "nome": "Lontani",
    "stato": "T",
-   "tit": 65,
-   "nota": "Favorito, ma Touré resta in corsa"
+   "tit": 55,
+   "nota": "Leggermente avanti su Touré"
   },
   {
    "club": "Parma",
    "nome": "Touré E.",
    "stato": "T",
-   "tit": 40,
-   "nota": "Alternativa a Lontani in attacco"
+   "tit": 50,
+   "nota": "Ballottaggio con Lontani in attacco"
   },
   {
    "club": "Parma",
@@ -1919,7 +1646,7 @@
    "nome": "Ranieri",
    "stato": "T",
    "tit": 85,
-   "nota": "Titolare, Viery unica alternativa"
+   "nota": "Titolare in difesa"
   },
   {
    "club": "Fiorentina",
@@ -2008,9 +1735,9 @@
   {
    "club": "Fiorentina",
    "nome": "Viery",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Tornato in parte in gruppo, al massimo panchina"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato"
   },
   {
    "club": "Fiorentina",
@@ -2072,22 +1799,22 @@
    "club": "SSC Napoli",
    "nome": "Spinazzola",
    "stato": "T",
-   "tit": 55,
-   "nota": "Leggermente avanti su Olivera a sinistra"
+   "tit": 48,
+   "nota": "Se la gioca con Olivera a sinistra"
   },
   {
    "club": "SSC Napoli",
    "nome": "Olivera",
    "stato": "T",
-   "tit": 45,
-   "nota": "Ballottaggio aperto con Spinazzola"
+   "tit": 52,
+   "nota": "Ballottaggio stretto con Spinazzola"
   },
   {
    "club": "SSC Napoli",
    "nome": "Politano",
    "stato": "T",
-   "tit": 60,
-   "nota": "Più fonti lo preferiscono a Favasuli"
+   "tit": 65,
+   "nota": "Favorito su Favasuli"
   },
   {
    "club": "SSC Napoli",
@@ -2107,8 +1834,8 @@
    "club": "SSC Napoli",
    "nome": "Gilmour",
    "stato": "T",
-   "tit": 70,
-   "nota": "Favorito, ma rientra Lobotka"
+   "tit": 65,
+   "nota": "Avanti su Lobotka in regia"
   },
   {
    "club": "SSC Napoli",
@@ -2212,22 +1939,22 @@
    "club": "AC Milan",
    "nome": "Tomori",
    "stato": "T",
-   "tit": 70,
-   "nota": "Favorito per sostituire Gila"
+   "tit": 65,
+   "nota": "In corsa per un posto in difesa"
   },
   {
    "club": "AC Milan",
    "nome": "Diawara",
    "stato": "T",
-   "tit": 30,
-   "nota": "Una sola fonte lo vede titolare"
+   "tit": 40,
+   "nota": "Possibile titolare se Gila non recupera"
   },
   {
    "club": "AC Milan",
    "nome": "Gila",
    "stato": "T",
-   "tit": 15,
-   "nota": "Ginocchio infiammato, in forte dubbio"
+   "tit": 20,
+   "nota": "Fastidio al ginocchio, a rischio per Napoli"
   },
   {
    "club": "AC Milan",
@@ -2394,15 +2121,15 @@
    "club": "Atalanta",
    "nome": "Pašalić",
    "stato": "T",
-   "tit": 65,
-   "nota": "Favorito se Kessié non recupera dalla lombalgia"
+   "tit": 50,
+   "nota": "Se la gioca con Kessié"
   },
   {
    "club": "Atalanta",
    "nome": "Kessié",
    "stato": "T",
-   "tit": 30,
-   "nota": "Lombalgia, non è partito per la coppa: in dubbio"
+   "tit": 52,
+   "nota": "Ballottaggio aperto con Pašalić"
   },
   {
    "club": "Atalanta",
@@ -2422,15 +2149,15 @@
    "club": "Atalanta",
    "nome": "Rowe",
    "stato": "T",
-   "tit": 50,
-   "nota": "Brillante in coppa, ballottaggio aperto con Zalewski"
+   "tit": 42,
+   "nota": "Alternativa a Zalewski"
   },
   {
    "club": "Atalanta",
    "nome": "Zalewski",
    "stato": "T",
-   "tit": 50,
-   "nota": "Fonti divise con Rowe per la fascia sinistra"
+   "tit": 60,
+   "nota": "Avanti su Rowe a sinistra"
   },
   {
    "club": "Atalanta",
@@ -2520,8 +2247,8 @@
    "club": "Genoa",
    "nome": "Sow",
    "stato": "T",
-   "tit": 60,
-   "nota": "Avanti su Wiafe in mediana"
+   "tit": 65,
+   "nota": "Favorito su Wiafe a centrocampo"
   },
   {
    "club": "Genoa",
@@ -2534,8 +2261,8 @@
    "club": "Genoa",
    "nome": "Mitaj",
    "stato": "T",
-   "tit": 62,
-   "nota": "Ora la maggior parte delle fonti lo dà titolare a sinistra"
+   "tit": 65,
+   "nota": "Avanti su El Shaarawy a sinistra"
   },
   {
    "club": "Genoa",
@@ -2625,15 +2352,15 @@
    "club": "Juventus",
    "nome": "Kelly",
    "stato": "T",
-   "tit": 65,
-   "nota": "Ora favorito su Lucumí, che ha giocato in coppa"
+   "tit": 45,
+   "nota": "Ballottaggio con Lucumí in difesa"
   },
   {
    "club": "Juventus",
    "nome": "Lucumí",
    "stato": "T",
-   "tit": 35,
-   "nota": "Titolare in coppa, lunedì probabile panchina"
+   "tit": 58,
+   "nota": "Leggermente avanti su Kelly"
   },
   {
    "club": "Juventus",
@@ -2660,15 +2387,15 @@
    "club": "Juventus",
    "nome": "Cambiaso",
    "stato": "T",
-   "tit": 75,
-   "nota": "Favorito a sinistra, Luiz possibile alternativa"
+   "tit": 68,
+   "nota": "Favorito su Douglas Luiz"
   },
   {
    "club": "Juventus",
    "nome": "Luiz",
    "stato": "T",
-   "tit": 25,
-   "nota": "Ha giocato in coppa, probabile panchina"
+   "tit": 35,
+   "nota": "Alternativa a Cambiaso"
   },
   {
    "club": "Juventus",
@@ -2772,15 +2499,15 @@
    "club": "Monza",
    "nome": "Thiam",
    "stato": "T",
-   "tit": 65,
-   "nota": "Favorito su Törnqvist tra i pali"
+   "tit": 70,
+   "nota": "Favorito in porta su Törnqvist"
   },
   {
    "club": "Monza",
    "nome": "Törnqvist",
    "stato": "T",
-   "tit": 35,
-   "nota": "Probabile panchina"
+   "tit": 30,
+   "nota": "Alternativa a Thiam"
   },
   {
    "club": "Monza",
@@ -2800,15 +2527,15 @@
    "club": "Monza",
    "nome": "Lucchesi",
    "stato": "T",
-   "tit": 75,
-   "nota": "Favorito su Carboni in difesa"
+   "tit": 60,
+   "nota": "Condizioni da verificare, Carboni pronto"
   },
   {
    "club": "Monza",
    "nome": "Carboni A.",
    "stato": "T",
-   "tit": 25,
-   "nota": "Alternativa a Lucchesi"
+   "tit": 40,
+   "nota": "Titolare se Lucchesi non recupera"
   },
   {
    "club": "Monza",
@@ -2863,15 +2590,15 @@
    "club": "Monza",
    "nome": "Varela",
    "stato": "T",
-   "tit": 52,
-   "nota": "Problema muscolare, filtra ottimismo ma resta in dubbio"
+   "tit": 58,
+   "nota": "Fastidio muscolare in settimana, dovrebbe farcela"
   },
   {
    "club": "Monza",
    "nome": "Cutrone",
    "stato": "T",
-   "tit": 48,
-   "nota": "Pronto a partire titolare se Varela non recupera"
+   "tit": 40,
+   "nota": "Pronto se Varela non recupera"
   },
   {
    "club": "Monza",

@@ -430,6 +430,7 @@ function oppXIOf(lg,opp,d){const players=opp.players,xi=d.xi.map(id=>players.fin
  const mod=mantra?d.mod:['D','C','A'].map(r=>xi.filter(p=>p.r===r).length).join('-');if(!mod||(mantra&&!MANTRA[mod]))return null;
  const base=lineup({players:xi},mod,lg.rules);if(!base||base.xi.length!==11)return null;
  const bench=(d.bench||[]).map(id=>players.find(p=>p.id===id)).filter(p=>p&&!d.xi.includes(p.id));return {...base,bench,real:true}}
+function xiErr(lg,t,x){const ps=x.xi.map(id=>t.players.find(p=>p.id===id)).filter(Boolean);if(ps.length!==11)return `Servono 11 titolari (ne hai ${ps.length})`;const g=ps.filter(p=>p.r==='P').length;if(g!==1)return g?`Hai ${g} portieri tra i titolari: ne serve uno solo`:'Serve un portiere tra i titolari';return isMantra(lg.rules)?'Questi titolari non stanno nel '+x.mod+': cambia modulo':'Non riesco a salvarla: controlla i ruoli'}
 function oppFixed(lg,opp){const d=lg.oppXI&&lg.oppXI[lg.g];if(!d||d.opp!==opp.id)return null;return oppXIOf(lg,opp,d)}
 function customLu(lg,me){const c=lg.custom;if(!S.pro||!c||c.g!==lg.g||!c.mod)return null;
  const xi=c.xi.map(id=>me.players.find(p=>p.id===id));if(xi.length!==11||xi.some(x=>!x))return null;
@@ -908,19 +909,19 @@ const A={
  setView:d=>{S.view=d.v;commit()},
  oppXISheet:()=>{const lg=L(),opp=teamById(lg,oppId(lg));if(!opp)return;const sv=lg.oppXI&&lg.oppXI[lg.g]&&lg.oppXI[lg.g].opp===opp.id?lg.oppXI[lg.g]:null;const pr=ui.cache&&ui.cache.a&&ui.cache.a.opp;
   const d=sv?{mod:sv.mod,xi:sv.xi.slice(),bench:(sv.bench||[]).slice()}:pr?{mod:pr.mod,xi:pr.xi.map(p=>p.id),bench:pr.bench.map(p=>p.id)}:{mod:modsOf(lg.rules)[0],xi:[],bench:[]};
-  ui.sheet={kind:'oppXI',d};renderSheet()},
+  const ok=id=>opp.players.some(p=>p.id===id);d.xi=d.xi.filter(ok);d.bench=d.bench.filter(ok);ui.sheet={kind:'oppXI',d};renderSheet()},
  oxSet:d=>{const x=ui.sheet.d,id=d.id;const had=d.s==='T'?x.xi.includes(id):x.bench.includes(id);x.xi=x.xi.filter(i=>i!==id);x.bench=x.bench.filter(i=>i!==id);
   if(!had){if(d.s==='T'){if(x.xi.length>=11){toast('Hai già 11 titolari: togline uno');x.bench.push(id)}else x.xi.push(id)}else x.bench.push(id)}renderSheet()},
  mySheet:()=>{const lg=L(),me=teamById(lg,lg.my);if(!me)return;const sv=lg.sent&&lg.sent[lg.g];const c=ui.cache&&ui.cache.a&&(ui.cache.locked||ui.cache.a.top&&ui.cache.a.top.lu);
   const d=sv?{mod:sv.mod,xi:sv.xi.slice(),bench:(sv.bench||[]).slice()}:c?{mod:c.mod,xi:c.xi.map(p=>p.id),bench:c.bench.map(p=>p.id)}:{mod:modsOf(lg.rules)[0],xi:[],bench:[]};
-  ui.sheet={kind:'oppXI',who:'me',d};renderSheet()},
+  const ok=id=>me.players.some(p=>p.id===id);d.xi=d.xi.filter(ok);d.bench=d.bench.filter(ok);ui.sheet={kind:'oppXI',who:'me',d};renderSheet()},
  confSent:()=>{const lg=L(),c=ui.cache&&ui.cache.a;const cl=customLu(lg,teamById(lg,lg.my))||(c&&c.top&&c.top.lu);if(!cl)return;lg.sent=lg.sent||{};
   lg.sent[lg.g]={mod:cl.mod,xi:cl.xi.map(p=>p.id),bench:cl.bench.map(p=>p.id),at:Date.now(),conf:true};commit();toast('Segnata come consegnata: non la cambio più')},
  oxSave:()=>{const lg=L();if(ui.sheet.who==='me'){const me=teamById(lg,lg.my),x=ui.sheet.d;const dd={mod:x.mod,xi:x.xi.slice(),bench:x.bench.slice()};const lu=oppXIOf(lg,me,dd);
-   if(!lu)return toast(x.xi.length!==11?'Servono 11 titolari':isMantra(lg.rules)?'Questi titolari non stanno nel '+x.mod+': cambia modulo':'Serve un portiere tra i titolari');
+   if(!lu)return toast(xiErr(lg,me,x));
    lg.sent=lg.sent||{};lg.sent[lg.g]={mod:lu.mod,xi:dd.xi,bench:dd.bench,at:Date.now(),conf:true};lg.custom=null;ui.sheet=null;ui.cache=null;commit();toast('Formazione consegnata salvata');return}
   const opp=teamById(lg,oppId(lg)),x=ui.sheet.d;if(!opp)return;const dd={opp:opp.id,mod:x.mod,xi:x.xi.slice(),bench:x.bench.slice()};
-  if(!oppXIOf(lg,opp,dd))return toast(x.xi.length!==11?'Servono 11 titolari':isMantra(lg.rules)?'Questi titolari non stanno nel '+x.mod+': cambia modulo':'Serve un portiere tra i titolari');
+  if(!oppXIOf(lg,opp,dd))return toast(xiErr(lg,opp,x));
   lg.oppXI=lg.oppXI||{};lg.oppXI[lg.g]=dd;ui.sheet=null;ui.cache=null;commit();toast('Uso la formazione vera di '+opp.name)},
  oxClear:()=>{const lg=L();if(lg.oppXI)delete lg.oppXI[lg.g];ui.sheet=null;ui.cache=null;commit();toast('Torno alla formazione prevista')},
  calDay:d=>{ui.sheet={kind:'opp',g:+d.g};renderSheet()},

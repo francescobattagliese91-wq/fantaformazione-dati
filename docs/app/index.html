@@ -607,11 +607,11 @@ function parseRoster(txt,opt){const OCR=!!(opt&&opt.ocr);
   let k=0;for(let j=1;j<4;j++)if(dp[n-1][j]<dp[n-1][k])k=j;const bad=dp[n-1][k];
   if(bad<=Math.max(2,Math.round(n*.25))){for(let i=n-1;i>=0;i--){if(out[i].r!==RO[k])out[i].fix=1;out[i].r=RO[k];k=bk[i][k]}}}
  return {out,skip}}
-function vRoster(t){
+function vRoster(t){const und=ui.undo&&ui.undo.t===t.id?`<div class="lock" style="margin:0 0 12px"><span class="grow">Hai tolto <b>${esc(ui.undo.p.n)}</b> dalla rosa.</span><button class="btn btn-s" data-act="undoDel">Annulla</button></div>`:'';
  if(!t)return '<p class="mute">Prima scegli la tua squadra.</p>';
  const mtH=isMantra((ui.wiz?ui.wiz.lg:L()).rules)?'<p class="small mute" style="margin:0 2px 10px">Lega Mantra: tocca ogni giocatore per impostare i suoi ruoli (Dc, Dd, E, M, C, T, W, A, Pc…).</p>':'';
  const c=r=>t.players.filter(p=>p.r===r).length;
- return mtH+`<div class="card"><div class="counts">${R.map(r=>`<span class="tag" style="${c(r)>=TARGET[r]?'background:var(--acc);color:#0a0a0a':''}">${RN[r]} ${c(r)}/${TARGET[r]}</span>`).join('')}</div>
+ return und+mtH+`<div class="card"><div class="counts">${R.map(r=>`<span class="tag" style="${c(r)>=TARGET[r]?'background:var(--acc);color:#0a0a0a':''}">${RN[r]} ${c(r)}/${TARGET[r]}</span>`).join('')}</div>
 <input id="pq" placeholder="Cerca un giocatore…" autocomplete="off" autocapitalize="words" value="${esc(ui.q)}" aria-label="Cerca un giocatore"><div id="res" class="res list">${resultsHTML(t)}</div><button class="btn btn-s btn-w" style="margin-top:10px" data-act="pasteSheet">Incolla la rosa intera</button></div>
 ${R.map(r=>{const ps=t.players.filter(p=>p.r===r);return ps.length?`<div class="card"><h3>${RN[r]} <span class="mute small">${ps.length}</span></h3><div class="list">${ps.map(p=>`<button class="it" data-act="player" data-team="${t.id}" data-id="${p.id}"><span class="dot r${r}">${r}</span><span class="grow">${esc(p.n)}${clubTag(p)}${isMantra((ui.wiz?ui.wiz.lg:L()).rules)&&p.r!=='P'?` <span class="tag">${p.mr&&p.mr.length?esc(p.mr.join(' · ')):'ruoli da impostare'}</span>`:''}</span><span class="small mute right">${info(p)}</span></button>`).join('')}</div></div>`:''}).join('')}`;
 }
@@ -644,9 +644,8 @@ function vForm(){
  /* Formazione consegnata: prima della prima partita della giornata salvo quella consigliata (o scelta con Pro);
     dopo il calcio d'inizio mostro quella, bloccata, con com'è andata e la probabilità aggiornata. */
  const dl=deadlineOf(lg),now=Date.now(),past=!!(S.data&&S.data.round&&saG(lg)<S.data.round),started=past||(!!dl&&now>=dl);let locked=null;
- if((started||(lg.sent&&lg.sent[lg.g]&&lg.sent[lg.g].conf))&&lg.sent&&lg.sent[lg.g]){const sv0=lg.sent[lg.g],sv={...sv0,xi:remapIds(me,sv0.xi,sv0.names),bench:remapIds(me,sv0.bench,sv0.names)};const base=lineup({players:me.players.filter(p=>!sv.xi.includes(p.id)).concat(sv.xi.map(id=>me.players.find(p=>p.id===id)).filter(Boolean))},sv.mod,lg.rules);
-  const xi=sv.xi.map(id=>me.players.find(p=>p.id===id));
-  if(base&&xi.every(Boolean)&&xi.length===base.xi.length){const rest=me.players.filter(p=>!sv.xi.includes(p.id));const bench=sv.bench.map(id=>rest.find(p=>p.id===id)).filter(Boolean);
+ if((started||(lg.sent&&lg.sent[lg.g]&&lg.sent[lg.g].conf))&&lg.sent&&lg.sent[lg.g]){const sv0=lg.sent[lg.g],sv={...sv0,xi:remapIds(me,sv0.xi,sv0.names),bench:remapIds(me,sv0.bench,sv0.names)};const xi0=sv.xi.map(id=>me.players.find(p=>p.id===id));const base=xi0.every(Boolean)?lineup({players:xi0},sv.mod,lg.rules):null;const xi=base?base.xi:[];
+  if(base&&xi.length===xi0.length&&xi.length===11){const rest=me.players.filter(p=>!sv.xi.includes(p.id));const bench=sv.bench.map(id=>rest.find(p=>p.id===id)).filter(Boolean);
    locked={...base,xi,bench:bench.concat(sortBench(rest.filter(p=>!bench.includes(p))))}}}
  ui.lockedNow=!!locked;if(locked&&ui.cache)ui.cache.locked=locked;
  const cl=locked?null:customLu(lg,me),cur=locked?evalLu(locked,lg.rules,a.oppT,a.world):cl?evalLu(cl,lg.rules,a.oppT,a.world):rec,hasOpp=a.oppMu!=null;
@@ -818,7 +817,7 @@ ${(()=>{const mt=matchOf(p);return mt?`<div class="card" style="margin:10px 0 0;
 ${myVotes(p).length?`<p class="small" style="margin-top:12px"><b>Voti veri inseriti:</b> ${Object.entries(p.votes).filter(([,x])=>x&&x.fv!=null).sort((a,b)=>b[0]-a[0]).slice(0,5).map(([g,x])=>g+'ª '+fmt(x.fv,1)).join(' · ')}</p>`:''}
 ${p.giocata?`<p class="small" style="color:var(--acc)"><b>${S.data&&S.data.round?S.data.round+'ª giornata: ':''}${p.giocata.min>0?`ha giocato ${p.giocata.min} minuti`:'non ha giocato'}</b>${p.giocata.min>0&&p.giocata.voto!=null?` · voto stimato ${fmt(p.giocata.voto,1)}`:''}${p.giocata.g?` · ${p.giocata.g} gol`:''}${p.giocata.a?` · ${p.giocata.a} assist`:''}${p.giocata.y?' · ammonito':''}${p.giocata.r?' · espulso':''}. La partita della sua squadra è finita.</p>`:''}${p.nota&&!p.giocata?`<p class="small" style="color:var(--acc)"><b>Ultime notizie:</b> ${esc(p.nota)}</p>`:''}${p.rientro?'<p class="small" style="color:var(--acc)"><b>Rientra da uno stop:</b> titolarità ridotta, rischia pochi minuti.</p>':''}${p.sub!=null?`<p class="small mute">Quando entra dalla panchina prende voto nel ${pct(p.svs??.5)} dei casi.</p>`:''}
 <p class="small mute">In dubbio dimezza la titolarità, l'allenamento a parte pure; differenziato la toglie del 15%. La fantamedia usata pesa 60% stagione e 40% ultime 5, poco affidabile con poche partite, poi aggiunge avversario, casa e calci da fermo.</p>
-<div class="grid2" style="margin-top:12px"><button class="btn btn-d" data-act="pDel">Togli dalla rosa</button><button class="btn btn-p" data-act="closeSheet">Fatto</button></div>`);
+${ui.view==='league'&&ui.tab==='form'&&!ui.wiz?'<button class="btn btn-p btn-w" style="margin-top:12px" data-act="closeSheet">Fatto</button>':`<div class="grid2" style="margin-top:12px"><button class="btn btn-d" data-act="pDel">${ui.sheet.delAsk?'Sicuro? Tocca di nuovo':'Togli dalla rosa'}</button><button class="btn btn-p" data-act="closeSheet">Fatto</button></div>`}`);
 }
 
 /* ---------- azioni ---------- */
@@ -922,7 +921,7 @@ const A={
   {const me0=teamById(lg,lg.my),xs=cl.xi.map(p=>p.id),bs=cl.bench.map(p=>p.id);lg.sent[lg.g]={mod:cl.mod,xi:xs,bench:bs,at:Date.now(),conf:true,names:sentNames(me0,xs.concat(bs))}}commit();toast('Segnata come consegnata: non la cambio più')},
  oxSave:()=>{const lg=L();if(ui.sheet.who==='me'){const me=teamById(lg,lg.my),x=ui.sheet.d;const dd={mod:x.mod,xi:x.xi.slice(),bench:x.bench.slice()};const lu=oppXIOf(lg,me,dd);
    if(!lu)return toast(xiErr(lg,me,x));
-   lg.sent=lg.sent||{};lg.sent[lg.g]={mod:lu.mod,xi:dd.xi,bench:dd.bench,at:Date.now(),conf:true,names:sentNames(me,dd.xi.concat(dd.bench))};lg.custom=null;ui.sheet=null;ui.cache=null;commit();toast('Formazione consegnata salvata');return}
+   lg.sent=lg.sent||{};lg.sent[lg.g]={mod:lu.mod,xi:lu.xi.map(p=>p.id),bench:dd.bench,at:Date.now(),conf:true,names:sentNames(me,dd.xi.concat(dd.bench))};lg.custom=null;ui.sheet=null;ui.cache=null;commit();toast('Formazione consegnata salvata');return}
   const opp=teamById(lg,oppId(lg)),x=ui.sheet.d;if(!opp)return;const dd={opp:opp.id,mod:x.mod,xi:x.xi.slice(),bench:x.bench.slice()};
   if(!oppXIOf(lg,opp,dd))return toast(xiErr(lg,opp,x));
   lg.oppXI=lg.oppXI||{};lg.oppXI[lg.g]=dd;ui.sheet=null;ui.cache=null;commit();toast('Uso la formazione vera di '+opp.name)},
@@ -949,7 +948,8 @@ const A={
  mrTog:d=>{const p=curP();let m=[...(p.mr||[])];if(m.includes(d.v))m=m.filter(x=>x!==d.v);else m.push(d.v);m=MROLES.filter(x=>m.includes(x));p.mr=m;if(m.length)p.r=rFromMr(m);commit()},
  pSet:d=>{if(d.f==='st')return A.pSt({k:d.v});const p=curP(),v=d.v;p[d.f]=d.f==='casa'?(v==='null'?null:v==='true'):d.f==='rig'?+v:v;commit()},
  pStep:d=>{const p=curP(),f=d.f,lim={tit:[0,100],sub:[0,100],pv:[0,38],fm:[2,14],fm5:[2,14],mv:[3,9]}[f];let base=p[f];if(f==='fm5'&&base==null)base=p.fm;p[f]=Math.round(Math.min(lim[1],Math.max(lim[0],base+ +d.d))*100)/100;commit()},
- pDel:()=>{const lg=tgtL(),t=teamById(lg,ui.sheet.teamId);t.players=t.players.filter(p=>p.id!==ui.sheet.id);if(lg.custom)lg.custom.xi=lg.custom.xi.filter(x=>x!==ui.sheet.id);ui.sheet=null;commit()},
+ pDel:()=>{if(!ui.sheet.delAsk){ui.sheet.delAsk=true;renderSheet();return}const lg=tgtL(),t=teamById(lg,ui.sheet.teamId);const gone=t.players.find(p=>p.id===ui.sheet.id);if(gone)ui.undo={lg:lg.id,t:t.id,p:gone,i:t.players.indexOf(gone)};t.players=t.players.filter(p=>p.id!==ui.sheet.id);if(lg.custom)lg.custom.xi=lg.custom.xi.filter(x=>x!==ui.sheet.id);ui.sheet=null;commit();toast((gone?gone.n:'Giocatore')+' tolto dalla rosa. Per rimetterlo: Annulla in cima alla rosa')},
+ undoDel:()=>{const u=ui.undo;if(!u)return;const lg=S.leagues.find(l=>l.id===u.lg),t=lg&&teamById(lg,u.t);if(t&&!t.players.some(p=>p.id===u.p.id))t.players.splice(Math.min(u.i,t.players.length),0,u.p);ui.undo=null;ui.cache=null;commit();toast(u.p.n+' rimesso in rosa')},
  swap:d=>{const lg=L(),me=teamById(lg,lg.my);const base=customLu(lg,me)||ui.cache.a.top.lu;let xi=base.xi.map(p=>p.id);const mod=base.mod;
   if(xi.includes(d.a))xi=xi.map(x=>x===d.a?d.b:x);else xi=xi.map(x=>x===d.b?d.a:x);
   lg.custom={g:lg.g,mod,xi};ui.sheet=null;ui.flash=[d.a,d.b];commit();toast('Formazione cambiata');setTimeout(()=>{ui.flash=[]},1600)},

@@ -430,6 +430,9 @@ function oppXIOf(lg,opp,d){const players=opp.players,xi=d.xi.map(id=>players.fin
  const mod=mantra?d.mod:['D','C','A'].map(r=>xi.filter(p=>p.r===r).length).join('-');if(!mod||(mantra&&!MANTRA[mod]))return null;
  const base=lineup({players:xi},mod,lg.rules);if(!base||base.xi.length!==11)return null;
  const bench=(d.bench||[]).map(id=>players.find(p=>p.id===id)).filter(p=>p&&!d.xi.includes(p.id));return {...base,bench,real:true}}
+function remapIds(t,ids,names){return (ids||[]).map(id=>{if(t.players.some(p=>p.id===id))return id;const nm=names&&names[id];if(!nm)return id;
+ const q=t.players.find(p=>(nm.pid&&p.pid===nm.pid))||t.players.find(p=>norm(p.n)===norm(nm.n));return q?q.id:id})}
+function sentNames(t,ids){const o={};ids.forEach(id=>{const p=t.players.find(q=>q.id===id);if(p)o[id]={n:p.n,pid:p.pid||null}});return o}
 function xiErr(lg,t,x){const ps=x.xi.map(id=>t.players.find(p=>p.id===id)).filter(Boolean);if(ps.length!==11)return `Servono 11 titolari (ne hai ${ps.length})`;const g=ps.filter(p=>p.r==='P').length;if(g!==1)return g?`Hai ${g} portieri tra i titolari: ne serve uno solo`:'Serve un portiere tra i titolari';return isMantra(lg.rules)?'Questi titolari non stanno nel '+x.mod+': cambia modulo':'Non riesco a salvarla: controlla i ruoli'}
 function oppFixed(lg,opp){const d=lg.oppXI&&lg.oppXI[lg.g];if(!d||d.opp!==opp.id)return null;return oppXIOf(lg,opp,d)}
 function customLu(lg,me){const c=lg.custom;if(!S.pro||!c||c.g!==lg.g||!c.mod)return null;
@@ -641,14 +644,14 @@ function vForm(){
  /* Formazione consegnata: prima della prima partita della giornata salvo quella consigliata (o scelta con Pro);
     dopo il calcio d'inizio mostro quella, bloccata, con com'è andata e la probabilità aggiornata. */
  const dl=deadlineOf(lg),now=Date.now(),past=!!(S.data&&S.data.round&&saG(lg)<S.data.round),started=past||(!!dl&&now>=dl);let locked=null;
- if((started||(lg.sent&&lg.sent[lg.g]&&lg.sent[lg.g].conf))&&lg.sent&&lg.sent[lg.g]){const sv=lg.sent[lg.g];const base=lineup({players:me.players.filter(p=>!sv.xi.includes(p.id)).concat(sv.xi.map(id=>me.players.find(p=>p.id===id)).filter(Boolean))},sv.mod,lg.rules);
+ if((started||(lg.sent&&lg.sent[lg.g]&&lg.sent[lg.g].conf))&&lg.sent&&lg.sent[lg.g]){const sv0=lg.sent[lg.g],sv={...sv0,xi:remapIds(me,sv0.xi,sv0.names),bench:remapIds(me,sv0.bench,sv0.names)};const base=lineup({players:me.players.filter(p=>!sv.xi.includes(p.id)).concat(sv.xi.map(id=>me.players.find(p=>p.id===id)).filter(Boolean))},sv.mod,lg.rules);
   const xi=sv.xi.map(id=>me.players.find(p=>p.id===id));
   if(base&&xi.every(Boolean)&&xi.length===base.xi.length){const rest=me.players.filter(p=>!sv.xi.includes(p.id));const bench=sv.bench.map(id=>rest.find(p=>p.id===id)).filter(Boolean);
    locked={...base,xi,bench:bench.concat(sortBench(rest.filter(p=>!bench.includes(p))))}}}
  ui.lockedNow=!!locked;if(locked&&ui.cache)ui.cache.locked=locked;
  const cl=locked?null:customLu(lg,me),cur=locked?evalLu(locked,lg.rules,a.oppT,a.world):cl?evalLu(cl,lg.rules,a.oppT,a.world):rec,hasOpp=a.oppMu!=null;
  if(dl&&!started){lg.sent=lg.sent||{};const ids=cur.lu.xi.map(p=>p.id),old=lg.sent[lg.g];
-  if(!(old&&old.conf)&&(!old||old.mod!==cur.lu.mod||old.xi.join()!==ids.join()||old.bench.join()!==cur.lu.bench.map(p=>p.id).join())){lg.sent[lg.g]={mod:cur.lu.mod,xi:ids,bench:cur.lu.bench.map(p=>p.id),at:now};save()}}
+  if(!(old&&old.conf)&&(!old||old.mod!==cur.lu.mod||old.xi.join()!==ids.join()||old.bench.join()!==cur.lu.bench.map(p=>p.id).join())){lg.sent[lg.g]={mod:cur.lu.mod,xi:ids,bench:cur.lu.bench.map(p=>p.id),at:now,names:sentNames(me,ids.concat(cur.lu.bench.map(p=>p.id)))};save()}}
  const dlTxt=dl?new Date(dl).toLocaleString('it-IT',{weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'}):'';
  const modL=x=>lg.rules.mod&&!isMantra(lg.rules)?`<div class="small" style="color:${x.mod==null?'var(--mute,#888)':x.modDone?'var(--acc)':'#ff9f1c'}">${x.mod==null?'modificatore: non scatta':'modificatore '+(x.mod>=0?'+':'')+fmt(x.mod)+(x.modDone?' (incluso)':' (provvisorio)')}</div>`:'';
  const oppBtn=hasOpp?`<button class="btn btn-s btn-w" style="margin-top:10px" data-act="oppXISheet">${a.opp&&a.opp.real?'Formazione di '+esc(opp.name)+': inserita da te · Modifica':'Inserisci la formazione vera di '+esc(opp.name)}</button>`:'';
@@ -738,7 +741,7 @@ function vCal(){
 
 /* ---------- fogli ---------- */
 let lastSheet=null;
-function sheet(html){const k=ui.sheet&&(ui.sheet.kind+(ui.sheet.id||''));const anim=k!==lastSheet;lastSheet=k;$('#sheet').innerHTML=`<div class="sheetbg" data-act="closeSheet"><div class="sheet${anim?' anim':''}">${html}</div></div>`}
+function sheet(html){const k=ui.sheet&&(ui.sheet.kind+(ui.sheet.id||''));const anim=k!==lastSheet;lastSheet=k;const old=$('#sheet .sheet'),y=!anim&&old?old.scrollTop:0;$('#sheet').innerHTML=`<div class="sheetbg" data-act="closeSheet"><div class="sheet${anim?' anim':''}">${html}</div></div>`;if(y){const n=$('#sheet .sheet');if(n)n.scrollTop=y}}
 function renderSheet(){
  CTX=ui.wiz?ui.wiz.lg:L();CAL=calib(CTX);const s=ui.sheet;if(!s){lastSheet=null;return $('#sheet').innerHTML=''}
  if(s.kind==='settings')return sheet(`<h2>Impostazioni</h2>${IOS&&!STANDALONE?'<div class="lock" style="margin:10px 0"><span class="grow"><b>Stai usando l\'app dal browser.</b> Su iPhone i dati del browser e quelli dell\'icona sono separati e il browser può cancellarli. Tocca Condividi → «Aggiungi alla schermata Home», apri l\'app dall\'icona e ripristina lì il backup.</span></div>':''}
@@ -913,13 +916,13 @@ const A={
  oxSet:d=>{const x=ui.sheet.d,id=d.id;const had=d.s==='T'?x.xi.includes(id):x.bench.includes(id);x.xi=x.xi.filter(i=>i!==id);x.bench=x.bench.filter(i=>i!==id);
   if(!had){if(d.s==='T'){if(x.xi.length>=11){toast('Hai già 11 titolari: togline uno');x.bench.push(id)}else x.xi.push(id)}else x.bench.push(id)}renderSheet()},
  mySheet:()=>{const lg=L(),me=teamById(lg,lg.my);if(!me)return;const sv=lg.sent&&lg.sent[lg.g];const c=ui.cache&&ui.cache.a&&(ui.cache.locked||ui.cache.a.top&&ui.cache.a.top.lu);
-  const d=sv?{mod:sv.mod,xi:sv.xi.slice(),bench:(sv.bench||[]).slice()}:c?{mod:c.mod,xi:c.xi.map(p=>p.id),bench:c.bench.map(p=>p.id)}:{mod:modsOf(lg.rules)[0],xi:[],bench:[]};
+  const d=sv?{mod:sv.mod,xi:remapIds(me,sv.xi,sv.names),bench:remapIds(me,sv.bench||[],sv.names)}:c?{mod:c.mod,xi:c.xi.map(p=>p.id),bench:c.bench.map(p=>p.id)}:{mod:modsOf(lg.rules)[0],xi:[],bench:[]};
   const ok=id=>me.players.some(p=>p.id===id);d.xi=d.xi.filter(ok);d.bench=d.bench.filter(ok);ui.sheet={kind:'oppXI',who:'me',d};renderSheet()},
  confSent:()=>{const lg=L(),c=ui.cache&&ui.cache.a;const cl=customLu(lg,teamById(lg,lg.my))||(c&&c.top&&c.top.lu);if(!cl)return;lg.sent=lg.sent||{};
-  lg.sent[lg.g]={mod:cl.mod,xi:cl.xi.map(p=>p.id),bench:cl.bench.map(p=>p.id),at:Date.now(),conf:true};commit();toast('Segnata come consegnata: non la cambio più')},
+  {const me0=teamById(lg,lg.my),xs=cl.xi.map(p=>p.id),bs=cl.bench.map(p=>p.id);lg.sent[lg.g]={mod:cl.mod,xi:xs,bench:bs,at:Date.now(),conf:true,names:sentNames(me0,xs.concat(bs))}}commit();toast('Segnata come consegnata: non la cambio più')},
  oxSave:()=>{const lg=L();if(ui.sheet.who==='me'){const me=teamById(lg,lg.my),x=ui.sheet.d;const dd={mod:x.mod,xi:x.xi.slice(),bench:x.bench.slice()};const lu=oppXIOf(lg,me,dd);
    if(!lu)return toast(xiErr(lg,me,x));
-   lg.sent=lg.sent||{};lg.sent[lg.g]={mod:lu.mod,xi:dd.xi,bench:dd.bench,at:Date.now(),conf:true};lg.custom=null;ui.sheet=null;ui.cache=null;commit();toast('Formazione consegnata salvata');return}
+   lg.sent=lg.sent||{};lg.sent[lg.g]={mod:lu.mod,xi:dd.xi,bench:dd.bench,at:Date.now(),conf:true,names:sentNames(me,dd.xi.concat(dd.bench))};lg.custom=null;ui.sheet=null;ui.cache=null;commit();toast('Formazione consegnata salvata');return}
   const opp=teamById(lg,oppId(lg)),x=ui.sheet.d;if(!opp)return;const dd={opp:opp.id,mod:x.mod,xi:x.xi.slice(),bench:x.bench.slice()};
   if(!oppXIOf(lg,opp,dd))return toast(xiErr(lg,opp,x));
   lg.oppXI=lg.oppXI||{};lg.oppXI[lg.g]=dd;ui.sheet=null;ui.cache=null;commit();toast('Uso la formazione vera di '+opp.name)},

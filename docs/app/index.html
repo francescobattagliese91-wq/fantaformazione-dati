@@ -207,7 +207,7 @@ const clubS=c=>String(c||'').replace(/^(AC|AS|SSC|US|FC|ACF|SS|UC)\s+/i,'').trim
 function svOf(p,g){const v=(p.votes||{})[g];return !!(v&&v.sv)}
 function gioc(p,g){if(g==null||g===S.data?.round)return p.giocata||null;return (p.played||{})[g]||null}
 function bmOf(p,g){const x=gioc(p,g);if(!x)return 0;return 3*(x.g||0)+(x.a||0)-.5*(x.y||0)-(x.r||0)-(p.r==='P'?(x.c||0):0)}
-function fvKnown(p,g){const v=(p.votes||{})[g];if(v&&v.fv!=null)return {fv:v.fv,v:v.v??(gioc(p,g)?v.fv-bmOf(p,g):v.fv)};const x=gioc(p,g);if(!x||!(x.min>0))return null;if(x.min<25&&!x.g&&!x.a&&!x.r)return null;/* sotto i 25 minuti senza gol, assist o rosso di solito è senza voto */
+function fvKnown(p,g){const v=(p.votes||{})[g];if(v&&v.sv)return null;if(v&&v.fv!=null)return {fv:v.fv,v:v.v??(gioc(p,g)?v.fv-bmOf(p,g):v.fv)};const x=gioc(p,g);if(!x||!(x.min>0))return null;if(x.min<25&&!x.g&&!x.a&&!x.r)return null;/* sotto i 25 minuti senza gol, assist o rosso di solito è senza voto */
  const vo=x.voto??6;return {fv:vo+3*(x.g||0)+(x.a||0)-.5*(x.y||0)-(x.r||0)-(p.r==='P'?(x.c||0):0),v:vo}}
 function liveScore(lu,rules,g){const mantra=isMantra(rules);let tot=0,real=0,subs=0;const used=new Set(),played=[],pending=[];
  lu.xi.forEach((p,i)=>{const k=fvKnown(p,g);if(k){tot+=k.fv;real+=k.fv;played.push({r:p.r,v:k.v});return}

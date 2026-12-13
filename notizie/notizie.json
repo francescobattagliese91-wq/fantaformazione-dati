@@ -1,294 +1,21 @@
 {
- "aggiornato": "2026-12-13T08:45:54Z",
+ "aggiornato": "2026-12-13T12:39:49Z",
  "giornata": 15,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
   {
-   "club": "Lazio",
-   "nome": "Mandas",
-   "stato": "T",
-   "tit": 93,
-   "nota": "Titolare in porta per tutte le fonti"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Floriani Mussolini",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Confermato terzino destro"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Provstgaard",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Centrale sicuro del derby"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Leite",
-   "stato": "T",
-   "tit": 52,
-   "nota": "Ballottaggio aperto con Doekhi, ultime voci lo favoriscono"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Doekhi",
-   "stato": "T",
-   "tit": 48,
-   "nota": "Se la gioca alla pari con Leite"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Tavares",
-   "stato": "T",
-   "tit": 50,
-   "nota": "Recuperato ma non al 100%, fonti divise con Pedraza"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Pedraza",
-   "stato": "T",
-   "tit": 50,
-   "nota": "Metà delle fonti lo danno titolare a sinistra"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Frattesi",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare a centrocampo"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Belahyane",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Regista confermato"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Taylor",
-   "stato": "T",
-   "tit": 85,
-   "nota": "Recuperato, in vantaggio su Rovella"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Rovella",
-   "stato": "T",
-   "tit": 15,
-   "nota": "Partirà dalla panchina"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Isaksen",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare sulla destra"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Noslin",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Punta centrale per tutte le fonti"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Zaccagni",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare a sinistra"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Pinamonti",
-   "stato": "T",
-   "tit": 12,
-   "nota": "Alternativa a gara in corso"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Guðmundsson",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Panchina"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Cancellieri",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Panchina"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Dele-Bashiru",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Squalificato"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Marušić",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunio muscolare, rientro nel 2027"
-  },
-  {
-   "club": "Lazio",
-   "nome": "Šutalo",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunio al bicipite femorale"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Svilar",
-   "stato": "T",
-   "tit": 95,
-   "nota": "Titolare fisso in porta"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Balerdi",
-   "stato": "T",
-   "tit": 93,
-   "nota": "Titolare, prende il posto di Mancini"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Ndicka",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare in difesa"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Hermoso",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Titolare nella difesa a tre"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Molina",
-   "stato": "T",
-   "tit": 75,
-   "nota": "Favorito sulla fascia, Ghilardi alternativa"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Ghilardi",
-   "stato": "T",
-   "tit": 25,
-   "nota": "Un'opzione sulla destra al posto di Molina"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Lulli",
-   "stato": "T",
-   "tit": 88,
-   "nota": "Titolare sulla fascia sinistra"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Cristante",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare in mediana"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Koné M.",
-   "stato": "T",
-   "tit": 85,
-   "nota": "Titolare ma reduce da influenza"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Soulé",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Titolare sulla trequarti"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Dybala",
-   "stato": "T",
-   "tit": 50,
-   "nota": "In corsa per un posto dietro la punta"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Pisilli",
-   "stato": "T",
-   "tit": 30,
-   "nota": "Terzo incomodo sulla trequarti"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Mora",
-   "stato": "T",
-   "tit": 25,
-   "nota": "Indicato titolare solo da una fonte"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Malen",
-   "stato": "T",
-   "tit": 93,
-   "nota": "Punta titolare"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "de Roon",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Panchina"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Mancini",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Distorsione alla caviglia, fuori a lungo"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Wesley",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato all'adduttore"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Rensch",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, rientro nel 2027"
-  },
-  {
-   "club": "AS Roma",
-   "nome": "Pellegrini L.",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, punta la prossima giornata"
-  },
-  {
    "club": "Inter",
    "nome": "Martínez J.",
    "stato": "T",
-   "tit": 60,
-   "nota": "Leggermente favorito su Provedel in porta"
+   "tit": 70,
+   "nota": "Titolare in porta per due fonti su tre"
   },
   {
    "club": "Inter",
    "nome": "Provedel",
    "stato": "T",
-   "tit": 40,
-   "nota": "Ballottaggio per la porta con Martínez"
+   "tit": 30,
+   "nota": "Alternativa in porta a Martínez"
   },
   {
    "club": "Inter",
@@ -302,35 +29,35 @@
    "nome": "Pavard",
    "stato": "T",
    "tit": 75,
-   "nota": "Probabile titolare con Bisseck in dubbio"
+   "nota": "Titolare con Bisseck fuori"
   },
   {
    "club": "Inter",
    "nome": "Stones",
    "stato": "T",
-   "tit": 65,
-   "nota": "In corsa per un posto nella difesa a tre"
+   "tit": 70,
+   "nota": "Favorito per un posto nella difesa a tre"
   },
   {
    "club": "Inter",
    "nome": "Bisseck",
-   "stato": "T",
-   "tit": 12,
-   "nota": "Problema fisico e assenza segnalata, rischia di non esserci"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Escluso dai convocati dopo un incidente stradale"
   },
   {
    "club": "Inter",
    "nome": "Diouf",
    "stato": "T",
-   "tit": 55,
-   "nota": "Ballottaggio apertissimo con Spence"
+   "tit": 60,
+   "nota": "Leggermente avanti su Spence"
   },
   {
    "club": "Inter",
    "nome": "Spence",
    "stato": "T",
-   "tit": 45,
-   "nota": "Se la gioca con Diouf a destra"
+   "tit": 40,
+   "nota": "Ballottaggio con Diouf a destra"
   },
   {
    "club": "Inter",
@@ -350,14 +77,14 @@
    "club": "Inter",
    "nome": "Mkhitaryan",
    "stato": "T",
-   "tit": 40,
-   "nota": "In corsa per una maglia in mezzo"
+   "tit": 45,
+   "nota": "Lieve vantaggio su Jones in mediana"
   },
   {
    "club": "Inter",
    "nome": "Jones",
    "stato": "T",
-   "tit": 45,
+   "tit": 35,
    "nota": "In ballottaggio a centrocampo"
   },
   {
@@ -365,7 +92,7 @@
    "nome": "Stanković A.",
    "stato": "T",
    "tit": 25,
-   "nota": "Possibile sorpresa in mediana"
+   "nota": "Una fonte lo vede titolare a sorpresa"
   },
   {
    "club": "Inter",
@@ -518,15 +245,15 @@
    "club": "Torino",
    "nome": "Simeone",
    "stato": "T",
-   "tit": 60,
-   "nota": "Ballottaggio con Zapata per la seconda punta"
+   "tit": 55,
+   "nota": "Ballottaggio con Zapata, fonti divise"
   },
   {
    "club": "Torino",
    "nome": "Zapata",
    "stato": "T",
-   "tit": 40,
-   "nota": "Una fonte lo dà avanti su Simeone"
+   "tit": 45,
+   "nota": "Una fonte recente lo dà avanti su Simeone"
   },
   {
    "club": "Torino",
@@ -574,8 +301,8 @@
    "club": "Parma",
    "nome": "Carlos D.",
    "stato": "T",
-   "tit": 15,
-   "nota": "Problema alla gamba, l'ultima fonte lo dà fuori"
+   "tit": 20,
+   "nota": "Problema alla gamba, la fonte più recente lo dà fuori"
   },
   {
    "club": "Parma",
@@ -861,8 +588,8 @@
    "club": "SSC Napoli",
    "nome": "Beukema",
    "stato": "T",
-   "tit": 90,
-   "nota": "Titolare in difesa"
+   "tit": 75,
+   "nota": "Titolare per due fonti, l'ultima lo lascia fuori"
   },
   {
    "club": "SSC Napoli",
@@ -875,8 +602,8 @@
    "club": "SSC Napoli",
    "nome": "Badiashile",
    "stato": "T",
-   "tit": 22,
-   "nota": "Possibile titolare con la difesa a quattro"
+   "tit": 35,
+   "nota": "Titolare nella difesa a quattro per la fonte più recente"
   },
   {
    "club": "SSC Napoli",
@@ -896,15 +623,15 @@
    "club": "SSC Napoli",
    "nome": "De Bruyne",
    "stato": "T",
-   "tit": 75,
-   "nota": "Avanti su Anguissa, ha segnato in Champions"
+   "tit": 82,
+   "nota": "Avanti su Anguissa in tutte le fonti"
   },
   {
    "club": "SSC Napoli",
    "nome": "Anguissa",
    "stato": "T",
-   "tit": 35,
-   "nota": "Insidia De Bruyne e Gilmour"
+   "tit": 25,
+   "nota": "Verso la panchina secondo le ultime"
   },
   {
    "club": "SSC Napoli",
@@ -1015,8 +742,8 @@
    "club": "AC Milan",
    "nome": "Tomori",
    "stato": "T",
-   "tit": 88,
-   "nota": "Titolare, specie se manca Gila"
+   "tit": 72,
+   "nota": "Titolare se Gila non parte dall'inizio"
   },
   {
    "club": "AC Milan",
@@ -1029,15 +756,15 @@
    "club": "AC Milan",
    "nome": "Gila",
    "stato": "T",
-   "tit": 8,
-   "nota": "Infiammazione al ginocchio, quasi certamente fuori"
+   "tit": 40,
+   "nota": "Recuperato e convocato, possibile titolare"
   },
   {
    "club": "AC Milan",
    "nome": "Diawara",
    "stato": "T",
-   "tit": 25,
-   "nota": "Alternativa in difesa"
+   "tit": 35,
+   "nota": "Possibile esterno se Bartesaghi riposa"
   },
   {
    "club": "AC Milan",
@@ -1050,8 +777,8 @@
    "club": "AC Milan",
    "nome": "Bartesaghi",
    "stato": "T",
-   "tit": 78,
-   "nota": "Titolare a sinistra"
+   "tit": 65,
+   "nota": "Titolare a sinistra per quasi tutte le fonti"
   },
   {
    "club": "AC Milan",
@@ -1071,15 +798,15 @@
    "club": "AC Milan",
    "nome": "Cisse",
    "stato": "T",
-   "tit": 60,
-   "nota": "Favorito per la trequarti al posto di Rabiot"
+   "tit": 50,
+   "nota": "Ballottaggio con Jashari per il posto di Rabiot"
   },
   {
    "club": "AC Milan",
    "nome": "Jashari",
    "stato": "T",
-   "tit": 45,
-   "nota": "Se la gioca con Cisse, in gol nell'ultimo turno"
+   "tit": 50,
+   "nota": "Favorito dalla fonte più recente su Cisse"
   },
   {
    "club": "AC Milan",
@@ -1190,22 +917,22 @@
    "club": "Atalanta",
    "nome": "Éderson",
    "stato": "T",
-   "tit": 75,
-   "nota": "Titolare per due fonti su tre"
+   "tit": 85,
+   "nota": "Titolare in mediana"
   },
   {
    "club": "Atalanta",
    "nome": "Pašalić",
    "stato": "T",
-   "tit": 70,
-   "nota": "Favorito per la mediana"
+   "tit": 50,
+   "nota": "Ballottaggio con Kessié in mediana"
   },
   {
    "club": "Atalanta",
    "nome": "Kessié",
    "stato": "T",
-   "tit": 35,
-   "nota": "Lombalgia, in dubbio"
+   "tit": 55,
+   "nota": "Superata la lombalgia, contende il posto a Pašalić"
   },
   {
    "club": "Atalanta",
@@ -1310,7 +1037,7 @@
    "nome": "Otoa",
    "stato": "T",
    "tit": 5,
-   "nota": "Problema alla caviglia"
+   "nota": "Problema alla caviglia, in dubbio"
   },
   {
    "club": "Genoa",

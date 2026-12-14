@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T08:39:20Z",
+ "aggiornato": "2026-12-14T12:39:00Z",
  "giornata": 15,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -49,15 +49,15 @@
    "club": "Atalanta",
    "nome": "Pašalić",
    "stato": "T",
-   "tit": 45,
-   "nota": "Può partire lui se Sarri gestisce Kessié"
+   "tit": 40,
+   "nota": "Alternativa a Kessié in mediana"
   },
   {
    "club": "Atalanta",
    "nome": "Kessié",
    "stato": "T",
-   "tit": 55,
-   "nota": "Smaltita la lombalgia, favorito ma Pašalić resta in corsa"
+   "tit": 60,
+   "nota": "Rientrato dalla lombalgia, favorito su Pašalić"
   },
   {
    "club": "Atalanta",
@@ -77,15 +77,15 @@
    "club": "Atalanta",
    "nome": "Rowe",
    "stato": "T",
-   "tit": 50,
-   "nota": "Testate divise con Zalewski sulla trequarti"
+   "tit": 52,
+   "nota": "Fonti divise con Zalewski, leggero vantaggio"
   },
   {
    "club": "Atalanta",
    "nome": "Zalewski",
    "stato": "T",
-   "tit": 50,
-   "nota": "Titolare per la fonte più recente, alla pari con Rowe"
+   "tit": 48,
+   "nota": "Fonti divise con Rowe sulla trequarti"
   },
   {
    "club": "Atalanta",
@@ -161,8 +161,8 @@
    "club": "Genoa",
    "nome": "Otoa",
    "stato": "T",
-   "tit": 5,
-   "nota": "In miglioramento ma non ancora al top"
+   "tit": 8,
+   "nota": "Torna tra i convocati, al massimo panchina"
   },
   {
    "club": "Genoa",
@@ -196,14 +196,14 @@
    "club": "Genoa",
    "nome": "Mitaj",
    "stato": "T",
-   "tit": 65,
-   "nota": "Avanti su El Shaarawy a sinistra"
+   "tit": 70,
+   "nota": "Favorito su El Shaarawy a sinistra"
   },
   {
    "club": "Genoa",
    "nome": "El Shaarawy",
    "stato": "T",
-   "tit": 35,
+   "tit": 30,
    "nota": "In ballottaggio con Mitaj"
   },
   {
@@ -287,15 +287,15 @@
    "club": "Juventus",
    "nome": "Kelly",
    "stato": "T",
-   "tit": 60,
-   "nota": "Leggermente favorito su Lucumí per il terzo posto dietro"
+   "tit": 50,
+   "nota": "Testate divise a metà con Lucumí in difesa"
   },
   {
    "club": "Juventus",
    "nome": "Lucumí",
    "stato": "T",
-   "tit": 40,
-   "nota": "Alternativa a Kelly, una fonte li dà alla pari"
+   "tit": 50,
+   "nota": "Testate divise a metà con Kelly in difesa"
   },
   {
    "club": "Juventus",
@@ -434,14 +434,14 @@
    "club": "Monza",
    "nome": "Thiam",
    "stato": "T",
-   "tit": 72,
-   "nota": "Davanti a Törnqvist nelle gerarchie"
+   "tit": 80,
+   "nota": "Preferito a Törnqvist da tutte le fonti"
   },
   {
    "club": "Monza",
    "nome": "Törnqvist",
    "stato": "T",
-   "tit": 28,
+   "tit": 20,
    "nota": "Alternativa in porta"
   },
   {
@@ -462,15 +462,15 @@
    "club": "Monza",
    "nome": "Carboni A.",
    "stato": "T",
-   "tit": 50,
-   "nota": "Testate divise con Goglichidze in difesa"
+   "tit": 75,
+   "nota": "Quasi tutte le fonti lo danno titolare"
   },
   {
    "club": "Monza",
    "nome": "Goglichidze",
    "stato": "T",
-   "tit": 50,
-   "nota": "Testate divise con Carboni in difesa"
+   "tit": 25,
+   "nota": "Alternativa a Carboni"
   },
   {
    "club": "Monza",
@@ -525,15 +525,15 @@
    "club": "Monza",
    "nome": "Varela",
    "stato": "T",
-   "tit": 55,
-   "nota": "Fastidio muscolare in settimana, decisione all'ultimo"
+   "tit": 70,
+   "nota": "Convocato dopo il fastidio, dovrebbe partire dal 1°"
   },
   {
    "club": "Monza",
    "nome": "Cutrone",
    "stato": "T",
-   "tit": 45,
-   "nota": "Pronto a sostituire Varela se non al meglio"
+   "tit": 30,
+   "nota": "Pronto se Varela non regge"
   },
   {
    "club": "Monza",

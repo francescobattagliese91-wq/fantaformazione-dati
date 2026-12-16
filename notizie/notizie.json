@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-16T08:39:53Z",
+ "aggiornato": "2026-12-16T12:44:18Z",
  "giornata": 16,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -140,15 +140,15 @@
    "club": "Lazio",
    "nome": "Doekhi",
    "stato": "T",
-   "tit": 60,
-   "nota": "Ballottaggio in difesa, leggermente avanti"
+   "tit": 45,
+   "nota": "Ballottaggio con Leite, fonti divise"
   },
   {
    "club": "Lazio",
    "nome": "Leite",
    "stato": "T",
-   "tit": 35,
-   "nota": "Alternativa in difesa"
+   "tit": 55,
+   "nota": "Ballottaggio con Doekhi, ora leggermente avanti"
   },
   {
    "club": "Lazio",
@@ -245,8 +245,8 @@
    "club": "Lazio",
    "nome": "Zaccagni",
    "stato": "T",
-   "tit": 88,
-   "nota": "Titolare sulla sinistra del tridente"
+   "tit": 72,
+   "nota": "Leggero fastidio in settimana, resta favorito ma da monitorare"
   },
   {
    "club": "Lazio",
@@ -427,22 +427,22 @@
    "club": "Inter",
    "nome": "Bisseck",
    "stato": "T",
-   "tit": 55,
-   "nota": "Tornato in gruppo dopo la sanzione, ballottaggio in difesa"
+   "tit": 40,
+   "nota": "Ballottaggio con Stones"
   },
   {
    "club": "Inter",
    "nome": "Stones",
    "stato": "T",
-   "tit": 45,
-   "nota": "In ballottaggio con Bisseck per un posto in difesa"
+   "tit": 55,
+   "nota": "Leggermente favorito su Bisseck in difesa"
   },
   {
    "club": "Inter",
    "nome": "Bastoni",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunio al quadricipite, salta il Lecce"
+   "stato": "T",
+   "tit": 20,
+   "nota": "Torna in gruppo, possibile convocazione ma più probabile panchina"
   },
   {
    "club": "Inter",
@@ -644,8 +644,8 @@
    "club": "Sassuolo",
    "nome": "Bowie",
    "stato": "T",
-   "tit": 34,
-   "nota": "Alternativa in attacco"
+   "tit": 20,
+   "nota": "Alternativa a Esposito, una fonte lo segnala squalificato"
   },
   {
    "club": "Sassuolo",
@@ -1218,15 +1218,15 @@
    "club": "AS Roma",
    "nome": "Dybala",
    "stato": "T",
-   "tit": 63,
-   "nota": "Avanti nel ballottaggio dietro la punta"
+   "tit": 58,
+   "nota": "Ballottaggio con Mora, leggermente favorito"
   },
   {
    "club": "AS Roma",
    "nome": "Mora",
    "stato": "T",
-   "tit": 37,
-   "nota": "Alternativa a Dybala"
+   "tit": 42,
+   "nota": "Insidia Dybala sulla trequarti"
   },
   {
    "club": "AS Roma",
@@ -1238,9 +1238,9 @@
   {
    "club": "AS Roma",
    "nome": "Rensch",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Lesione all'adduttore, fuori"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Si allena in parte con il gruppo, al massimo panchina"
   },
   {
    "club": "AS Roma",
@@ -1253,15 +1253,15 @@
    "club": "AS Roma",
    "nome": "Pisilli",
    "stato": "T",
-   "tit": 10,
-   "nota": "Alternativa a Ghilardi sulla fascia sinistra"
+   "tit": 20,
+   "nota": "Possibile sorpresa a centrocampo per una fonte"
   },
   {
    "club": "AS Roma",
    "nome": "Molina",
    "stato": "X",
    "tit": 0,
-   "nota": "Risonanza al flessore destro, si teme una lesione: salta la Juve"
+   "nota": "Problema al flessore, salta la Juventus"
   },
   {
    "club": "AS Roma",
@@ -1358,15 +1358,15 @@
    "club": "Juventus",
    "nome": "Conceição",
    "stato": "T",
-   "tit": 40,
-   "nota": "Ballottaggio sulla trequarti"
+   "tit": 45,
+   "nota": "In corsa con Alajbegović e Kolo Muani"
   },
   {
    "club": "Juventus",
    "nome": "Alajbegović",
    "stato": "T",
-   "tit": 62,
-   "nota": "Avanti sulla trequarti"
+   "tit": 58,
+   "nota": "Favorito ma Conceição insidia"
   },
   {
    "club": "Juventus",
@@ -1532,9 +1532,9 @@
   {
    "club": "Fiorentina",
    "nome": "Gonçalves",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Affaticato, indicato fuori"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Torna disponibile dopo l'affaticamento, panchina"
   },
   {
    "club": "Fiorentina",
@@ -1736,14 +1736,14 @@
    "club": "Torino",
    "nome": "Perri",
    "stato": "T",
-   "tit": 65,
-   "nota": "Contusione al ginocchio, favorito ma da valutare"
+   "tit": 55,
+   "nota": "Problema al ginocchio, attende esami: Mascardi pronto"
   },
   {
    "club": "Torino",
    "nome": "Mascardi",
    "stato": "T",
-   "tit": 35,
+   "tit": 45,
    "nota": "Pronto se Perri non recupera"
   },
   {
@@ -2365,9 +2365,9 @@
   {
    "club": "Atalanta",
    "nome": "Hien",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Operato dopo infortunio muscolare, salta il Napoli"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Possibile rientro tra i convocati"
   },
   {
    "club": "Atalanta",
@@ -2387,8 +2387,8 @@
    "club": "Atalanta",
    "nome": "Kessié",
    "stato": "T",
-   "tit": 5,
-   "nota": "Problema al flessore, molto in dubbio"
+   "tit": 8,
+   "nota": "Fastidio al flessore, esami in corso: difficile"
   },
   {
    "club": "Atalanta",
@@ -2456,9 +2456,9 @@
   {
    "club": "Atalanta",
    "nome": "Raspadori",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Stiramento al bicipite femorale, salta il Napoli"
+   "stato": "T",
+   "tit": 5,
+   "nota": "Tenta il recupero, al massimo panchina"
   },
   {
    "club": "SSC Napoli",
@@ -2505,9 +2505,9 @@
   {
    "club": "SSC Napoli",
    "nome": "Beukema",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Problema muscolare, quasi certamente fuori"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Lesione muscolare alla coscia, fuori almeno un mese"
   },
   {
    "club": "SSC Napoli",
@@ -2555,8 +2555,8 @@
    "club": "SSC Napoli",
    "nome": "De Bruyne",
    "stato": "T",
-   "tit": 8,
-   "nota": "Da valutare, difficile vederlo titolare"
+   "tit": 15,
+   "nota": "Botta alla caviglia, in dubbio: fonti divise"
   },
   {
    "club": "SSC Napoli",
@@ -2653,8 +2653,8 @@
    "club": "Genoa",
    "nome": "Otoa",
    "stato": "T",
-   "tit": 25,
-   "nota": "Recupera dalla caviglia, panchina probabile"
+   "tit": 20,
+   "nota": "Distorsione alla caviglia, recupero possibile"
   },
   {
    "club": "Genoa",
@@ -2792,9 +2792,9 @@
   {
    "club": "Udinese",
    "nome": "Bertola",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Problema alla coscia, fuori"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Recuperato, parte dalla panchina"
   },
   {
    "club": "Udinese",
@@ -2897,9 +2897,9 @@
   {
    "club": "Udinese",
    "nome": "Piotrowski",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Stiramento al polpaccio, salta il Genoa"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Recuperato dal polpaccio, panchina probabile"
   },
   {
    "club": "Udinese",

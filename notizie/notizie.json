@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-17T08:41:22Z",
+ "aggiornato": "2026-12-17T12:40:48Z",
  "giornata": 16,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -441,8 +441,8 @@
    "club": "Inter",
    "nome": "Bastoni",
    "stato": "T",
-   "tit": 20,
-   "nota": "Tornato in gruppo, probabile panchina"
+   "tit": 30,
+   "nota": "Tornato in gruppo, una fonte lo dà titolare"
   },
   {
    "club": "Inter",
@@ -560,7 +560,7 @@
    "club": "Sassuolo",
    "nome": "Van der Brempt",
    "stato": "T",
-   "tit": 55,
+   "tit": 52,
    "nota": "Favorito su Cinquegrano"
   },
   {
@@ -637,15 +637,15 @@
    "club": "Sassuolo",
    "nome": "Esposito S.",
    "stato": "T",
-   "tit": 65,
+   "tit": 72,
    "nota": "Favorito su Bowie"
   },
   {
    "club": "Sassuolo",
    "nome": "Bowie",
    "stato": "T",
-   "tit": 35,
-   "nota": "Alternativa a Esposito"
+   "tit": 15,
+   "nota": "Una fonte lo indica squalificato: meglio evitarlo"
   },
   {
    "club": "Sassuolo",
@@ -1253,7 +1253,7 @@
    "club": "AS Roma",
    "nome": "Pisilli",
    "stato": "T",
-   "tit": 20,
+   "tit": 25,
    "nota": "Possibile sorpresa a centrocampo per una fonte"
   },
   {
@@ -1358,15 +1358,15 @@
    "club": "Juventus",
    "nome": "Conceição",
    "stato": "T",
-   "tit": 60,
-   "nota": "Leggermente avanti sulla trequarti"
+   "tit": 50,
+   "nota": "Ballottaggio con Alajbegović"
   },
   {
    "club": "Juventus",
    "nome": "Alajbegović",
    "stato": "T",
-   "tit": 38,
-   "nota": "Alternativa a Conceição"
+   "tit": 48,
+   "nota": "Tre fonti su quattro lo vedono in campo dal via"
   },
   {
    "club": "Juventus",
@@ -1645,7 +1645,7 @@
    "club": "Bologna",
    "nome": "Bernardeschi",
    "stato": "T",
-   "tit": 82,
+   "tit": 72,
    "nota": "Titolare in attacco con Orsolini fuori"
   },
   {
@@ -1925,7 +1925,7 @@
    "club": "Cagliari",
    "nome": "Sugawara",
    "stato": "T",
-   "tit": 30,
+   "tit": 38,
    "nota": "Una fonte lo dà titolare"
   },
   {
@@ -2548,15 +2548,15 @@
    "club": "SSC Napoli",
    "nome": "Lobotka",
    "stato": "T",
-   "tit": 55,
+   "tit": 50,
    "nota": "In corsa per la mediana con Anguissa in dubbio"
   },
   {
    "club": "SSC Napoli",
    "nome": "De Bruyne",
    "stato": "T",
-   "tit": 10,
-   "nota": "In dubbio, fuori dalle probabili"
+   "tit": 22,
+   "nota": "Caviglia ancora in dubbio e voci di cessione: rischioso"
   },
   {
    "club": "SSC Napoli",
@@ -2646,8 +2646,8 @@
    "club": "Genoa",
    "nome": "Ehizibue",
    "stato": "T",
-   "tit": 75,
-   "nota": "Favorito sulla destra"
+   "tit": 62,
+   "nota": "Ballottaggio con Sabelli"
   },
   {
    "club": "Genoa",
@@ -2786,8 +2786,8 @@
    "club": "Udinese",
    "nome": "Kabasele",
    "stato": "T",
-   "tit": 30,
-   "nota": "Ballottaggio con Alaba"
+   "tit": 38,
+   "nota": "Titolare se Zanetti passa alla difesa a tre con Palma"
   },
   {
    "club": "Udinese",
@@ -2807,14 +2807,14 @@
    "club": "Udinese",
    "nome": "Palma",
    "stato": "T",
-   "tit": 10,
-   "nota": "Riserva in difesa"
+   "tit": 30,
+   "nota": "Due fonti lo danno titolare in difesa"
   },
   {
    "club": "Udinese",
    "nome": "Vojvoda",
    "stato": "T",
-   "tit": 78,
+   "tit": 68,
    "nota": "Titolare sulla fascia"
   },
   {
@@ -2863,8 +2863,8 @@
    "club": "Udinese",
    "nome": "Bayo",
    "stato": "T",
-   "tit": 55,
-   "nota": "Leggermente avanti su Piotrowski"
+   "tit": 65,
+   "nota": "Favorito per guidare l’attacco"
   },
   {
    "club": "Udinese",
@@ -2898,8 +2898,8 @@
    "club": "Udinese",
    "nome": "Piotrowski",
    "stato": "T",
-   "tit": 42,
-   "nota": "Ballottaggio con Bayo in attacco"
+   "tit": 30,
+   "nota": "Una fonte lo dà ancora fermo, Bayo favorito"
   },
   {
    "club": "Udinese",
@@ -2961,8 +2961,8 @@
    "club": "Cagliari",
    "nome": "Fadera",
    "stato": "T",
-   "tit": 20,
-   "nota": "Terza scelta sulla trequarti"
+   "tit": 30,
+   "nota": "Due fonti lo danno titolare col 3-5-2"
   },
   {
    "club": "Venezia",
@@ -3033,6 +3033,27 @@
    "stato": "T",
    "tit": 12,
    "nota": "Outsider in attacco"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Walukiewicz",
+   "stato": "T",
+   "tit": 42,
+   "nota": "Due fonti lo danno titolare a destra"
+  },
+  {
+   "club": "Genoa",
+   "nome": "Sabelli",
+   "stato": "T",
+   "tit": 35,
+   "nota": "Due fonti lo preferiscono a Ehizibue"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Mbangula",
+   "stato": "T",
+   "tit": 30,
+   "nota": "Una fonte lo vede in corsa con Bernardeschi"
   }
  ]
 }

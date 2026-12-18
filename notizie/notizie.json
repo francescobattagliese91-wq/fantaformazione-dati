@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-18T08:40:26Z",
+ "aggiornato": "2026-12-18T12:40:26Z",
  "giornata": 16,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -84,29 +84,29 @@
    "club": "Frosinone",
    "nome": "Zerbin",
    "stato": "T",
-   "tit": 48,
-   "nota": "Ballottaggio con Kvernadze a sinistra"
+   "tit": 38,
+   "nota": "Ballottaggio con Kvernadze"
   },
   {
    "club": "Frosinone",
    "nome": "Kvernadze",
    "stato": "T",
-   "tit": 52,
-   "nota": "Recuperato, ballottaggio alla pari con Zerbin"
+   "tit": 62,
+   "nota": "Recuperato, nelle ultime ore avanti su Zerbin"
   },
   {
    "club": "Frosinone",
    "nome": "Bobček",
    "stato": "T",
-   "tit": 68,
-   "nota": "Avanti su Raimondo per quasi tutte le redazioni"
+   "tit": 72,
+   "nota": "Favorito su Raimondo come punta"
   },
   {
    "club": "Frosinone",
    "nome": "Raimondo",
    "stato": "T",
-   "tit": 32,
-   "nota": "Alternativa a Bobček in attacco"
+   "tit": 28,
+   "nota": "Probabile panchina, Bobček avanti"
   },
   {
    "club": "Frosinone",
@@ -140,15 +140,15 @@
    "club": "Lazio",
    "nome": "Doekhi",
    "stato": "T",
-   "tit": 62,
-   "nota": "Preferito a Leite dalla maggior parte delle fonti"
+   "tit": 65,
+   "nota": "Più fonti lo danno titolare al centro"
   },
   {
    "club": "Lazio",
    "nome": "Leite",
    "stato": "T",
-   "tit": 40,
-   "nota": "Ballottaggio con Doekhi"
+   "tit": 35,
+   "nota": "In ballottaggio con Doekhi, leggermente dietro"
   },
   {
    "club": "Lazio",
@@ -203,8 +203,8 @@
    "club": "Lazio",
    "nome": "Taylor",
    "stato": "T",
-   "tit": 50,
-   "nota": "Ballottaggio con Rovella, un po' affaticato"
+   "tit": 38,
+   "nota": "Ballottaggio con Rovella, che ora è avanti"
   },
   {
    "club": "Lazio",
@@ -217,8 +217,8 @@
    "club": "Lazio",
    "nome": "Rovella",
    "stato": "T",
-   "tit": 50,
-   "nota": "Insidia Taylor da mezzala secondo le ultime"
+   "tit": 62,
+   "nota": "Favorito su Taylor, non al meglio dopo il derby"
   },
   {
    "club": "Lazio",
@@ -399,15 +399,15 @@
    "club": "Inter",
    "nome": "Martínez J.",
    "stato": "T",
-   "tit": 60,
-   "nota": "Favorito in porta ma Provedel può ruotare"
+   "tit": 38,
+   "nota": "Sfida con Provedel, ora leggermente dietro"
   },
   {
    "club": "Inter",
    "nome": "Provedel",
    "stato": "T",
-   "tit": 40,
-   "nota": "Possibile rotazione in porta"
+   "tit": 62,
+   "nota": "Ultime fonti lo danno titolare in porta"
   },
   {
    "club": "Inter",
@@ -427,14 +427,14 @@
    "club": "Inter",
    "nome": "Bisseck",
    "stato": "T",
-   "tit": 58,
-   "nota": "Ora leggermente avanti su Stones"
+   "tit": 65,
+   "nota": "Avanti su Stones nel terzetto difensivo"
   },
   {
    "club": "Inter",
    "nome": "Stones",
    "stato": "T",
-   "tit": 42,
+   "tit": 35,
    "nota": "Ballottaggio con Bisseck"
   },
   {
@@ -756,15 +756,15 @@
    "club": "Parma",
    "nome": "Almqvist",
    "stato": "T",
-   "tit": 55,
-   "nota": "Favorito sulla fascia per due fonti"
+   "tit": 50,
+   "nota": "Leggero vantaggio su Britschgi"
   },
   {
    "club": "Parma",
    "nome": "Britschgi",
    "stato": "T",
-   "tit": 30,
-   "nota": "In corsa sulla fascia"
+   "tit": 45,
+   "nota": "Contende ad Almqvist la fascia destra"
   },
   {
    "club": "Parma",
@@ -868,15 +868,15 @@
    "club": "AC Milan",
    "nome": "Tomori",
    "stato": "T",
-   "tit": 60,
-   "nota": "Avanti su Bartesaghi a destra"
+   "tit": 45,
+   "nota": "In dubbio se si passa alla difesa a quattro"
   },
   {
    "club": "AC Milan",
    "nome": "Bartesaghi",
    "stato": "T",
-   "tit": 40,
-   "nota": "Ballottaggio con Tomori"
+   "tit": 25,
+   "nota": "Dietro Diawara e Tomori"
   },
   {
    "club": "AC Milan",
@@ -903,15 +903,15 @@
    "club": "AC Milan",
    "nome": "Hutchinson",
    "stato": "T",
-   "tit": 60,
-   "nota": "Favorito su Cisse sulla trequarti"
+   "tit": 45,
+   "nota": "Ballottaggio con Jashari e Cisse"
   },
   {
    "club": "AC Milan",
    "nome": "Cisse",
    "stato": "T",
-   "tit": 40,
-   "nota": "Ballottaggio con Hutchinson"
+   "tit": 30,
+   "nota": "Alternativa in attacco"
   },
   {
    "club": "AC Milan",
@@ -931,15 +931,15 @@
    "club": "AC Milan",
    "nome": "Jashari",
    "stato": "T",
-   "tit": 42,
-   "nota": "Alcune redazioni lo danno titolare in mediana"
+   "tit": 50,
+   "nota": "Possibile trequartista al posto di Rabiot"
   },
   {
    "club": "AC Milan",
    "nome": "Diawara",
    "stato": "T",
-   "tit": 52,
-   "nota": "Possibile sorpresa in difesa"
+   "tit": 58,
+   "nota": "Possibile difesa a quattro, lui a sinistra"
   },
   {
    "club": "AC Milan",
@@ -1169,8 +1169,8 @@
    "club": "AS Roma",
    "nome": "Hermoso",
    "stato": "T",
-   "tit": 92,
-   "nota": "Titolare a sinistra nella difesa a tre"
+   "tit": 85,
+   "nota": "Titolare ma non al top fisicamente"
   },
   {
    "club": "AS Roma",
@@ -1204,8 +1204,8 @@
    "club": "AS Roma",
    "nome": "Ghilardi",
    "stato": "T",
-   "tit": 56,
-   "nota": "Leggermente avanti su Rensch a destra"
+   "tit": 62,
+   "nota": "Favorito sulla fascia, Rensch rientra a fatica"
   },
   {
    "club": "AS Roma",
@@ -1239,8 +1239,8 @@
    "club": "AS Roma",
    "nome": "Rensch",
    "stato": "T",
-   "tit": 42,
-   "nota": "Ballottaggio con Ghilardi"
+   "tit": 35,
+   "nota": "Appena rientrato, più probabile la panchina"
   },
   {
    "club": "AS Roma",
@@ -1358,15 +1358,15 @@
    "club": "Juventus",
    "nome": "Conceição",
    "stato": "T",
-   "tit": 45,
-   "nota": "Ballottaggio a tre sulla trequarti"
+   "tit": 42,
+   "nota": "Ballottaggio aperto con Alajbegović"
   },
   {
    "club": "Juventus",
    "nome": "Alajbegović",
    "stato": "T",
-   "tit": 42,
-   "nota": "Ballottaggio a tre sulla trequarti"
+   "tit": 48,
+   "nota": "Ballottaggio aperto con Conceição"
   },
   {
    "club": "Juventus",
@@ -1477,15 +1477,15 @@
    "club": "Fiorentina",
    "nome": "Mário",
    "stato": "T",
-   "tit": 60,
-   "nota": "Avanti su Viery a sinistra"
+   "tit": 55,
+   "nota": "Leggermente favorito su Viery a sinistra"
   },
   {
    "club": "Fiorentina",
    "nome": "Viery",
    "stato": "T",
-   "tit": 40,
-   "nota": "Ballottaggio con João Mário"
+   "tit": 45,
+   "nota": "Disponibile in campionato, sfida con João Mário"
   },
   {
    "club": "Fiorentina",
@@ -1519,15 +1519,15 @@
    "club": "Fiorentina",
    "nome": "Mastantuono",
    "stato": "T",
-   "tit": 90,
-   "nota": "Titolare a destra, ha sbagliato un rigore a Parma"
+   "tit": 80,
+   "nota": "Probabile titolare, qualche dubbio dopo la panchina"
   },
   {
    "club": "Fiorentina",
    "nome": "Atta",
    "stato": "T",
-   "tit": 52,
-   "nota": "Favorito di poco sulla trequarti"
+   "tit": 55,
+   "nota": "Ballottaggio con Njie e Gonçalves"
   },
   {
    "club": "Fiorentina",
@@ -1540,8 +1540,8 @@
    "club": "Fiorentina",
    "nome": "Njie",
    "stato": "T",
-   "tit": 15,
-   "nota": "In dubbio fisicamente"
+   "tit": 25,
+   "nota": "Acciaccato ma ottimista, possibile titolare"
   },
   {
    "club": "Fiorentina",
@@ -1568,8 +1568,8 @@
    "club": "Fiorentina",
    "nome": "Fagioli",
    "stato": "T",
-   "tit": 15,
-   "nota": "Possibile spazio in Coppa, poco probabile dall'inizio"
+   "tit": 25,
+   "nota": "Qualche fonte lo inserisce a centrocampo"
   },
   {
    "club": "Fiorentina",
@@ -1645,8 +1645,8 @@
    "club": "Bologna",
    "nome": "Bernardeschi",
    "stato": "T",
-   "tit": 62,
-   "nota": "Titolare in attacco con Orsolini fuori"
+   "tit": 50,
+   "nota": "Caviglia gonfia, in dubbio"
   },
   {
    "club": "Bologna",
@@ -1728,9 +1728,9 @@
   {
    "club": "Bologna",
    "nome": "Vitík",
-   "stato": "T",
-   "tit": 5,
-   "nota": "In dubbio"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indisponibile"
   },
   {
    "club": "Torino",
@@ -2380,22 +2380,22 @@
    "club": "Atalanta",
    "nome": "Pašalić",
    "stato": "T",
-   "tit": 65,
-   "nota": "Avanti in mezzo al campo"
+   "tit": 60,
+   "nota": "Favorito in mediana ma Kessié insidia"
   },
   {
    "club": "Atalanta",
    "nome": "Kessié",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Indicato indisponibile"
+   "stato": "T",
+   "tit": 35,
+   "nota": "Disponibile, possibile in mediana"
   },
   {
    "club": "Atalanta",
    "nome": "Éderson",
    "stato": "T",
-   "tit": 70,
-   "nota": "Favorito a centrocampo"
+   "tit": 65,
+   "nota": "Probabile titolare, ora rigorista"
   },
   {
    "club": "Atalanta",
@@ -2548,22 +2548,22 @@
    "club": "SSC Napoli",
    "nome": "Lobotka",
    "stato": "T",
-   "tit": 65,
-   "nota": "Favorito in mediana con Anguissa in dubbio"
+   "tit": 45,
+   "nota": "Ballottaggio per una maglia in mezzo"
   },
   {
    "club": "SSC Napoli",
    "nome": "De Bruyne",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Indicato indisponibile tra caviglia e voci di cessione"
+   "stato": "T",
+   "tit": 35,
+   "nota": "Recuperabile, in ballottaggio a centrocampo"
   },
   {
    "club": "SSC Napoli",
    "nome": "Anguissa",
    "stato": "T",
-   "tit": 25,
-   "nota": "Problema al flessore, in dubbio"
+   "tit": 40,
+   "nota": "Ballottaggio per una maglia in mezzo"
   },
   {
    "club": "SSC Napoli",
@@ -2758,8 +2758,8 @@
    "club": "Udinese",
    "nome": "Okoye",
    "stato": "T",
-   "tit": 93,
-   "nota": "Portiere titolare"
+   "tit": 80,
+   "nota": "Titolare probabile, una fonte ipotizza panchina"
   },
   {
    "club": "Udinese",
@@ -2786,8 +2786,8 @@
    "club": "Udinese",
    "nome": "Kabasele",
    "stato": "T",
-   "tit": 38,
-   "nota": "Titolare se Zanetti passa alla difesa a tre con Palma"
+   "tit": 42,
+   "nota": "Ballottaggio con Alaba in difesa"
   },
   {
    "club": "Udinese",
@@ -2897,9 +2897,9 @@
   {
    "club": "Udinese",
    "nome": "Piotrowski",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Indicato ancora indisponibile, Bayo guida l'attacco"
+   "stato": "T",
+   "tit": 30,
+   "nota": "Disponibile, alternativa a centrocampo o attacco"
   },
   {
    "club": "Udinese",
@@ -3025,7 +3025,7 @@
    "nome": "El Azzouzi O.",
    "stato": "T",
    "tit": 45,
-   "nota": "Conteso con Libra in mediana"
+   "nota": "Ballottaggio con Libra in mediana"
   },
   {
    "club": "Cagliari",
@@ -3052,8 +3052,22 @@
    "club": "Bologna",
    "nome": "Mbangula",
    "stato": "T",
-   "tit": 35,
-   "nota": "Alternativa a Bernardeschi"
+   "tit": 45,
+   "nota": "Pronto se Bernardeschi non recupera"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Ekhator",
+   "stato": "T",
+   "tit": 5,
+   "nota": "Influenzato, ha saltato l'allenamento"
+  },
+  {
+   "club": "Parma",
+   "nome": "Lontani",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Outsider per il ruolo di seconda punta"
   }
  ]
 }

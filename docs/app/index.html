@@ -434,7 +434,11 @@ function remapIds(t,ids,names){return (ids||[]).map(id=>{if(t.players.some(p=>p.
  const q=t.players.find(p=>(nm.pid&&p.pid===nm.pid))||t.players.find(p=>norm(p.n)===norm(nm.n));return q?q.id:id})}
 function sentNames(t,ids){const o={};ids.forEach(id=>{const p=t.players.find(q=>q.id===id);if(p)o[id]={n:p.n,pid:p.pid||null}});return o}
 function xiErr(lg,t,x){const ps=x.xi.map(id=>t.players.find(p=>p.id===id)).filter(Boolean);if(ps.length!==11)return `Servono 11 titolari (ne hai ${ps.length})`;const g=ps.filter(p=>p.r==='P').length;if(g!==1)return g?`Hai ${g} portieri tra i titolari: ne serve uno solo`:'Serve un portiere tra i titolari';return isMantra(lg.rules)?'Questi titolari non stanno nel '+x.mod+': cambia modulo':'Non riesco a salvarla: controlla i ruoli'}
-function oppFixed(lg,opp){const d=lg.oppXI&&lg.oppXI[lg.g];if(!d||d.opp!==opp.id)return null;return oppXIOf(lg,opp,d)}
+function oppFixed(lg,opp){const rm=d=>({...d,xi:remapIds(opp,d.xi,d.names),bench:remapIds(opp,d.bench||[],d.names)});
+ const d=lg.oppXI&&lg.oppXI[lg.g];if(d&&d.opp===opp.id){const r=oppXIOf(lg,opp,rm(d));if(r)return r}
+ /* a giornata iniziata la formazione prevista dell'avversario resta quella del calcio d'inizio */
+ const f=lg.oppPred&&lg.oppPred[lg.g];if(f&&f.opp===opp.id){const dl=deadlineOf(lg),past=!!(S.data&&S.data.round&&saG(lg)<S.data.round);if(past||(dl&&Date.now()>=dl)){const r=oppXIOf(lg,opp,rm(f));if(r){r.real=false;r.frozen=true;return r}}}
+ return null}
 function customLu(lg,me){const c=lg.custom;if(!S.pro||!c||c.g!==lg.g||!c.mod)return null;
  const xi=c.xi.map(id=>me.players.find(p=>p.id===id));if(xi.length!==11||xi.some(x=>!x))return null;
  const base=lineup({players:me.players},c.mod,lg.rules);if(!base)return null;
@@ -649,6 +653,7 @@ function vForm(){
    locked={...base,xi,bench:bench.concat(sortBench(rest.filter(p=>!bench.includes(p))))}}}
  ui.lockedNow=!!locked;if(locked&&ui.cache)ui.cache.locked=locked;
  const cl=locked?null:customLu(lg,me),cur=locked?evalLu(locked,lg.rules,a.oppT,a.world):cl?evalLu(cl,lg.rules,a.oppT,a.world):rec,hasOpp=a.oppMu!=null;
+ if(dl&&!started&&a.opp&&!a.opp.real&&opp){const o=a.opp,ids=o.xi.map(p=>p.id);lg.oppPred=lg.oppPred||{};const old=lg.oppPred[lg.g];if(!old||old.xi.join()!==ids.join()||old.opp!==opp.id){lg.oppPred[lg.g]={opp:opp.id,mod:o.mod,xi:ids,bench:o.bench.map(p=>p.id),names:sentNames(opp,ids.concat(o.bench.map(p=>p.id)))};save()}}
  if(dl&&!started){lg.sent=lg.sent||{};const ids=cur.lu.xi.map(p=>p.id),old=lg.sent[lg.g];
   if(!(old&&old.conf)&&(!old||old.mod!==cur.lu.mod||old.xi.join()!==ids.join()||old.bench.join()!==cur.lu.bench.map(p=>p.id).join())){lg.sent[lg.g]={mod:cur.lu.mod,xi:ids,bench:cur.lu.bench.map(p=>p.id),at:now,names:sentNames(me,ids.concat(cur.lu.bench.map(p=>p.id)))};save()}}
  const dlTxt=dl?new Date(dl).toLocaleString('it-IT',{weekday:'short',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'}):'';
@@ -697,7 +702,7 @@ ${best?`<p style="margin:6px 0 0">Hai fatto <b>${fmt(me0.real)}</b>. Col senno d
  const mantra=isMantra(lg.rules);
  const mkPitch=(lu,team,mine)=>{const nL=Math.max(...lu.line)+1,tag=(p,i)=>{if(!mantra)return p.r;if(p.r==='P')return 'P';const ok=lu.slots[i].split('/'),m=mrOf(p).find(r=>ok.includes(r));return m||lu.slots[i]};
   return `<div class="pitch"${mine?'':' style="box-shadow:inset 0 0 0 2px rgba(255,255,255,.25)"'}>${Array.from({length:nL},(_,k)=>mine?nL-1-k:k).map(ln=>{const ids=lu.xi.map((p,i)=>i).filter(i=>lu.line[i]===ln);return ids.length?`<div class="line">${ids.map(i=>{const p=lu.xi[i],t=tag(p,i),k=started&&fvKnown(p,saG(lg));return `<button class="pl ${p.st==='X'?'out':''}${(ui.flash||[]).includes(p.id)?' flash':''}" data-act="player" data-team="${team.id}" data-id="${p.id}"><span class="dot r${p.r}" style="${t.length>2?'font-size:12px':''}">${esc(t)}</span><span class="nm">${esc(p.n)}</span>${p.club?(()=>{const m=saMatch(p);return `<span class="pc" style="color:#fff">${m?mFmt(m,ab3):esc(clubS(p.club))}</span>`})():''}<span class="pc">${k?'<b style="color:var(--acc)">'+fmt(k.fv)+'</b>':started&&!gioc(p,saG(lg))&&!svOf(p,saG(lg))?'<b style="color:#ff9f1c">6 · da giocare</b>':mine?info(p):''}</span></button>`}).join('')}</div>`:''}).join('')}</div>`};
- const oLu=hasOpp&&a.opp?a.opp:null,oLab=oLu?(oLu.real?'inserita da te':'prevista'):'';
+ const oLu=hasOpp&&a.opp?a.opp:null,oLab=oLu?(oLu.real?'inserita da te':oLu.frozen?'prevista al calcio d\'inizio':'prevista'):'';
  const view=S.view==='testo'&&oLu?'testo':'campo';
  const vSw=oLu?`<div style="display:flex;gap:8px;margin:0 2px 10px"><button class="chip ${view==='campo'?'on':''}" data-act="setView" data-v="campo">Campo</button><button class="chip ${view==='testo'?'on':''}" data-act="setView" data-v="testo">Testo</button></div>`:'';
  const tRow=(p,team,slot)=>{const k=started&&fvKnown(p,saG(lg)),m=p.club&&saMatch(p);return `<button class="it" data-act="player" data-team="${team.id}" data-id="${p.id}" style="display:flex;width:100%;align-items:center;justify-content:flex-start;gap:6px;padding:6px 0;min-height:44px;background:none;color:inherit;border-radius:0;border-bottom:1px solid #222"><span class="dot r${p.r}" style="width:22px;height:22px;font-size:10px;flex:none">${esc(slot||p.r)}</span><span class="grow" style="min-width:0;text-align:left"><span style="display:block;font-weight:600;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;${p.st==='X'?'text-decoration:line-through;opacity:.6':''}">${esc(p.n)}</span>${p.club?`<span class="small mute" style="display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${m?mFmt(m,ab3):esc(clubS(p.club))}</span>`:''}</span>${k?`<b style="color:var(--acc);flex:none">${fmt(k.fv)}</b>`:started&&!gioc(p,saG(lg))&&!svOf(p,saG(lg))?`<b style="color:#ff9f1c;flex:none">6</b>`:''}</button>`};
@@ -924,7 +929,7 @@ const A={
    lg.sent=lg.sent||{};lg.sent[lg.g]={mod:lu.mod,xi:lu.xi.map(p=>p.id),bench:dd.bench,at:Date.now(),conf:true,names:sentNames(me,dd.xi.concat(dd.bench))};lg.custom=null;ui.sheet=null;ui.cache=null;commit();toast('Formazione consegnata salvata');return}
   const opp=teamById(lg,oppId(lg)),x=ui.sheet.d;if(!opp)return;const dd={opp:opp.id,mod:x.mod,xi:x.xi.slice(),bench:x.bench.slice()};
   if(!oppXIOf(lg,opp,dd))return toast(xiErr(lg,opp,x));
-  lg.oppXI=lg.oppXI||{};lg.oppXI[lg.g]=dd;ui.sheet=null;ui.cache=null;commit();toast('Uso la formazione vera di '+opp.name)},
+  dd.names=sentNames(opp,dd.xi.concat(dd.bench));lg.oppXI=lg.oppXI||{};lg.oppXI[lg.g]=dd;ui.sheet=null;ui.cache=null;commit();toast('Uso la formazione vera di '+opp.name)},
  oxClear:()=>{const lg=L();if(lg.oppXI)delete lg.oppXI[lg.g];ui.sheet=null;ui.cache=null;commit();toast('Torno alla formazione prevista')},
  calDay:d=>{ui.sheet={kind:'opp',g:+d.g};renderSheet()},
  setOpp:d=>{const lg=L(),g=+d.g;lg.ovr=lg.ovr||{};const o=(lg.order||[]).filter(id=>teamById(lg,id));

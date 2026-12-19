@@ -581,8 +581,8 @@ function parseRoster(txt,opt){const OCR=!!(opt&&opt.ocr);
  const clubOf=w=>{const n=norm(w);if(n.length<3)return null;return clubs.find(c=>norm(clubS(c))===n||norm(c)===n||(n.length===3&&norm(clubS(c)).slice(0,3)===n&&!/^[a-z]\.?$/.test(w)))||null};
  const out=[],skip=[];let lastR=null,pendR=null;
  const bse=y=>norm(String(y.n).replace(/\s+[A-Za-zÀ-ÿ]\.$/,'')),lw=y=>{const w=String(y.full||'').trim().split(/\s+/);return norm(w[w.length-1]||'')};
- const strict=(name,r,club)=>{const nm=norm(name.replace(/\s+[A-Za-zÀ-ÿ]{1,3}\.?$/,''));const tries=[nm,...name.split(/\s+/).filter(w=>w.replace(/[^A-Za-zÀ-ÿ]/g,'').length>=4).map(norm)];
-  for(const t of tries){if(t.length<3)continue;let c=D.filter(y=>bse(y)===t||lw(y)===t||norm(y.full||'')===t);if(club&&c.length>1){const f=c.filter(y=>y.club===club);if(f.length)c=f}if(r&&c.length>1){const f=c.filter(y=>y.r===r);if(f.length)c=f}
+ const strict=(name,r,club)=>{const im=name.match(/\s([A-Za-zÀ-ÿ]{1,3})\.$/),ini=im?norm(im[1]):'';const nm=norm(name.replace(/\s+[A-Za-zÀ-ÿ]{1,3}\.?$/,''));const tries=[nm,...name.split(/\s+/).filter(w=>w.replace(/[^A-Za-zÀ-ÿ]/g,'').length>=4).map(norm)];
+  for(const t of tries){if(t.length<3)continue;let c=D.filter(y=>bse(y)===t||lw(y)===t||norm(y.full||'')===t);if(club&&c.length>1){const f=c.filter(y=>y.club===club);if(f.length)c=f}if(r&&c.length>1){const f=c.filter(y=>y.r===r);if(f.length)c=f}if(ini&&c.length>1){const f=c.filter(y=>norm(y.full||'').startsWith(ini));if(f.length)c=f}
    if(c.length===1)return c[0];if(c.length>1)return null}
   if(club){for(const t of tries){if(t.length<5)continue;const c=D.filter(y=>y.club===club&&norm(String(y.full||'').split(/\s+/)[0])===t);if(c.length===1)return c[0]}}
   return null};

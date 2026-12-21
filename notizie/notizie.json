@@ -1,1099 +1,3010 @@
 {
- "aggiornato": "2026-12-20T12:44:50Z",
- "giornata": 16,
+ "aggiornato": "2026-12-21T08:46:10Z",
+ "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
-  {
-   "club": "Venezia",
-   "nome": "Stanković F.",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare in porta"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Halhal",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare in difesa"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Jesus",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare in difesa"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Bella-Kotchap",
-   "stato": "T",
-   "tit": 40,
-   "nota": "In ballottaggio con Moreno"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Moreno",
-   "stato": "T",
-   "tit": 60,
-   "nota": "Indicato titolare da due fonti su tre"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Hainaut",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Esterno titolare"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Busio",
-   "stato": "T",
-   "tit": 88,
-   "nota": "Titolare a centrocampo"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Pérez",
-   "stato": "T",
-   "tit": 70,
-   "nota": "Avanti su Basic"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Bašić",
-   "stato": "T",
-   "tit": 30,
-   "nota": "Alternativa a Pérez"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Sohm",
-   "stato": "T",
-   "tit": 70,
-   "nota": "Favorito su Dagasso"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Dagasso",
-   "stato": "T",
-   "tit": 25,
-   "nota": "Alternativa a Sohm"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Haps",
-   "stato": "T",
-   "tit": 40,
-   "nota": "Titolare solo per una fonte"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Mazzocchi",
-   "stato": "T",
-   "tit": 60,
-   "nota": "Preferito da due fonti su tre"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Yeboah",
-   "stato": "T",
-   "tit": 65,
-   "nota": "Favorito per due fonti, Adorante insidia"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Adams A.",
-   "stato": "T",
-   "tit": 68,
-   "nota": "Probabile titolare in attacco"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Adorante",
-   "stato": "T",
-   "tit": 35,
-   "nota": "Titolare solo per una fonte"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Šverko",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Franjić",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Gomes",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Grandi",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "Venezia",
-   "nome": "Duncan",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "Monza",
-   "nome": "Thiam",
-   "stato": "T",
-   "tit": 85,
-   "nota": "Favorito in porta"
-  },
-  {
-   "club": "Monza",
-   "nome": "Törnqvist",
-   "stato": "T",
-   "tit": 15,
-   "nota": "Alternativa in porta"
-  },
-  {
-   "club": "Monza",
-   "nome": "Kouadio",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare in difesa"
-  },
-  {
-   "club": "Monza",
-   "nome": "Ziółkowski",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare in difesa"
-  },
-  {
-   "club": "Monza",
-   "nome": "Carboni A.",
-   "stato": "T",
-   "tit": 85,
-   "nota": "Titolare in difesa"
-  },
-  {
-   "club": "Monza",
-   "nome": "Touré I.",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Esterno titolare"
-  },
-  {
-   "club": "Monza",
-   "nome": "Pessina M.",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Recuperato, titolare in mezzo"
-  },
-  {
-   "club": "Monza",
-   "nome": "Colombo L.",
-   "stato": "T",
-   "tit": 88,
-   "nota": "Titolare a centrocampo"
-  },
-  {
-   "club": "Monza",
-   "nome": "Mangas",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Esterno titolare"
-  },
-  {
-   "club": "Monza",
-   "nome": "Robinson",
-   "stato": "T",
-   "tit": 40,
-   "nota": "Contende la trequarti a Cutrone e Zeballos"
-  },
-  {
-   "club": "Monza",
-   "nome": "Mota",
-   "stato": "T",
-   "tit": 80,
-   "nota": "Titolare per tutte le fonti"
-  },
-  {
-   "club": "Monza",
-   "nome": "Cutrone",
-   "stato": "T",
-   "tit": 35,
-   "nota": "Una fonte lo dà titolare"
-  },
-  {
-   "club": "Monza",
-   "nome": "Zeballos",
-   "stato": "T",
-   "tit": 35,
-   "nota": "Una fonte lo dà titolare"
-  },
-  {
-   "club": "Monza",
-   "nome": "Varela",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Recuperato, punta titolare"
-  },
-  {
-   "club": "Monza",
-   "nome": "Lucchesi",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "Monza",
-   "nome": "Birindelli",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "Monza",
-   "nome": "Ngonge",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "Monza",
-   "nome": "Forson",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "Monza",
-   "nome": "Ciurria",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "Torino",
-   "nome": "Perri",
-   "stato": "T",
-   "tit": 75,
-   "nota": "Tornato in gruppo, favorito"
-  },
-  {
-   "club": "Torino",
-   "nome": "Mascardi",
-   "stato": "T",
-   "tit": 25,
-   "nota": "Pronto se Perri non recupera"
-  },
-  {
-   "club": "Torino",
-   "nome": "Coco",
-   "stato": "T",
-   "tit": 93,
-   "nota": "Titolare in difesa"
-  },
-  {
-   "club": "Torino",
-   "nome": "Ismajli",
-   "stato": "T",
-   "tit": 93,
-   "nota": "Titolare in difesa"
-  },
-  {
-   "club": "Torino",
-   "nome": "Cömert",
-   "stato": "T",
-   "tit": 88,
-   "nota": "Titolare in difesa"
-  },
-  {
-   "club": "Torino",
-   "nome": "Patterson",
-   "stato": "T",
-   "tit": 70,
-   "nota": "Avanti su Fortini"
-  },
-  {
-   "club": "Torino",
-   "nome": "Fortini",
-   "stato": "T",
-   "tit": 30,
-   "nota": "Alternativa a Patterson"
-  },
-  {
-   "club": "Torino",
-   "nome": "Mandragora",
-   "stato": "T",
-   "tit": 93,
-   "nota": "Titolare a centrocampo"
-  },
-  {
-   "club": "Torino",
-   "nome": "Casadei",
-   "stato": "T",
-   "tit": 75,
-   "nota": "Favorito per una maglia da mezzala"
-  },
-  {
-   "club": "Torino",
-   "nome": "Vlašić",
-   "stato": "T",
-   "tit": 50,
-   "nota": "Titolare per una fonte, ballottaggio per altre"
-  },
-  {
-   "club": "Torino",
-   "nome": "Bragança",
-   "stato": "T",
-   "tit": 40,
-   "nota": "Conteso con Vlasic e Fitz-Jim"
-  },
-  {
-   "club": "Torino",
-   "nome": "Fitz-Jim",
-   "stato": "T",
-   "tit": 20,
-   "nota": "Rischia la panchina"
-  },
-  {
-   "club": "Torino",
-   "nome": "Gineitis",
-   "stato": "T",
-   "tit": 88,
-   "nota": "Titolare a centrocampo"
-  },
-  {
-   "club": "Torino",
-   "nome": "Adams C.",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Titolare in attacco"
-  },
-  {
-   "club": "Torino",
-   "nome": "Simeone",
-   "stato": "T",
-   "tit": 85,
-   "nota": "Torna titolare dopo il gol"
-  },
-  {
-   "club": "Torino",
-   "nome": "Zapata",
-   "stato": "T",
-   "tit": 15,
-   "nota": "Alternativa in attacco"
-  },
-  {
-   "club": "Torino",
-   "nome": "Comuzzo",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Squalificato"
-  },
-  {
-   "club": "Torino",
-   "nome": "Belghali",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "Torino",
-   "nome": "Rodríguez R.",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
-  },
   {
    "club": "Cagliari",
    "nome": "Caprile",
    "stato": "T",
-   "tit": 93,
-   "nota": "Titolare in porta"
+   "tit": 95,
+   "nota": "Portiere titolare fisso, sempre in campo"
   },
   {
    "club": "Cagliari",
    "nome": "Pedro",
    "stato": "T",
    "tit": 92,
-   "nota": "Titolare in difesa"
+   "nota": "Terzino titolare, giocato tutta la gara a Torino"
   },
   {
    "club": "Cagliari",
    "nome": "Rodríguez J.",
    "stato": "T",
    "tit": 92,
-   "nota": "Titolare in difesa"
+   "nota": "Centrale titolare, con Mina fuori è ancora più centrale nel progetto"
   },
   {
    "club": "Cagliari",
    "nome": "Obert",
    "stato": "T",
-   "tit": 92,
-   "nota": "Titolare in difesa"
+   "tit": 90,
+   "nota": "Titolare in difesa nelle ultime gare"
   },
   {
    "club": "Cagliari",
-   "nome": "Mina",
+   "nome": "Sugawara",
    "stato": "T",
-   "tit": 50,
-   "nota": "Fonti divise: titolare con difesa a tre"
+   "tit": 72,
+   "nota": "Probabile titolare, ma uscito all'intervallo a Torino: da monitorare"
   },
   {
    "club": "Cagliari",
    "nome": "Deiola",
    "stato": "T",
-   "tit": 50,
-   "nota": "Centrale se si gioca a quattro"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Adopo",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Titolare a centrocampo"
+   "tit": 75,
+   "nota": "Può scalare in difesa al posto di Mina o giocare in mediana"
   },
   {
    "club": "Cagliari",
    "nome": "Winks",
    "stato": "T",
-   "tit": 92,
-   "nota": "Titolare a centrocampo"
+   "tit": 85,
+   "nota": "Regista titolare, giocato da titolare col Torino"
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Adopo",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Mezzala titolare, presente dal primo minuto a Torino"
   },
   {
    "club": "Cagliari",
    "nome": "Romano",
    "stato": "T",
-   "tit": 90,
-   "nota": "Titolare a centrocampo"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Grandu",
-   "stato": "T",
    "tit": 70,
-   "nota": "Favorito su Fazzini"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Fazzini",
-   "stato": "T",
-   "tit": 30,
-   "nota": "Alternativa sulla trequarti"
+   "nota": "In vantaggio per una maglia a centrocampo, partito dalla panchina a Torino"
   },
   {
    "club": "Cagliari",
    "nome": "Maldini",
    "stato": "T",
    "tit": 90,
-   "nota": "Titolare in attacco"
+   "nota": "Trequartista titolare, punto fermo dell'attacco"
   },
   {
    "club": "Cagliari",
    "nome": "Nzola",
    "stato": "T",
-   "tit": 70,
-   "nota": "Favorito su Kevin Carlos"
+   "tit": 75,
+   "nota": "Favorito come punta, con Kevin Carlos ai box"
   },
   {
    "club": "Cagliari",
-   "nome": "Carlos K.",
+   "nome": "Fazzini",
    "stato": "T",
    "tit": 30,
-   "nota": "In ballottaggio con Nzola"
+   "nota": "Alternativa sulla trequarti, entrato presto contro il Torino"
   },
   {
    "club": "Cagliari",
-   "nome": "Sugawara",
+   "nome": "Grandu",
+   "stato": "T",
+   "tit": 25,
+   "nota": "Ballottaggio sulla trequarti, opzione anche in difesa"
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Idrissi",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Possibile soluzione in difesa vista l'emergenza"
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Fadera",
    "stato": "T",
    "tit": 15,
-   "nota": "Solo con difesa a tre"
+   "nota": "Riserva offensiva, più probabile a gara in corso"
   },
   {
    "club": "Cagliari",
    "nome": "Mendy",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Squalificato"
+   "stato": "T",
+   "tit": 8,
+   "nota": "Squalifica di due turni dovrebbe essere scontata, fonti non concordi"
   },
   {
    "club": "Cagliari",
-   "nome": "Felici",
+   "nome": "Mina",
    "stato": "X",
    "tit": 0,
-   "nota": "Infortunato, stop lungo"
+   "nota": "Nuovo stop muscolare, uscito dopo 43 minuti a Torino"
   },
   {
    "club": "Cagliari",
    "nome": "Kofler",
    "stato": "X",
    "tit": 0,
-   "nota": "Infortunato"
+   "nota": "Infortunato, segnalato indisponibile per il Genoa"
+  },
+  {
+   "club": "Cagliari",
+   "nome": "Felici",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, rientro previsto non prima di febbraio"
   },
   {
    "club": "Cagliari",
    "nome": "Liteta",
    "stato": "X",
    "tit": 0,
-   "nota": "Infortunato"
+   "nota": "Infortunato, non disponibile per la 17ª"
   },
   {
    "club": "Cagliari",
-   "nome": "Trepy",
+   "nome": "Carlos K.",
    "stato": "X",
    "tit": 0,
-   "nota": "Aggregato alla Primavera"
+   "nota": "Infortunato, fuori per la sfida col Genoa"
   },
   {
    "club": "Genoa",
    "nome": "Bijlow",
    "stato": "T",
-   "tit": 93,
-   "nota": "Titolare in porta"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Marcandalli",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Titolare in difesa"
+   "tit": 95,
+   "nota": "Portiere titolare indiscusso"
   },
   {
    "club": "Genoa",
    "nome": "Vásquez J.",
    "stato": "T",
    "tit": 92,
-   "nota": "Titolare in difesa"
+   "nota": "Perno della difesa a tre"
+  },
+  {
+   "club": "Genoa",
+   "nome": "Marcandalli",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Titolare nella linea a tre"
   },
   {
    "club": "Genoa",
    "nome": "Ehizibue",
    "stato": "T",
-   "tit": 88,
-   "nota": "Titolare in difesa"
+   "tit": 80,
+   "nota": "Adattato in difesa in assenza di Ostigard"
   },
   {
    "club": "Genoa",
-   "nome": "Sabelli",
+   "nome": "Østigård",
    "stato": "T",
-   "tit": 15,
-   "nota": "Alternativa"
+   "tit": 25,
+   "nota": "Rientrato in gruppo ma non al top; è diffidato"
   },
   {
    "club": "Genoa",
    "nome": "Ellertsson",
    "stato": "T",
-   "tit": 92,
-   "nota": "Esterno titolare"
+   "tit": 90,
+   "nota": "Esterno titolare sicuro"
   },
   {
    "club": "Genoa",
    "nome": "Frendrup",
    "stato": "T",
-   "tit": 93,
-   "nota": "Titolare a centrocampo"
+   "tit": 92,
+   "nota": "Mediano titolare fisso"
   },
   {
    "club": "Genoa",
    "nome": "Sow",
    "stato": "T",
-   "tit": 85,
-   "nota": "Titolare per tutte le fonti"
+   "tit": 70,
+   "nota": "Favorito su Baldanzi in mezzo al campo"
   },
   {
    "club": "Genoa",
    "nome": "Baldanzi",
    "stato": "T",
-   "tit": 15,
-   "nota": "Parte dalla panchina"
+   "tit": 30,
+   "nota": "Alternativa a Sow in mediana"
   },
   {
    "club": "Genoa",
    "nome": "Mitaj",
    "stato": "T",
-   "tit": 85,
-   "nota": "Titolare per tutte le fonti"
+   "tit": 75,
+   "nota": "In vantaggio sulla fascia sinistra"
   },
   {
    "club": "Genoa",
    "nome": "El Shaarawy",
    "stato": "T",
-   "tit": 20,
-   "nota": "Alternativa a Messias e Mitaj"
+   "tit": 25,
+   "nota": "Insidia Mitaj a sinistra, De Rossi lo vuole recuperare"
   },
   {
    "club": "Genoa",
    "nome": "Messias",
    "stato": "T",
    "tit": 85,
-   "nota": "Titolare, insidiato da El Shaarawy"
+   "nota": "Trequartista titolare se a posto fisicamente"
   },
   {
    "club": "Genoa",
    "nome": "Traoré",
    "stato": "T",
-   "tit": 90,
-   "nota": "Titolare, ruolo da definire"
+   "tit": 88,
+   "nota": "Titolare dietro la punta"
   },
   {
    "club": "Genoa",
    "nome": "Osmajić",
    "stato": "T",
-   "tit": 93,
-   "nota": "Punta titolare"
+   "tit": 90,
+   "nota": "Unica punta, titolare senza rivali con Colombo out"
   },
   {
    "club": "Genoa",
-   "nome": "Østigård",
+   "nome": "Vitinha",
    "stato": "T",
-   "tit": 10,
-   "nota": "Rientrato, parte dalla panchina"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Nuredini",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
+   "tit": 15,
+   "nota": "Prima riserva in attacco"
   },
   {
    "club": "Genoa",
    "nome": "Colombo L.",
    "stato": "X",
    "tit": 0,
-   "nota": "Infortunato, stagione finita"
+   "nota": "Lungo stop per rottura del crociato"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "De Gea",
+   "stato": "T",
+   "tit": 95,
+   "nota": "Portiere titolare inamovibile"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Jiménez",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Terzino destro titolare"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Drăguşin",
+   "stato": "T",
+   "tit": 92,
+   "nota": "Centrale titolare fisso"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Ranieri",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Titolare al centro con Pongracic fuori"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Mário",
+   "stato": "T",
+   "tit": 70,
+   "nota": "In vantaggio a sinistra su Viery"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Viery",
+   "stato": "T",
+   "tit": 30,
+   "nota": "Alternativa a sinistra; squalifica solo in Coppa Italia"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Ndour",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Mezzala titolare nelle ultime di campionato"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Inao Oulaï",
+   "stato": "T",
+   "tit": 72,
+   "nota": "Davanti la difesa, favorito su Fagioli"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Fagioli",
+   "stato": "T",
+   "tit": 30,
+   "nota": "Più spazio in Coppa, in campionato parte spesso dietro"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Brescianini",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Titolare in mezzo al campo"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Mastantuono",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Trequartista titolare alle spalle della punta"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Atta",
+   "stato": "T",
+   "tit": 50,
+   "nota": "Ballottaggio sulla trequarti con Goncalves"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Gonçalves",
+   "stato": "T",
+   "tit": 45,
+   "nota": "Reduce da affaticamento muscolare, se in forma si gioca il posto"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Pellegrino",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Centravanti titolare"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Njie",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Fastidio all'inguine dopo la Coppa, condizioni da verificare"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Gnonto",
+   "stato": "T",
+   "tit": 12,
+   "nota": "Usato in Coppa, in campionato di solito subentra"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Beto",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Vice Pellegrino"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Pongračić",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, lavora ancora a parte"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Valdepeñas",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, rischia uno stop lungo"
+  },
+  {
+   "club": "Fiorentina",
+   "nome": "Parisi",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Mandas",
+   "stato": "T",
+   "tit": 95,
+   "nota": "Portiere titolare"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Floriani Mussolini",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Terzino destro titolare nelle ultime gare"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Provstgaard",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Centrale titolare con Sutalo ai box"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Leite",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Centrale titolare"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Tavares",
+   "stato": "T",
+   "tit": 82,
+   "nota": "Titolare a sinistra, ma reduce da noie al flessore"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Belahyane",
+   "stato": "T",
+   "tit": 75,
+   "nota": "Regista titolare sia nel derby che a Frosinone"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Rovella",
+   "stato": "T",
+   "tit": 60,
+   "nota": "Rilanciato da titolare, doppietta a Frosinone"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Frattesi",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Riposato a Frosinone ma in gol da subentrato"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Taylor",
+   "stato": "T",
+   "tit": 45,
+   "nota": "Turno di riposo a Frosinone, in corsa per una maglia"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Dele-Bashiru",
+   "stato": "T",
+   "tit": 25,
+   "nota": "Uscito per un fastidio al tendine, pare per precauzione"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Isaksen",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Esterno destro titolare, in gol a Frosinone"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Noslin",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Punta centrale titolare"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Zaccagni",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Titolare a sinistra, ma gestisce un ginocchio gonfio"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Pinamonti",
+   "stato": "T",
+   "tit": 12,
+   "nota": "Alternativa a Noslin"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Cancellieri",
+   "stato": "T",
+   "tit": 12,
+   "nota": "Riserva sugli esterni"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Pedraza",
+   "stato": "T",
+   "tit": 8,
+   "nota": "Problema muscolare recente, rientro possibile"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Šutalo",
+   "stato": "T",
+   "tit": 5,
+   "nota": "Stiramento, rientro atteso a inizio 2027"
+  },
+  {
+   "club": "Lazio",
+   "nome": "Przyborek",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, segnalato fuori per Firenze"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Svilar",
+   "stato": "T",
+   "tit": 93,
+   "nota": "Portiere titolare fisso, in campo anche contro la Juve"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Balerdi",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Sempre nel terzetto difensivo nelle ultime gare"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Ndicka",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Perno della difesa a tre, titolare con la Juve"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Hermoso",
+   "stato": "T",
+   "tit": 75,
+   "nota": "Rientrato dall'infortunio e titolare; Ghilardi alternativa"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Ghilardi",
+   "stato": "T",
+   "tit": 35,
+   "nota": "Prima riserva in difesa, può giocare anche a destra"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Cristante",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Punto fermo del centrocampo, tra i migliori contro la Juve"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Koné M.",
+   "stato": "T",
+   "tit": 65,
+   "nota": "Entrato bene dopo l'intervallo con la Juve, favorito su de Roon"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "de Roon",
+   "stato": "T",
+   "tit": 40,
+   "nota": "Titolare con la Juve ma sostituito all'intervallo"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Rensch",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Esterno destro nell'ultima gara, ballottaggio con Ghilardi"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Lulli",
+   "stato": "T",
+   "tit": 75,
+   "nota": "Esterno a tutta fascia, titolare nelle ultime uscite"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Soulé",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Trequartista titolare, il più positivo nel ko con la Juve"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Dybala",
+   "stato": "T",
+   "tit": 65,
+   "nota": "Titolare ultimamente, Mora pronto se serve rotazione"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Mora",
+   "stato": "T",
+   "tit": 30,
+   "nota": "Alternativa a Dybala sulla trequarti"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Malen",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Punta centrale titolare"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Castro",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Riserva in attacco, spazio solo a gara in corso"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Pisilli",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Usato come cambio a centrocampo"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Mancini",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Ancora ai box per infortunio"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Wesley",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Molina",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Pellegrini L.",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Fermo per infortunio"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Palmisani",
+   "stato": "T",
+   "tit": 92,
+   "nota": "Portiere titolare"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Oyono",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Terzino destro titolare fisso"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Calvani",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Centrale titolare anche contro la Lazio"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Monterisi",
+   "stato": "T",
+   "tit": 60,
+   "nota": "Torna dopo la squalifica, favorito per riprendersi il posto"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Cittadini",
+   "stato": "T",
+   "tit": 45,
+   "nota": "Ha giocato con la Lazio, ora rischia per il rientro di Monterisi"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Bracaglia",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Terzino sinistro titolare"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Masini",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Titolare in mediana"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Calò",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Regista titolare e uomo dei calci piazzati"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Ghedjemis",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Esterno titolare inamovibile"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Schmid",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Trequartista titolare, in gol contro la Lazio"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Kvernadze",
+   "stato": "T",
+   "tit": 65,
+   "nota": "Titolare con la Lazio, Zerbin alternativa"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Zerbin",
+   "stato": "T",
+   "tit": 35,
+   "nota": "In ballottaggio con Kvernadze sulla fascia"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Bobček",
+   "stato": "T",
+   "tit": 60,
+   "nota": "Punta titolare nell'ultima gara, sfida aperta con Raimondo"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Raimondo",
+   "stato": "T",
+   "tit": 45,
+   "nota": "Entrato e a segno su rigore con la Lazio, insidia Bobcek"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Bîrligea",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Notizie contrastanti: rientrato in panchina ma segnalato ko"
+  },
+  {
+   "club": "Frosinone",
+   "nome": "Fayed",
+   "stato": "T",
+   "tit": 5,
+   "nota": "In tribuna nell'ultima partita"
+  },
+  {
+   "club": "Torino",
+   "nome": "Perri",
+   "stato": "T",
+   "tit": 92,
+   "nota": "Portiere titolare"
+  },
+  {
+   "club": "Torino",
+   "nome": "Coco",
+   "stato": "T",
+   "tit": 92,
+   "nota": "Leader della difesa, sempre in campo"
+  },
+  {
+   "club": "Torino",
+   "nome": "Comuzzo",
+   "stato": "T",
+   "tit": 70,
+   "nota": "Squalifica scontata alla 16a, dovrebbe tornare in difesa"
+  },
+  {
+   "club": "Torino",
+   "nome": "Cömert",
+   "stato": "T",
+   "tit": 70,
+   "nota": "Con Ismajli fuori dovrebbe restare nel reparto"
+  },
+  {
+   "club": "Torino",
+   "nome": "Fortini",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Alternativa in difesa o sulla fascia"
+  },
+  {
+   "club": "Torino",
+   "nome": "Patterson",
+   "stato": "T",
+   "tit": 70,
+   "nota": "Esterno destro titolare, ammonito nell'ultima gara"
+  },
+  {
+   "club": "Torino",
+   "nome": "Cacciamani",
+   "stato": "T",
+   "tit": 50,
+   "nota": "Ballottaggio aperto sulla corsia, buon ingresso col Cagliari"
+  },
+  {
+   "club": "Torino",
+   "nome": "Gineitis",
+   "stato": "T",
+   "tit": 80,
+   "nota": "Titolare a centrocampo, buona prova col Cagliari"
+  },
+  {
+   "club": "Torino",
+   "nome": "Casadei",
+   "stato": "T",
+   "tit": 70,
+   "nota": "Titolare nell'ultima gara, piace per inserimenti"
+  },
+  {
+   "club": "Torino",
+   "nome": "Bragança",
+   "stato": "T",
+   "tit": 70,
+   "nota": "Titolare in mezzo nelle ultime gare"
+  },
+  {
+   "club": "Torino",
+   "nome": "Mandragora",
+   "stato": "T",
+   "tit": 25,
+   "nota": "A segno col Cagliari ma indicato come acciaccato: da verificare"
+  },
+  {
+   "club": "Torino",
+   "nome": "Vlašić",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Insidia un posto tra centrocampo e trequarti"
+  },
+  {
+   "club": "Torino",
+   "nome": "Oristanio",
+   "stato": "T",
+   "tit": 70,
+   "nota": "Favorito per giocare dietro le punte"
+  },
+  {
+   "club": "Torino",
+   "nome": "Adams C.",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Punta titolare"
+  },
+  {
+   "club": "Torino",
+   "nome": "Simeone",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Punta titolare, gol annullato col Cagliari"
+  },
+  {
+   "club": "Torino",
+   "nome": "Fitz-Jim",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Riserva a centrocampo"
+  },
+  {
+   "club": "Torino",
+   "nome": "Aboukhlal",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Solo spezzoni finali"
+  },
+  {
+   "club": "Torino",
+   "nome": "Ismajli",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Uscito col Cagliari, risulta infortunato"
+  },
+  {
+   "club": "Torino",
+   "nome": "Zapata",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Torino",
+   "nome": "Rodríguez R.",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Torino",
+   "nome": "Belghali",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Stanković F.",
+   "stato": "T",
+   "tit": 92,
+   "nota": "Portiere titolare"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Halhal",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Titolare fisso in difesa"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Moreno",
+   "stato": "T",
+   "tit": 80,
+   "nota": "Titolare nell'ultima gara in difesa"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Hainaut",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Titolare sulla fascia destra"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Bella-Kotchap",
+   "stato": "T",
+   "tit": 45,
+   "nota": "Candidato a sostituire Jesus squalificato"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Correia",
+   "stato": "T",
+   "tit": 30,
+   "nota": "Recuperato, alternativa per la maglia di Jesus"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Bašić",
+   "stato": "T",
+   "tit": 80,
+   "nota": "Titolare in mezzo nell'ultima partita"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Busio",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Centrocampista titolare e rigorista"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Dagasso",
+   "stato": "T",
+   "tit": 70,
+   "nota": "Titolare nell'ultima gara, insidiato da Perez"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Pérez",
+   "stato": "T",
+   "tit": 25,
+   "nota": "Partito dalla panchina, alternativa in mediana"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Haps",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Titolare sulla fascia sinistra"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Mazzocchi",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Alternativa sulle fasce"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Adams A.",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Centravanti titolare e rigorista"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Fernández",
+   "stato": "T",
+   "tit": 65,
+   "nota": "Titolare nell'ultima gara in attacco"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Yeboah",
+   "stato": "T",
+   "tit": 60,
+   "nota": "Indicato titolare in alcune probabili, sfida con Fernandez"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Adorante",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Opzione per un attacco a due punte"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Lauberbach",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Riserva in attacco"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Jesus",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Squalificato per la gara di Torino"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Sohm",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Šverko",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Franjić",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Duncan",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Venezia",
+   "nome": "Grandi",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Portiere indisponibile"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Maignan",
+   "stato": "T",
+   "tit": 95,
+   "nota": "Portiere titolare fisso, sempre in campo"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "De Winter",
+   "stato": "T",
+   "tit": 92,
+   "nota": "Perno della difesa a tre, ottima gara col Como"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Pavlović",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare nel terzetto difensivo, buona prova col Como"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Tomori",
+   "stato": "T",
+   "tit": 80,
+   "nota": "Favorito per il posto di Gila, entrato a gara in corso col Como"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Moreira",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Esterno destro titolare nel 3-4-2-1 di Amorim"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Musah",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Titolare in mediana, tra i migliori col Como"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Modrić",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Regista titolare, gioca quasi sempre"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Bartesaghi",
+   "stato": "T",
+   "tit": 65,
+   "nota": "In vantaggio sulla fascia sinistra, uscito nella ripresa col Como"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Diawara",
+   "stato": "T",
+   "tit": 35,
+   "nota": "Alternativa a Bartesaghi a sinistra"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Pulišić",
+   "stato": "T",
+   "tit": 93,
+   "nota": "Trequartista titolare, in gol col Como"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Cisse",
+   "stato": "T",
+   "tit": 50,
+   "nota": "Partito titolare col Como accanto a Pulisic, prova opaca"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Jashari",
+   "stato": "T",
+   "tit": 35,
+   "nota": "Si gioca il posto dietro la punta con Cisse"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Hutchinson",
+   "stato": "T",
+   "tit": 25,
+   "nota": "Terza opzione sulla trequarti, spesso dalla panchina"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Ramos",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Unica punta titolare, serata storta col Como"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Camarda",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Riserva in attacco, solo spezzoni"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Loftus-Cheek",
+   "stato": "T",
+   "tit": 12,
+   "nota": "Rientrato dall'infortunio, parte dalla panchina"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Terracciano",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Segnalato tra gli indisponibili col Como, da verificare"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Gila",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Ko al ginocchio col Como, operato: stagione a rischio"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Rabiot",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Ancora fermo per infortunio"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Estupiñán",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indisponibile, non recuperato"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Gabbia",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, rientro previsto a metà gennaio"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Saelemaekers",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Lungo stop, rientro previsto a febbraio"
+  },
+  {
+   "club": "AC Milan",
+   "nome": "Chukwueze",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indisponibile per infortunio"
+  },
+  {
+   "club": "Monza",
+   "nome": "Thiam",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Ha giocato a Venezia, Juric sceglie il portiere di settimana in settimana"
+  },
+  {
+   "club": "Monza",
+   "nome": "Törnqvist",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Alternativa in porta, possibile cambio"
+  },
+  {
+   "club": "Monza",
+   "nome": "Kouadio",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare fisso in difesa, attenzione: era in diffida"
+  },
+  {
+   "club": "Monza",
+   "nome": "Ziółkowski",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Titolare nella difesa a tre"
+  },
+  {
+   "club": "Monza",
+   "nome": "Carboni A.",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Titolare a sinistra della difesa, lodato da Juric"
+  },
+  {
+   "club": "Monza",
+   "nome": "Goglichidze",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Riserva in difesa, fuori nelle ultime gare"
+  },
+  {
+   "club": "Monza",
+   "nome": "Lucchesi",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Recuperato, ma parte dietro nelle gerarchie"
+  },
+  {
+   "club": "Monza",
+   "nome": "Touré I.",
+   "stato": "T",
+   "tit": 80,
+   "nota": "Esterno titolare, in gol contro la Juve"
+  },
+  {
+   "club": "Monza",
+   "nome": "Pessina M.",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Centrocampista titolare e uomo d'ordine"
+  },
+  {
+   "club": "Monza",
+   "nome": "Colombo L.",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare in mediana con Pessina"
+  },
+  {
+   "club": "Monza",
+   "nome": "Mangas",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Esterno sinistro titolare"
+  },
+  {
+   "club": "Monza",
+   "nome": "Akinsanmiro",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Titolare a Venezia sulla trequarti, si gioca il posto con Mota"
+  },
+  {
+   "club": "Monza",
+   "nome": "Robinson",
+   "stato": "T",
+   "tit": 60,
+   "nota": "Titolare a Venezia accanto a Varela, ballottaggio con Zeballos"
+  },
+  {
+   "club": "Monza",
+   "nome": "Mota",
+   "stato": "T",
+   "tit": 45,
+   "nota": "Spesso preferito nelle ultime settimane, a Venezia partito fuori"
+  },
+  {
+   "club": "Monza",
+   "nome": "Zeballos",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Juric lo apprezza, se la gioca con Robinson"
+  },
+  {
+   "club": "Monza",
+   "nome": "Cutrone",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Visto come punta, possibile spazio a gara in corso"
+  },
+  {
+   "club": "Monza",
+   "nome": "Colpani",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Finito ai margini nelle scelte di Juric"
+  },
+  {
+   "club": "Monza",
+   "nome": "Varela",
+   "stato": "T",
+   "tit": 93,
+   "nota": "Centravanti titolare e uomo più pericoloso"
+  },
+  {
+   "club": "Monza",
+   "nome": "Birindelli",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Ancora out, Juric lo aspetta più avanti"
+  },
+  {
+   "club": "Monza",
+   "nome": "Ngonge",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non ancora recuperato"
+  },
+  {
+   "club": "Monza",
+   "nome": "Ciurria",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indisponibile nelle ultime gare"
+  },
+  {
+   "club": "Monza",
+   "nome": "Forson",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indisponibile nelle ultime gare"
+  },
+  {
+   "club": "Monza",
+   "nome": "Folorunsho",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indicato indisponibile nei dati della rosa"
+  },
+  {
+   "club": "Inter",
+   "nome": "Martínez J.",
+   "stato": "T",
+   "tit": 50,
+   "nota": "Ballottaggio in porta: a Lecce ha giocato Provedel"
+  },
+  {
+   "club": "Inter",
+   "nome": "Provedel",
+   "stato": "T",
+   "tit": 50,
+   "nota": "Titolare a Lecce, alternanza con Martinez"
+  },
+  {
+   "club": "Inter",
+   "nome": "Akanji",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Titolare al centro della difesa"
+  },
+  {
+   "club": "Inter",
+   "nome": "Pavard",
+   "stato": "T",
+   "tit": 70,
+   "nota": "Titolare a Lecce, possibile turnover"
+  },
+  {
+   "club": "Inter",
+   "nome": "Bisseck",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Titolare a Lecce, insidiato da Bastoni rientrato"
+  },
+  {
+   "club": "Inter",
+   "nome": "Bastoni",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Recuperato, in panchina a Lecce: pronto a tornare dal via"
+  },
+  {
+   "club": "Inter",
+   "nome": "Stones",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Alternativa in difesa, parte indietro"
+  },
+  {
+   "club": "Inter",
+   "nome": "Dimarco",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Esterno sinistro titolare inamovibile"
+  },
+  {
+   "club": "Inter",
+   "nome": "Spence",
+   "stato": "T",
+   "tit": 80,
+   "nota": "Titolare sulla destra nelle ultime gare"
+  },
+  {
+   "club": "Inter",
+   "nome": "Henrique",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Riserva sulla fascia destra"
+  },
+  {
+   "club": "Inter",
+   "nome": "Barella",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Mezzala titolare fissa"
+  },
+  {
+   "club": "Inter",
+   "nome": "Mkhitaryan",
+   "stato": "T",
+   "tit": 50,
+   "nota": "Titolare a Lecce, possibile rotazione"
+  },
+  {
+   "club": "Inter",
+   "nome": "Stanković A.",
+   "stato": "T",
+   "tit": 50,
+   "nota": "Ha fatto il regista a Lecce, insidiato da Calhanoglu"
+  },
+  {
+   "club": "Inter",
+   "nome": "Sučić",
+   "stato": "T",
+   "tit": 50,
+   "nota": "Partito dalla panchina a Lecce, in corsa per una maglia"
+  },
+  {
+   "club": "Inter",
+   "nome": "Çalhanoğlu",
+   "stato": "T",
+   "tit": 35,
+   "nota": "Vicino al rientro dopo lo stop, punta la Supercoppa"
+  },
+  {
+   "club": "Inter",
+   "nome": "Jones",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Riserva in mediana"
+  },
+  {
+   "club": "Inter",
+   "nome": "Diouf",
+   "stato": "T",
+   "tit": 5,
+   "nota": "Problema muscolare in via di risoluzione, al massimo panchina"
+  },
+  {
+   "club": "Inter",
+   "nome": "Martínez L.",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Capitano e titolare in attacco"
+  },
+  {
+   "club": "Inter",
+   "nome": "Esposito F.",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Titolare a Lecce, ballottaggio con Thuram"
+  },
+  {
+   "club": "Inter",
+   "nome": "Thuram M.",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Recuperato, in panchina a Lecce: può tornare titolare"
+  },
+  {
+   "club": "Inter",
+   "nome": "Bonny",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Quarta punta, solo spezzoni"
+  },
+  {
+   "club": "Inter",
+   "nome": "Zieliński",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Fermo per fascite plantare, rientro incerto"
+  },
+  {
+   "club": "Inter",
+   "nome": "Augusto",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Problema al polpaccio, fuori fino al nuovo anno"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Murić",
+   "stato": "T",
+   "tit": 93,
+   "nota": "Portiere titolare"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Van der Brempt",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Terzino destro titolare"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Ćaleta-Car",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Titolare al centro della difesa"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Idzes",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Leader della difesa, ottimo col Parma"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Obrador",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Titolare a sinistra col Parma, sostituito nella ripresa"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Doig",
+   "stato": "T",
+   "tit": 50,
+   "nota": "Entrato col Parma, si gioca la fascia sinistra con Obrador"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Candé",
+   "stato": "T",
+   "tit": 12,
+   "nota": "Riserva in difesa"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Walukiewicz",
+   "stato": "T",
+   "tit": 12,
+   "nota": "Riserva in difesa"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Matić",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Regista titolare"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Thorstvedt",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Mezzala titolare, a segno col Parma"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Sulemana I.",
+   "stato": "T",
+   "tit": 70,
+   "nota": "Titolare col Parma in mezzo al campo"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Bakola",
+   "stato": "T",
+   "tit": 30,
+   "nota": "Alternativa a centrocampo, entrato col Parma"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Lipani",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Riserva a centrocampo"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Volpato",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Primo candidato a sostituire Berardi a destra, bene col Parma"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Pierini",
+   "stato": "T",
+   "tit": 30,
+   "nota": "Altra opzione sulla fascia destra al posto di Berardi"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Domínguez",
+   "stato": "T",
+   "tit": 15,
+   "nota": "In gol col Parma da subentrato, carta a gara in corso"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Esposito S.",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Punta titolare, rigore segnato col Parma"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Laurienté",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Esterno sinistro titolare"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Bowie",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Riserva in attacco dopo aver scontato la squalifica"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Berardi",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Era in diffida ed è stato ammonito col Parma: salta l'Inter"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Leysen",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Lungo infortunio, rientro previsto in primavera"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Adžić",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indisponibile per infortunio"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Turati",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indisponibile"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Koné I.",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, rientro previsto a metà gennaio"
+  },
+  {
+   "club": "Sassuolo",
+   "nome": "Skjellerup",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indisponibile nelle ultime gare"
+  },
+  {
+   "club": "Como",
+   "nome": "Butez",
+   "stato": "T",
+   "tit": 75,
+   "nota": "Ha giocato tutta la gara col Milan, favorito in porta"
+  },
+  {
+   "club": "Como",
+   "nome": "Sánchez",
+   "stato": "T",
+   "tit": 25,
+   "nota": "Alternativa in porta, ballottaggio aperto con Butez"
+  },
+  {
+   "club": "Como",
+   "nome": "Chalobah",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Pilastro della difesa, titolare anche a San Siro"
+  },
+  {
+   "club": "Como",
+   "nome": "Ramón",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Centrale fisso, sempre in campo nelle ultime gare"
+  },
+  {
+   "club": "Como",
+   "nome": "Kempf",
+   "stato": "T",
+   "tit": 60,
+   "nota": "Partito titolare col Milan, insidiato da Couto"
+  },
+  {
+   "club": "Como",
+   "nome": "Couto",
+   "stato": "T",
+   "tit": 40,
+   "nota": "Entrato col Milan, può tornare dal primo minuto"
+  },
+  {
+   "club": "Como",
+   "nome": "Valle",
+   "stato": "T",
+   "tit": 65,
+   "nota": "Terzino sinistro titolare nell'ultima gara"
+  },
+  {
+   "club": "Como",
+   "nome": "Kaiki",
+   "stato": "T",
+   "tit": 35,
+   "nota": "Alternativa a Valle sulla fascia sinistra"
+  },
+  {
+   "club": "Como",
+   "nome": "Perrone",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Regista insostituibile in mediana"
+  },
+  {
+   "club": "Como",
+   "nome": "Da Cunha",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Titolare fisso a centrocampo"
+  },
+  {
+   "club": "Como",
+   "nome": "Paz",
+   "stato": "T",
+   "tit": 93,
+   "nota": "Stella della squadra, a segno contro il Milan"
+  },
+  {
+   "club": "Como",
+   "nome": "Diao",
+   "stato": "T",
+   "tit": 70,
+   "nota": "Rientrato e titolare sulla fascia, favorito"
+  },
+  {
+   "club": "Como",
+   "nome": "Caqueret",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Partito titolare col Milan, sfida con Baturina"
+  },
+  {
+   "club": "Como",
+   "nome": "Baturina",
+   "stato": "T",
+   "tit": 45,
+   "nota": "Ballottaggio con Caqueret sulla trequarti"
+  },
+  {
+   "club": "Como",
+   "nome": "Douvikas",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Unica punta disponibile con Kean fuori"
+  },
+  {
+   "club": "Como",
+   "nome": "Ricci",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Possibile alternativa a Diao, più probabile dalla panchina"
+  },
+  {
+   "club": "Como",
+   "nome": "Smolčić",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Entrato in corsa, parte dietro nelle gerarchie"
+  },
+  {
+   "club": "Como",
+   "nome": "Liberali",
+   "stato": "T",
+   "tit": 12,
+   "nota": "Giovane, di solito entra a gara in corso"
+  },
+  {
+   "club": "Como",
+   "nome": "Milla",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Riserva in mediana, utile a partita in corso"
+  },
+  {
+   "club": "Como",
+   "nome": "Kean",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Ancora infortunato, non è tra i disponibili"
+  },
+  {
+   "club": "Como",
+   "nome": "Rodriguez",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Ancora ai box per infortunio"
+  },
+  {
+   "club": "Como",
+   "nome": "Addai",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Fermo per infortunio dalla 15ª giornata"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Falcone",
+   "stato": "T",
+   "tit": 93,
+   "nota": "Portiere titolare indiscusso"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Veiga",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Terzino destro fisso"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Gallo",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Titolare a sinistra in difesa"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Gabriel",
+   "stato": "T",
+   "tit": 75,
+   "nota": "Centrale titolare, qualche dubbio sulle condizioni"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Siebert",
+   "stato": "T",
+   "tit": 60,
+   "nota": "In vantaggio su Gaspar per un posto al centro"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Gaspar",
+   "stato": "T",
+   "tit": 45,
+   "nota": "Rientra da lavoro a parte, insidia Siebert"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Coulibaly",
+   "stato": "T",
+   "tit": 75,
+   "nota": "Titolare in mezzo al campo"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Maleh",
+   "stato": "T",
+   "tit": 80,
+   "nota": "Mezzala titolare, presenza costante"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Ngom",
+   "stato": "T",
+   "tit": 70,
+   "nota": "Probabile titolare in mediana"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Berisha",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Guarito dalla lesione, rientra ma partirà dalla panchina"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Fofana",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Alternativa a centrocampo"
+  },
+  {
+   "club": "Lecce",
+   "nome": "N’Dri",
+   "stato": "T",
+   "tit": 65,
+   "nota": "Esterno d'attacco favorito per una maglia"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Geubbels",
+   "stato": "T",
+   "tit": 65,
+   "nota": "Avanti su Štulić come centravanti"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Štulić",
+   "stato": "T",
+   "tit": 35,
+   "nota": "Ballottaggio con Geubbels per il centro dell'attacco"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Fatah",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Leggermente avanti su Monteiro sulla fascia"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Monteiro",
+   "stato": "T",
+   "tit": 40,
+   "nota": "In corsa con Fatah per l'ultimo posto in attacco"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Dembélé",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Riserva in difesa"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Kaba",
+   "stato": "T",
+   "tit": 5,
+   "nota": "Fuori dalle rotazioni, nessuna notizia recente"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Ilić",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Operato a novembre, ancora fuori"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Pierotti",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Operato a novembre, non disponibile"
+  },
+  {
+   "club": "Lecce",
+   "nome": "Gandelman",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Ancora in terapia, non recuperato"
   },
   {
    "club": "Udinese",
    "nome": "Okoye",
    "stato": "T",
-   "tit": 93,
-   "nota": "Titolare in porta"
-  },
-  {
-   "club": "Udinese",
-   "nome": "Abankwah",
-   "stato": "T",
-   "tit": 88,
-   "nota": "Titolare per tutte le fonti"
+   "tit": 92,
+   "nota": "Portiere titolare"
   },
   {
    "club": "Udinese",
    "nome": "Solet",
    "stato": "T",
    "tit": 88,
-   "nota": "Recuperato, titolare"
+   "nota": "Colonna della difesa a tre"
   },
   {
    "club": "Udinese",
-   "nome": "Alaba",
+   "nome": "Abankwah",
    "stato": "T",
-   "tit": 25,
-   "nota": "Verso la panchina"
+   "tit": 85,
+   "nota": "Titolare fisso nel reparto arretrato"
   },
   {
    "club": "Udinese",
    "nome": "Kabasele",
    "stato": "T",
-   "tit": 80,
-   "nota": "Titolare per tutte le fonti"
+   "tit": 50,
+   "nota": "Conteso con Alaba per l'ultimo posto in difesa"
   },
   {
    "club": "Udinese",
-   "nome": "Palma",
+   "nome": "Alaba",
    "stato": "T",
-   "tit": 50,
-   "nota": "Titolare per due fonti su tre"
+   "tit": 45,
+   "nota": "Ballottaggio con Kabasele al centro"
   },
   {
    "club": "Udinese",
    "nome": "Vojvoda",
    "stato": "T",
-   "tit": 40,
-   "nota": "Titolare per una sola fonte"
+   "tit": 55,
+   "nota": "Esterno destro, sfida aperta con Palma"
   },
   {
    "club": "Udinese",
-   "nome": "Kamara",
+   "nome": "Palma",
    "stato": "T",
-   "tit": 92,
-   "nota": "Esterno titolare"
+   "tit": 45,
+   "nota": "Alternativa a Vojvoda, indicato da alcune fonti"
   },
   {
    "club": "Udinese",
    "nome": "Karlström",
    "stato": "T",
-   "tit": 92,
-   "nota": "Titolare a centrocampo"
+   "tit": 90,
+   "nota": "Perno del centrocampo"
+  },
+  {
+   "club": "Udinese",
+   "nome": "Kamara",
+   "stato": "T",
+   "tit": 88,
+   "nota": "Esterno sinistro titolare"
   },
   {
    "club": "Udinese",
    "nome": "Lovrić",
    "stato": "T",
-   "tit": 92,
-   "nota": "Titolare a centrocampo"
+   "tit": 70,
+   "nota": "Probabile titolare in mezzo al campo"
   },
   {
    "club": "Udinese",
    "nome": "Ekkelenkamp",
    "stato": "T",
-   "tit": 90,
-   "nota": "Titolare sulla trequarti"
+   "tit": 82,
+   "nota": "Gioca alle spalle delle punte"
   },
   {
    "club": "Udinese",
    "nome": "Zaniolo",
    "stato": "T",
-   "tit": 93,
-   "nota": "Titolare in attacco"
+   "tit": 88,
+   "nota": "Titolare in attacco, punto di riferimento"
   },
   {
    "club": "Udinese",
    "nome": "Bayo",
    "stato": "T",
-   "tit": 85,
-   "nota": "Punta titolare accanto a Zaniolo"
+   "tit": 80,
+   "nota": "Centravanti titolare con Davis fuori"
   },
   {
    "club": "Udinese",
-   "nome": "Piotrowski",
+   "nome": "Zarraga",
    "stato": "T",
    "tit": 15,
-   "nota": "Convocato, alternativa a Bayo"
+   "nota": "Riserva in mediana"
+  },
+  {
+   "club": "Udinese",
+   "nome": "Miller",
+   "stato": "T",
+   "tit": 12,
+   "nota": "Alternativa a centrocampo, spesso dalla panchina"
+  },
+  {
+   "club": "Udinese",
+   "nome": "Ebosse",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Riserva in difesa"
   },
   {
    "club": "Udinese",
    "nome": "Davis",
    "stato": "X",
    "tit": 0,
-   "nota": "Infortunato"
+   "nota": "Ancora infortunato, Bayo gioca al suo posto"
   },
   {
    "club": "Udinese",
    "nome": "Zanoli",
    "stato": "X",
    "tit": 0,
-   "nota": "Rientra la prossima settimana"
+   "nota": "Indisponibile per infortunio"
+  },
+  {
+   "club": "Udinese",
+   "nome": "Piotrowski",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Rientro previsto più avanti nel 2027"
+  },
+  {
+   "club": "Udinese",
+   "nome": "Gueye",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Fermo per infortunio almeno fino al 5 gennaio"
   },
   {
    "club": "Atalanta",
    "nome": "Sportiello",
    "stato": "T",
-   "tit": 93,
-   "nota": "Titolare in porta, Carnesecchi fuori"
+   "tit": 92,
+   "nota": "Gioca lui finché Carnesecchi non torna"
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Carnesecchi",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Si cura ancora a parte, rientro vicino ma non per ora"
   },
   {
    "club": "Atalanta",
    "nome": "Bellanova",
    "stato": "T",
-   "tit": 92,
-   "nota": "Terzino destro titolare"
+   "tit": 80,
+   "nota": "Titolare sulla fascia destra"
   },
   {
    "club": "Atalanta",
    "nome": "Scalvini",
    "stato": "T",
-   "tit": 92,
+   "tit": 88,
    "nota": "Centrale titolare"
   },
   {
    "club": "Atalanta",
    "nome": "Kristensen",
    "stato": "T",
-   "tit": 92,
-   "nota": "Centrale titolare"
+   "tit": 85,
+   "nota": "Titolare al centro della difesa"
   },
   {
    "club": "Atalanta",
    "nome": "Zappacosta",
    "stato": "T",
-   "tit": 75,
-   "nota": "Favorito a sinistra"
+   "tit": 70,
+   "nota": "Favorito a sinistra su Bernasconi"
   },
   {
    "club": "Atalanta",
    "nome": "Bernasconi",
    "stato": "T",
-   "tit": 25,
-   "nota": "Alternativa a Zappacosta"
+   "tit": 30,
+   "nota": "Alternativa a Zappacosta sulla fascia"
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Kolašinac",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Possibile opzione in difesa, parte indietro"
   },
   {
    "club": "Atalanta",
    "nome": "Pašalić",
    "stato": "T",
-   "tit": 55,
-   "nota": "Ballottaggio con Ederson"
-  },
-  {
-   "club": "Atalanta",
-   "nome": "Kessié",
-   "stato": "T",
-   "tit": 70,
-   "nota": "Recuperato dai crampi, favorito"
+   "tit": 80,
+   "nota": "Titolare in mediana, molto presente"
   },
   {
    "club": "Atalanta",
    "nome": "Éderson",
    "stato": "T",
-   "tit": 45,
-   "nota": "Ballottaggio con Pasalic"
+   "tit": 60,
+   "nota": "In mediana se Kessié non recupera del tutto"
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Kessié",
+   "stato": "T",
+   "tit": 35,
+   "nota": "Mal di schiena di recente, condizioni da verificare"
   },
   {
    "club": "Atalanta",
    "nome": "Elmas",
    "stato": "T",
-   "tit": 90,
-   "nota": "Titolare a destra sulla trequarti"
+   "tit": 70,
+   "nota": "Titolare sulla trequarti"
   },
   {
    "club": "Atalanta",
    "nome": "De Ketelaere",
    "stato": "T",
-   "tit": 92,
-   "nota": "Trequartista titolare"
+   "tit": 88,
+   "nota": "Trequartista centrale fisso"
   },
   {
    "club": "Atalanta",
    "nome": "Zalewski",
    "stato": "T",
-   "tit": 55,
-   "nota": "Fonti divise con Rowe"
+   "tit": 60,
+   "nota": "Avanti su Rowe per un posto sulla trequarti"
   },
   {
    "club": "Atalanta",
    "nome": "Rowe",
    "stato": "T",
-   "tit": 45,
-   "nota": "Fonti divise con Zalewski"
+   "tit": 40,
+   "nota": "Guarito dalla febbre, sfida Zalewski"
   },
   {
    "club": "Atalanta",
    "nome": "Krstović",
    "stato": "T",
-   "tit": 90,
-   "nota": "Punta titolare"
+   "tit": 85,
+   "nota": "Centravanti titolare"
   },
   {
    "club": "Atalanta",
    "nome": "Scamacca",
    "stato": "T",
-   "tit": 12,
-   "nota": "Doppietta in Conference ma panchina"
+   "tit": 15,
+   "nota": "Alternativa in attacco, di solito entra dopo"
+  },
+  {
+   "club": "Atalanta",
+   "nome": "Samardžić",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Opzione dalla panchina sulla trequarti"
   },
   {
    "club": "Atalanta",
    "nome": "Raspadori",
    "stato": "T",
-   "tit": 10,
-   "nota": "Parzialmente in gruppo, da valutare"
-  },
-  {
-   "club": "Atalanta",
-   "nome": "Carnesecchi",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
+   "tit": 5,
+   "nota": "Lavora ancora a parte, difficile vederlo in campo"
   },
   {
    "club": "Atalanta",
    "nome": "Hien",
    "stato": "X",
    "tit": 0,
-   "nota": "Infortunato"
+   "nota": "Ancora in recupero individuale, non pronto"
   },
   {
    "club": "SSC Napoli",
    "nome": "Milinković-Savić",
    "stato": "T",
-   "tit": 93,
-   "nota": "Titolare in porta"
-  },
-  {
-   "club": "SSC Napoli",
-   "nome": "Di Lorenzo",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Terzino destro titolare"
+   "tit": 95,
+   "nota": "Portiere titolare, Meret ancora fermo ai box"
   },
   {
    "club": "SSC Napoli",
    "nome": "Badiashile",
    "stato": "T",
-   "tit": 90,
-   "nota": "Centrale titolare"
+   "tit": 92,
+   "nota": "Perno della difesa d'emergenza, tutte le fonti lo danno dal primo minuto"
   },
   {
    "club": "SSC Napoli",
    "nome": "Marín",
    "stato": "T",
    "tit": 80,
-   "nota": "Gioca con Rrahmani fuori"
+   "nota": "Favorito in difesa, con Marianucci alternativa"
+  },
+  {
+   "club": "SSC Napoli",
+   "nome": "Marianucci",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Prima riserva in difesa vista l'infermeria piena"
   },
   {
    "club": "SSC Napoli",
    "nome": "Olivera",
    "stato": "T",
+   "tit": 92,
+   "nota": "Sicuro del posto sulla sinistra"
+  },
+  {
+   "club": "SSC Napoli",
+   "nome": "Favasuli",
+   "stato": "T",
    "tit": 80,
-   "nota": "Titolare a sinistra"
+   "nota": "Sostituisce Di Lorenzo sulla fascia destra"
   },
   {
    "club": "SSC Napoli",
    "nome": "Spinazzola",
    "stato": "T",
-   "tit": 40,
-   "nota": "Possibile a sinistra"
+   "tit": 20,
+   "nota": "Alternativa per le fasce, parte dalla panchina"
   },
   {
    "club": "SSC Napoli",
    "nome": "Gilmour",
    "stato": "T",
-   "tit": 88,
-   "nota": "Titolare in mezzo"
+   "tit": 85,
+   "nota": "In regia, posto quasi certo"
   },
   {
    "club": "SSC Napoli",
    "nome": "Lobotka",
    "stato": "T",
-   "tit": 50,
-   "nota": "Non al meglio, fonti divise"
+   "tit": 62,
+   "nota": "In vantaggio su Anguissa per l'ultimo posto in mezzo"
   },
   {
    "club": "SSC Napoli",
    "nome": "Anguissa",
    "stato": "T",
-   "tit": 40,
-   "nota": "Convocato dopo il recupero"
+   "tit": 38,
+   "nota": "Insidia Lobotka, decisione a ridosso della gara"
   },
   {
    "club": "SSC Napoli",
    "nome": "McTominay",
    "stato": "T",
-   "tit": 88,
-   "nota": "Convocato, squalifica solo in Coppa"
+   "tit": 95,
+   "nota": "Intoccabile, a segno anche a Bergamo"
   },
   {
    "club": "SSC Napoli",
    "nome": "Politano",
    "stato": "T",
    "tit": 85,
-   "nota": "Titolare, Favasuli alternativa"
-  },
-  {
-   "club": "SSC Napoli",
-   "nome": "Højlund",
-   "stato": "T",
-   "tit": 93,
-   "nota": "Punta titolare"
-  },
-  {
-   "club": "SSC Napoli",
-   "nome": "Lang",
-   "stato": "T",
-   "tit": 78,
-   "nota": "Favorito su Alisson Santos"
+   "nota": "Assist con l'Atalanta, verso la conferma a destra"
   },
   {
    "club": "SSC Napoli",
    "nome": "Santos",
    "stato": "T",
-   "tit": 22,
-   "nota": "Alternativa a Lang"
+   "tit": 15,
+   "nota": "Opzione dalla panchina per l'attacco"
   },
   {
    "club": "SSC Napoli",
-   "nome": "Neres",
+   "nome": "Lang",
    "stato": "T",
-   "tit": 10,
-   "nota": "Torna tra i convocati"
+   "tit": 92,
+   "nota": "Titolare sulla sinistra del tridente"
   },
   {
    "club": "SSC Napoli",
-   "nome": "Rrahmani A.",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Non convocato"
+   "nome": "Højlund",
+   "stato": "T",
+   "tit": 95,
+   "nota": "Centravanti unico disponibile, in gol all'ultima"
   },
   {
    "club": "SSC Napoli",
-   "nome": "Lucca",
+   "nome": "Di Lorenzo",
    "stato": "X",
    "tit": 0,
-   "nota": "Non convocato"
-  },
-  {
-   "club": "SSC Napoli",
-   "nome": "De Bruyne",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Non convocato"
+   "nota": "Indicato come infortunato, salta la trasferta di Parma"
   },
   {
    "club": "SSC Napoli",
    "nome": "Buongiorno",
    "stato": "X",
    "tit": 0,
-   "nota": "Infortunato"
+   "nota": "Ancora ai box per infortunio"
   },
   {
    "club": "SSC Napoli",
-   "nome": "Meret",
+   "nome": "Rrahmani A.",
    "stato": "X",
    "tit": 0,
-   "nota": "Infortunato"
-  },
-  {
-   "club": "SSC Napoli",
-   "nome": "Vergara",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato"
+   "nota": "Infortunato, non disponibile"
   },
   {
    "club": "SSC Napoli",
    "nome": "Beukema",
    "stato": "X",
    "tit": 0,
-   "nota": "Infortunato"
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "SSC Napoli",
+   "nome": "Meret",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "SSC Napoli",
+   "nome": "De Bruyne",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "SSC Napoli",
+   "nome": "Vergara",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, rientro previsto verso fine febbraio"
+  },
+  {
+   "club": "SSC Napoli",
+   "nome": "Neres",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "SSC Napoli",
+   "nome": "Lucca",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
   },
   {
    "club": "SSC Napoli",
    "nome": "Giovane",
    "stato": "X",
    "tit": 0,
-   "nota": "Infortunato"
+   "nota": "Infortunato, non disponibile"
   },
   {
-   "club": "Torino",
-   "nome": "Cacciamani",
+   "club": "Parma",
+   "nome": "Daffara",
+   "stato": "T",
+   "tit": 95,
+   "nota": "Portiere titolare"
+  },
+  {
+   "club": "Parma",
+   "nome": "Delprato",
+   "stato": "T",
+   "tit": 93,
+   "nota": "Fisso in difesa, assist anche contro il Sassuolo"
+  },
+  {
+   "club": "Parma",
+   "nome": "Ndiaye",
+   "stato": "T",
+   "tit": 92,
+   "nota": "Confermato al centro della difesa"
+  },
+  {
+   "club": "Parma",
+   "nome": "Troilo",
+   "stato": "T",
+   "tit": 92,
+   "nota": "Titolare in difesa"
+  },
+  {
+   "club": "Parma",
+   "nome": "Valeri",
+   "stato": "T",
+   "tit": 92,
+   "nota": "Sulla sinistra nonostante l'autogol col Sassuolo"
+  },
+  {
+   "club": "Parma",
+   "nome": "Keita",
+   "stato": "T",
+   "tit": 93,
+   "nota": "Punto fermo a centrocampo"
+  },
+  {
+   "club": "Parma",
+   "nome": "Nicolussi Caviglia",
+   "stato": "T",
+   "tit": 85,
+   "nota": "Favorito in regia"
+  },
+  {
+   "club": "Parma",
+   "nome": "Bernabé",
+   "stato": "T",
+   "tit": 82,
+   "nota": "Avanti nelle gerarchie per una maglia in mezzo"
+  },
+  {
+   "club": "Parma",
+   "nome": "Sierro",
+   "stato": "T",
+   "tit": 25,
+   "nota": "Alternativa in mezzo, parte dietro nelle scelte"
+  },
+  {
+   "club": "Parma",
+   "nome": "Ordoñez",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Possibile cambio a centrocampo"
+  },
+  {
+   "club": "Parma",
+   "nome": "Elphege",
+   "stato": "T",
+   "tit": 92,
+   "nota": "Titolare in attacco"
+  },
+  {
+   "club": "Parma",
+   "nome": "Lontani",
+   "stato": "T",
+   "tit": 72,
+   "nota": "In vantaggio per giocare dietro le punte"
+  },
+  {
+   "club": "Parma",
+   "nome": "Touré E.",
+   "stato": "T",
+   "tit": 60,
+   "nota": "Ballottaggio aperto per l'ultimo posto davanti"
+  },
+  {
+   "club": "Parma",
+   "nome": "Cremaschi",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Può insidiare Lontani o Touré"
+  },
+  {
+   "club": "Parma",
+   "nome": "Frigan",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Alternativa a Touré in avanti"
+  },
+  {
+   "club": "Parma",
+   "nome": "Romero",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Riserva offensiva"
+  },
+  {
+   "club": "Parma",
+   "nome": "Fabbian",
    "stato": "X",
    "tit": 0,
-   "nota": "In dubbio, verso il forfait"
+   "nota": "Squalificato, salta il Napoli"
   },
   {
-   "club": "Genoa",
-   "nome": "Vitinha",
+   "club": "Parma",
+   "nome": "Britschgi",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Parma",
+   "nome": "Carlos D.",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Parma",
+   "nome": "Valenti",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Parma",
+   "nome": "Almqvist",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Parma",
+   "nome": "de Martis",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Skorupski",
+   "stato": "T",
+   "tit": 95,
+   "nota": "Portiere titolare"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Casale",
+   "stato": "T",
+   "tit": 93,
+   "nota": "Titolare in difesa"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Theate",
+   "stato": "T",
+   "tit": 93,
+   "nota": "Titolare in difesa"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Miranda",
+   "stato": "T",
+   "tit": 92,
+   "nota": "Confermato a sinistra"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Zortea",
+   "stato": "T",
+   "tit": 92,
+   "nota": "Confermato sulla destra"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Darmian",
+   "stato": "T",
+   "tit": 92,
+   "nota": "In gol a Firenze, posto sicuro"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Heggem",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Riserva in difesa"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Helland",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Riserva in difesa"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Moro",
+   "stato": "T",
+   "tit": 80,
+   "nota": "Favorito in mezzo al campo"
+  },
+  {
+   "club": "Bologna",
+   "nome": "El Azzouzi O.",
+   "stato": "T",
+   "tit": 62,
+   "nota": "Davanti ad Amondarain ma le fonti sono incerte"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Amondarain",
+   "stato": "T",
+   "tit": 38,
+   "nota": "Sfida El Azzouzi per una maglia a centrocampo"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Libra",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Alternativa in mediana"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Odgaard",
+   "stato": "T",
+   "tit": 88,
+   "nota": "A segno all'ultima, quasi certo titolare"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Cambiaghi",
+   "stato": "T",
+   "tit": 93,
+   "nota": "Titolare in attacco"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Mbangula",
+   "stato": "T",
+   "tit": 65,
+   "nota": "Avanti su Bernardeschi, ma le redazioni non concordano"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Bernardeschi",
+   "stato": "T",
+   "tit": 35,
+   "nota": "In corsa con Mbangula per un posto sulla trequarti"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Piccoli",
+   "stato": "T",
+   "tit": 35,
+   "nota": "Gol e assist a Firenze, potrebbe partire dal primo minuto"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Pobega",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Squalificato per la Juventus"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Holm",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, fuori fino a fine gennaio"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Vitík",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Ferguson",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Orsolini",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Dovbyk",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Enem",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Vicario",
+   "stato": "T",
+   "tit": 95,
+   "nota": "Portiere titolare"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Bremer",
+   "stato": "T",
+   "tit": 93,
+   "nota": "Leader della difesa"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Kalulu",
+   "stato": "T",
+   "tit": 93,
+   "nota": "Titolare in difesa"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Çelik",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Indicato titolare da tutte le testate"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Lucumí",
+   "stato": "T",
+   "tit": 68,
+   "nota": "Assist a Roma, favorito su Kelly"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Kelly",
+   "stato": "T",
+   "tit": 32,
+   "nota": "Alternativa a Lucumí in difesa"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Gatti",
    "stato": "T",
    "tit": 12,
-   "nota": "Alternativa sulla trequarti"
+   "nota": "Riserva per il reparto arretrato"
   },
   {
-   "club": "SSC Napoli",
-   "nome": "Favasuli",
+   "club": "Juventus",
+   "nome": "Cambiaso",
    "stato": "T",
-   "tit": 40,
-   "nota": "Possibile esterno con difesa a tre"
+   "tit": 93,
+   "nota": "Titolare sulla fascia"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Koopmeiners",
+   "stato": "T",
+   "tit": 92,
+   "nota": "Fisso in mezzo, era stato ammonito a Roma"
+  },
+  {
+   "club": "Juventus",
+   "nome": "McKennie",
+   "stato": "T",
+   "tit": 90,
+   "nota": "Verso una maglia da titolare"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Luiz",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Alternativa a centrocampo"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Sarr",
+   "stato": "T",
+   "tit": 15,
+   "nota": "Parte dalla panchina"
+  },
+  {
+   "club": "Juventus",
+   "nome": "González",
+   "stato": "T",
+   "tit": 55,
+   "nota": "Leggermente avanti per un posto sulla trequarti"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Conceição",
+   "stato": "T",
+   "tit": 45,
+   "nota": "Gol a Roma, si gioca il posto con González"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Alajbegović",
+   "stato": "T",
+   "tit": 20,
+   "nota": "Terza opzione per la trequarti"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Zhegrova",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Probabile ingresso a gara in corso"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Boga",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Riserva offensiva"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Kolo Muani",
+   "stato": "T",
+   "tit": 95,
+   "nota": "In gol a Roma e rigorista, sicuro titolare"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Woltemade",
+   "stato": "T",
+   "tit": 92,
+   "nota": "Segna all'Olimpico, confermato in attacco"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Ekhator",
+   "stato": "T",
+   "tit": 5,
+   "nota": "Ultima scelta per l'attacco"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Thuram K.",
+   "stato": "T",
+   "tit": 5,
+   "nota": "Rientro atteso proprio a inizio gennaio, al massimo panchina"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Yıldız",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, salta Bologna"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Locatelli",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, rientro previsto a febbraio"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Cabal",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Milik",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunato, non disponibile"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Grabara",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Infortunio lungo, stagione compromessa"
   }
  ]
 }

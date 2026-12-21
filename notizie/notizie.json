@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T08:46:10Z",
+ "aggiornato": "2026-12-21T12:45:54Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -112,8 +112,8 @@
    "club": "Cagliari",
    "nome": "Mendy",
    "stato": "T",
-   "tit": 8,
-   "nota": "Squalifica di due turni dovrebbe essere scontata, fonti non concordi"
+   "tit": 55,
+   "nota": "Squalifica scontata, una testata lo dà titolare in attacco"
   },
   {
    "club": "Cagliari",
@@ -314,16 +314,16 @@
   {
    "club": "Fiorentina",
    "nome": "Inao Oulaï",
-   "stato": "T",
-   "tit": 72,
-   "nota": "Davanti la difesa, favorito su Fagioli"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Squalificato: salta la Lazio"
   },
   {
    "club": "Fiorentina",
    "nome": "Fagioli",
    "stato": "T",
-   "tit": 30,
-   "nota": "Più spazio in Coppa, in campionato parte spesso dietro"
+   "tit": 70,
+   "nota": "Con Oulaï squalificato è il favorito in regia"
   },
   {
    "club": "Fiorentina",
@@ -469,8 +469,8 @@
    "club": "Lazio",
    "nome": "Dele-Bashiru",
    "stato": "T",
-   "tit": 25,
-   "nota": "Uscito per un fastidio al tendine, pare per precauzione"
+   "tit": 15,
+   "nota": "Fastidio al tendine, segnalato tra gli indisponibili"
   },
   {
    "club": "Lazio",
@@ -853,9 +853,9 @@
   {
    "club": "Torino",
    "nome": "Mandragora",
-   "stato": "T",
-   "tit": 25,
-   "nota": "A segno col Cagliari ma indicato come acciaccato: da verificare"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Problema alla coscia col Cagliari, esami in corso: verso il forfait"
   },
   {
    "club": "Torino",
@@ -1512,8 +1512,8 @@
    "club": "Inter",
    "nome": "Çalhanoğlu",
    "stato": "T",
-   "tit": 35,
-   "nota": "Vicino al rientro dopo lo stop, punta la Supercoppa"
+   "tit": 20,
+   "nota": "Rientro previsto proprio a ridosso della gara, più panchina"
   },
   {
    "club": "Inter",
@@ -1547,8 +1547,8 @@
    "club": "Inter",
    "nome": "Thuram M.",
    "stato": "T",
-   "tit": 55,
-   "nota": "Recuperato, in panchina a Lecce: può tornare titolare"
+   "tit": 60,
+   "nota": "Recuperato, favorito per tornare titolare"
   },
   {
    "club": "Inter",
@@ -2198,8 +2198,8 @@
    "club": "Atalanta",
    "nome": "Carnesecchi",
    "stato": "T",
-   "tit": 10,
-   "nota": "Si cura ancora a parte, rientro vicino ma non per ora"
+   "tit": 5,
+   "nota": "Rientro stimato a metà gennaio, gioca Sportiello"
   },
   {
    "club": "Atalanta",
@@ -2435,9 +2435,9 @@
   {
    "club": "SSC Napoli",
    "nome": "Di Lorenzo",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Indicato come infortunato, salta la trasferta di Parma"
+   "stato": "T",
+   "tit": 15,
+   "nota": "Uscito all'intervallo con l'Atalanta, esami in corso: Parma a rischio"
   },
   {
    "club": "SSC Napoli",
@@ -2555,8 +2555,8 @@
    "club": "Parma",
    "nome": "Bernabé",
    "stato": "T",
-   "tit": 82,
-   "nota": "Avanti nelle gerarchie per una maglia in mezzo"
+   "tit": 75,
+   "nota": "Avanti in mezzo, Fabbian rientra e alza la concorrenza"
   },
   {
    "club": "Parma",
@@ -2617,9 +2617,9 @@
   {
    "club": "Parma",
    "nome": "Fabbian",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Squalificato, salta il Napoli"
+   "stato": "T",
+   "tit": 55,
+   "nota": "Squalifica di due turni scontata, torna in ballottaggio"
   },
   {
    "club": "Parma",
@@ -2716,8 +2716,8 @@
    "club": "Bologna",
    "nome": "Moro",
    "stato": "T",
-   "tit": 80,
-   "nota": "Favorito in mezzo al campo"
+   "tit": 70,
+   "nota": "Favorito in mezzo, ma Pobega rientra e si gioca il posto"
   },
   {
    "club": "Bologna",
@@ -2778,9 +2778,9 @@
   {
    "club": "Bologna",
    "nome": "Pobega",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Squalificato per la Juventus"
+   "stato": "T",
+   "tit": 65,
+   "nota": "Squalifica scontata alla 16ª, torna in corsa a centrocampo"
   },
   {
    "club": "Bologna",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-21T12:45:54Z",
+ "aggiornato": "2026-12-22T08:40:16Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -343,15 +343,15 @@
    "club": "Fiorentina",
    "nome": "Atta",
    "stato": "T",
-   "tit": 50,
-   "nota": "Ballottaggio sulla trequarti con Goncalves"
+   "tit": 75,
+   "nota": "Favorito sulla trequarti con Goncalves acciaccato"
   },
   {
    "club": "Fiorentina",
    "nome": "Gonçalves",
    "stato": "T",
-   "tit": 45,
-   "nota": "Reduce da affaticamento muscolare, se in forma si gioca il posto"
+   "tit": 15,
+   "nota": "Problema alla caviglia in attesa di esami: Atta favorito"
   },
   {
    "club": "Fiorentina",
@@ -643,30 +643,30 @@
   {
    "club": "AS Roma",
    "nome": "Mancini",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Ancora ai box per infortunio"
+   "stato": "T",
+   "tit": 35,
+   "nota": "Punta a tornare in gruppo a fine dicembre, difficile dal via"
   },
   {
    "club": "AS Roma",
    "nome": "Wesley",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, non disponibile"
+   "stato": "T",
+   "tit": 30,
+   "nota": "Recupero in corso, obiettivo rientro a fine dicembre"
   },
   {
    "club": "AS Roma",
    "nome": "Molina",
    "stato": "X",
    "tit": 0,
-   "nota": "Infortunato, non disponibile"
+   "nota": "Tempi di recupero più lunghi degli altri infortunati"
   },
   {
    "club": "AS Roma",
    "nome": "Pellegrini L.",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Fermo per infortunio"
+   "stato": "T",
+   "tit": 15,
+   "nota": "Vicino al rientro, al massimo un posto in panchina"
   },
   {
    "club": "Frosinone",
@@ -855,14 +855,14 @@
    "nome": "Mandragora",
    "stato": "X",
    "tit": 0,
-   "nota": "Problema alla coscia col Cagliari, esami in corso: verso il forfait"
+   "nota": "Stop stimato di 30-40 giorni, salta il Venezia"
   },
   {
    "club": "Torino",
    "nome": "Vlašić",
    "stato": "T",
-   "tit": 55,
-   "nota": "Insidia un posto tra centrocampo e trequarti"
+   "tit": 45,
+   "nota": "Botta nell’ultima gara, da valutare; sfida con Oristanio"
   },
   {
    "club": "Torino",
@@ -904,7 +904,7 @@
    "nome": "Ismajli",
    "stato": "X",
    "tit": 0,
-   "nota": "Uscito col Cagliari, risulta infortunato"
+   "nota": "Problema muscolare al flessore, verso il forfait"
   },
   {
    "club": "Torino",
@@ -2912,15 +2912,15 @@
    "club": "Juventus",
    "nome": "González",
    "stato": "T",
-   "tit": 55,
-   "nota": "Leggermente avanti per un posto sulla trequarti"
+   "tit": 40,
+   "nota": "Con Yildiz verso il rientro perde terreno sulla trequarti"
   },
   {
    "club": "Juventus",
    "nome": "Conceição",
    "stato": "T",
-   "tit": 45,
-   "nota": "Gol a Roma, si gioca il posto con González"
+   "tit": 50,
+   "nota": "Gol a Roma, si gioca un posto con González"
   },
   {
    "club": "Juventus",
@@ -2974,9 +2974,9 @@
   {
    "club": "Juventus",
    "nome": "Yıldız",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, salta Bologna"
+   "stato": "T",
+   "tit": 65,
+   "nota": "Saltata Roma per influenza, per Bologna dovrebbe essere recuperato"
   },
   {
    "club": "Juventus",

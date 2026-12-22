@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T08:40:16Z",
+ "aggiornato": "2026-12-22T12:40:28Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -322,8 +322,8 @@
    "club": "Fiorentina",
    "nome": "Fagioli",
    "stato": "T",
-   "tit": 70,
-   "nota": "Con Oulaï squalificato è il favorito in regia"
+   "tit": 55,
+   "nota": "Acciaccato, rientro atteso a inizio gennaio: regia in dubbio"
   },
   {
    "club": "Fiorentina",
@@ -1217,9 +1217,9 @@
   {
    "club": "AC Milan",
    "nome": "Rabiot",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Ancora fermo per infortunio"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Possibile rientro tra 17ª e 18ª, difficile dal via"
   },
   {
    "club": "AC Milan",
@@ -1294,9 +1294,9 @@
   {
    "club": "Monza",
    "nome": "Lucchesi",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Recuperato, ma parte dietro nelle gerarchie"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Problema muscolare, salta il Milan"
   },
   {
    "club": "Monza",
@@ -1330,8 +1330,8 @@
    "club": "Monza",
    "nome": "Akinsanmiro",
    "stato": "T",
-   "tit": 55,
-   "nota": "Titolare a Venezia sulla trequarti, si gioca il posto con Mota"
+   "tit": 25,
+   "nota": "Problema muscolare, a rischio per il Milan"
   },
   {
    "club": "Monza",
@@ -1344,8 +1344,8 @@
    "club": "Monza",
    "nome": "Mota",
    "stato": "T",
-   "tit": 45,
-   "nota": "Spesso preferito nelle ultime settimane, a Venezia partito fuori"
+   "tit": 60,
+   "nota": "Favorito sulla trequarti se Akinsanmiro non recupera"
   },
   {
    "club": "Monza",
@@ -1560,16 +1560,16 @@
   {
    "club": "Inter",
    "nome": "Zieliński",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Fermo per fascite plantare, rientro incerto"
+   "stato": "T",
+   "tit": 15,
+   "nota": "Rientro previsto per la 17ª, difficile dal primo minuto"
   },
   {
    "club": "Inter",
    "nome": "Augusto",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Problema al polpaccio, fuori fino al nuovo anno"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Fiducia sul recupero dal polpaccio, partirebbe dalla panchina"
   },
   {
    "club": "Sassuolo",
@@ -1966,9 +1966,9 @@
   {
    "club": "Lecce",
    "nome": "Berisha",
-   "stato": "T",
-   "tit": 15,
-   "nota": "Guarito dalla lesione, rientra ma partirà dalla panchina"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Lesione al retto femorale, salta il Como"
   },
   {
    "club": "Lecce",
@@ -2155,9 +2155,9 @@
   {
    "club": "Udinese",
    "nome": "Ebosse",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Riserva in difesa"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Distorsione alla caviglia, salta l’Atalanta"
   },
   {
    "club": "Udinese",
@@ -2197,9 +2197,9 @@
   {
    "club": "Atalanta",
    "nome": "Carnesecchi",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Rientro stimato a metà gennaio, gioca Sportiello"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Operato al ginocchio, rientro atteso a metà gennaio"
   },
   {
    "club": "Atalanta",
@@ -2387,15 +2387,15 @@
    "club": "SSC Napoli",
    "nome": "Lobotka",
    "stato": "T",
-   "tit": 62,
-   "nota": "In vantaggio su Anguissa per l'ultimo posto in mezzo"
+   "tit": 58,
+   "nota": "In vantaggio, ma Anguissa recupera e alza la concorrenza"
   },
   {
    "club": "SSC Napoli",
    "nome": "Anguissa",
    "stato": "T",
-   "tit": 38,
-   "nota": "Insidia Lobotka, decisione a ridosso della gara"
+   "tit": 42,
+   "nota": "Ottimismo sul flessore, sfida aperta con Lobotka"
   },
   {
    "club": "SSC Napoli",
@@ -2806,9 +2806,9 @@
   {
    "club": "Bologna",
    "nome": "Orsolini",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, non disponibile"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Trauma toracico, rientro tra 17ª e 18ª: difficile dal via"
   },
   {
    "club": "Bologna",
@@ -3005,6 +3005,20 @@
    "stato": "X",
    "tit": 0,
    "nota": "Infortunio lungo, stagione compromessa"
+  },
+  {
+   "club": "Monza",
+   "nome": "Maye",
+   "stato": "T",
+   "tit": 10,
+   "nota": "Condizioni fisiche in dubbio"
+  },
+  {
+   "club": "Bologna",
+   "nome": "Alhassane",
+   "stato": "X",
+   "tit": 0,
+   "nota": "Problema fisico, salta la Juventus"
   }
  ]
 }

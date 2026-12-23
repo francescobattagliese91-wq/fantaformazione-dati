@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T12:40:28Z",
+ "aggiornato": "2026-12-23T08:40:54Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -448,8 +448,8 @@
    "club": "Lazio",
    "nome": "Rovella",
    "stato": "T",
-   "tit": 60,
-   "nota": "Rilanciato da titolare, doppietta a Frosinone"
+   "tit": 65,
+   "nota": "Entrato in Supercoppa, favorito se Taylor non recupera"
   },
   {
    "club": "Lazio",
@@ -462,22 +462,22 @@
    "club": "Lazio",
    "nome": "Taylor",
    "stato": "T",
-   "tit": 45,
-   "nota": "Turno di riposo a Frosinone, in corsa per una maglia"
+   "tit": 25,
+   "nota": "Uscito in Supercoppa con ghiaccio sulla coscia: in dubbio per Firenze"
   },
   {
    "club": "Lazio",
    "nome": "Dele-Bashiru",
    "stato": "T",
-   "tit": 15,
-   "nota": "Fastidio al tendine, segnalato tra gli indisponibili"
+   "tit": 25,
+   "nota": "Entrato in Supercoppa al posto di Taylor, opzione in mediana"
   },
   {
    "club": "Lazio",
    "nome": "Isaksen",
    "stato": "T",
-   "tit": 90,
-   "nota": "Esterno destro titolare, in gol a Frosinone"
+   "tit": 92,
+   "nota": "Decisivo in Supercoppa con l'Inter, titolare fisso a destra"
   },
   {
    "club": "Lazio",
@@ -1414,15 +1414,15 @@
    "club": "Inter",
    "nome": "Martínez J.",
    "stato": "T",
-   "tit": 50,
-   "nota": "Ballottaggio in porta: a Lecce ha giocato Provedel"
+   "tit": 60,
+   "nota": "Ballottaggio in porta con Provedel, leggermente favorito"
   },
   {
    "club": "Inter",
    "nome": "Provedel",
    "stato": "T",
-   "tit": 50,
-   "nota": "Titolare a Lecce, alternanza con Martinez"
+   "tit": 40,
+   "nota": "Alternanza con Martinez in porta"
   },
   {
    "club": "Inter",
@@ -1463,8 +1463,8 @@
    "club": "Inter",
    "nome": "Dimarco",
    "stato": "T",
-   "tit": 90,
-   "nota": "Esterno sinistro titolare inamovibile"
+   "tit": 55,
+   "nota": "Uscito all'intervallo in Supercoppa per noie alla coscia: da valutare"
   },
   {
    "club": "Inter",
@@ -1561,8 +1561,8 @@
    "club": "Inter",
    "nome": "Zieliński",
    "stato": "T",
-   "tit": 15,
-   "nota": "Rientro previsto per la 17ª, difficile dal primo minuto"
+   "tit": 35,
+   "nota": "Titolare in Supercoppa, uscito al 78': di nuovo in ritmo"
   },
   {
    "club": "Inter",

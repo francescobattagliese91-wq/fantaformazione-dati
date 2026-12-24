@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T08:42:06Z",
+ "aggiornato": "2026-12-24T12:40:11Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -182,8 +182,8 @@
    "club": "Genoa",
    "nome": "Østigård",
    "stato": "T",
-   "tit": 25,
-   "nota": "Rientrato in gruppo ma non al top; è diffidato"
+   "tit": 50,
+   "nota": "In gruppo, punta a giocare a Cagliari; è diffidato"
   },
   {
    "club": "Genoa",
@@ -349,9 +349,9 @@
   {
    "club": "Fiorentina",
    "nome": "Gonçalves",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Fermo per un problema muscolare"
+   "stato": "T",
+   "tit": 15,
+   "nota": "Distorsione alla caviglia, in gruppo dal 27: difficile dal via"
   },
   {
    "club": "Fiorentina",
@@ -363,9 +363,9 @@
   {
    "club": "Fiorentina",
    "nome": "Njie",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Indisponibile per la sfida con la Lazio"
+   "stato": "T",
+   "tit": 15,
+   "nota": "Atteso in gruppo dal 27 dicembre, al massimo panchina"
   },
   {
    "club": "Fiorentina",
@@ -909,9 +909,9 @@
   {
    "club": "Torino",
    "nome": "Zapata",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, non disponibile"
+   "stato": "T",
+   "tit": 20,
+   "nota": "Problema muscolare, valutato giorno per giorno"
   },
   {
    "club": "Torino",
@@ -1463,8 +1463,8 @@
    "club": "Inter",
    "nome": "Dimarco",
    "stato": "T",
-   "tit": 40,
-   "nota": "Le ultime ipotesi lo lasciano fuori"
+   "tit": 30,
+   "nota": "Fastidio muscolare in Supercoppa, esami in corso"
   },
   {
    "club": "Inter",
@@ -1512,8 +1512,8 @@
    "club": "Inter",
    "nome": "Çalhanoğlu",
    "stato": "T",
-   "tit": 20,
-   "nota": "Rientro previsto proprio a ridosso della gara, più panchina"
+   "tit": 30,
+   "nota": "Di nuovo a disposizione, ma più probabile la panchina"
   },
   {
    "club": "Inter",
@@ -2960,9 +2960,9 @@
   {
    "club": "Juventus",
    "nome": "Thuram K.",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Rientro atteso proprio a inizio gennaio, al massimo panchina"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Rientro in gruppo atteso verso metà gennaio"
   },
   {
    "club": "Juventus",

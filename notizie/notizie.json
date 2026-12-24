@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-23T12:40:10Z",
+ "aggiornato": "2026-12-24T08:42:06Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -468,9 +468,9 @@
   {
    "club": "Lazio",
    "nome": "Dele-Bashiru",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Indisponibile"
+   "stato": "T",
+   "tit": 15,
+   "nota": "Fastidio alla caviglia, da valutare per Firenze"
   },
   {
    "club": "Lazio",
@@ -643,16 +643,16 @@
   {
    "club": "AS Roma",
    "nome": "Mancini",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Indisponibile per il Frosinone"
+   "stato": "T",
+   "tit": 30,
+   "nota": "Caviglia, punta al rientro alla ripresa degli allenamenti"
   },
   {
    "club": "AS Roma",
    "nome": "Wesley",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Indisponibile per il Frosinone"
+   "stato": "T",
+   "tit": 25,
+   "nota": "Dovrebbe tornare in gruppo dal 27 dicembre, tempi stretti"
   },
   {
    "club": "AS Roma",
@@ -664,9 +664,9 @@
   {
    "club": "AS Roma",
    "nome": "Pellegrini L.",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Indisponibile"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Rientro in gruppo previsto a fine dicembre, difficile dal via"
   },
   {
    "club": "Frosinone",
@@ -994,8 +994,8 @@
    "club": "Venezia",
    "nome": "Pérez",
    "stato": "T",
-   "tit": 62,
-   "nota": "Guadagna posizioni, possibile titolare"
+   "tit": 50,
+   "nota": "Febbre nell'ultimo turno, diffidato: dovrebbe recuperare"
   },
   {
    "club": "Venezia",
@@ -1056,9 +1056,9 @@
   {
    "club": "Venezia",
    "nome": "Sohm",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, non disponibile"
+   "stato": "T",
+   "tit": 30,
+   "nota": "Affaticamento, da valutare dopo la sosta; è anche diffidato"
   },
   {
    "club": "Venezia",
@@ -1224,9 +1224,9 @@
   {
    "club": "AC Milan",
    "nome": "Estupiñán",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Indisponibile, non recuperato"
+   "stato": "T",
+   "tit": 15,
+   "nota": "Fastidio al ginocchio da valutare, più panchina che campo"
   },
   {
    "club": "AC Milan",
@@ -1406,9 +1406,9 @@
   {
    "club": "Monza",
    "nome": "Folorunsho",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Indicato indisponibile nei dati della rosa"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Polpaccio, in forte dubbio per il Milan"
   },
   {
    "club": "Inter",
@@ -1728,9 +1728,9 @@
   {
    "club": "Sassuolo",
    "nome": "Turati",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Indisponibile"
+   "stato": "T",
+   "tit": 5,
+   "nota": "Da valutare, in porta gioca comunque Muric"
   },
   {
    "club": "Sassuolo",
@@ -2169,9 +2169,9 @@
   {
    "club": "Udinese",
    "nome": "Zanoli",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Indisponibile per infortunio"
+   "stato": "T",
+   "tit": 15,
+   "nota": "Adduttore, rientro previsto a cavallo di Capodanno"
   },
   {
    "club": "Udinese",
@@ -2436,8 +2436,8 @@
    "club": "SSC Napoli",
    "nome": "Di Lorenzo",
    "stato": "T",
-   "tit": 15,
-   "nota": "Uscito all'intervallo con l'Atalanta, esami in corso: Parma a rischio"
+   "tit": 45,
+   "nota": "Ottimismo dopo il cambio all'intervallo a Bergamo, ma da verificare"
   },
   {
    "club": "SSC Napoli",
@@ -2470,9 +2470,9 @@
   {
    "club": "SSC Napoli",
    "nome": "De Bruyne",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, non disponibile"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Caviglia, lavora a parte: al massimo uno spezzone"
   },
   {
    "club": "SSC Napoli",
@@ -2484,9 +2484,9 @@
   {
    "club": "SSC Napoli",
    "nome": "Neres",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, non disponibile"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Fonti divise tra indisponibile e panchina"
   },
   {
    "club": "SSC Napoli",
@@ -2806,9 +2806,9 @@
   {
    "club": "Bologna",
    "nome": "Dovbyk",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, non disponibile"
+   "stato": "T",
+   "tit": 20,
+   "nota": "Problema alla coscia da valutare: difficile dal primo minuto"
   },
   {
    "club": "Bologna",

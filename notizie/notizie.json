@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T08:40:30Z",
+ "aggiornato": "2026-12-25T12:39:47Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -322,8 +322,8 @@
    "club": "Fiorentina",
    "nome": "Fagioli",
    "stato": "T",
-   "tit": 65,
-   "nota": "Ballottaggio in regia, leggermente avanti"
+   "tit": 55,
+   "nota": "Con Oulai squalificato è il candidato in regia, ma una fonte lo dà acciaccato"
   },
   {
    "club": "Fiorentina",
@@ -470,7 +470,7 @@
    "nome": "Dele-Bashiru",
    "stato": "T",
    "tit": 15,
-   "nota": "Fastidio alla caviglia, da valutare per Firenze"
+   "nota": "Caviglia recuperata, rientrato in gruppo: alternativa in mediana"
   },
   {
    "club": "Lazio",
@@ -512,7 +512,7 @@
    "nome": "Pedraza",
    "stato": "T",
    "tit": 8,
-   "nota": "Problema muscolare recente, rientro possibile"
+   "nota": "Recuperato e tornato in gruppo, parte dietro nelle gerarchie"
   },
   {
    "club": "Lazio",
@@ -3017,8 +3017,8 @@
    "club": "Lazio",
    "nome": "Doekhi",
    "stato": "T",
-   "tit": 60,
-   "nota": "Possibile titolare in difesa"
+   "tit": 45,
+   "nota": "Fastidio al polpaccio dal 21: da valutare, possibile titolare se recupera"
   },
   {
    "club": "Frosinone",

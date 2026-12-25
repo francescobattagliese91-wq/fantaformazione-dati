@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-24T12:40:11Z",
+ "aggiornato": "2026-12-25T08:40:30Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -120,7 +120,7 @@
    "nome": "Mina",
    "stato": "X",
    "tit": 0,
-   "nota": "Nuovo stop muscolare, uscito dopo 43 minuti a Torino"
+   "nota": "Fuori col Genoa, possibile rientro solo nel girone di ritorno"
   },
   {
    "club": "Cagliari",
@@ -182,8 +182,8 @@
    "club": "Genoa",
    "nome": "Østigård",
    "stato": "T",
-   "tit": 50,
-   "nota": "In gruppo, punta a giocare a Cagliari; è diffidato"
+   "tit": 55,
+   "nota": "Si è allenato durante la sosta, punta a riprendersi il posto; diffidato"
   },
   {
    "club": "Genoa",
@@ -384,9 +384,9 @@
   {
    "club": "Fiorentina",
    "nome": "Pongračić",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, lavora ancora a parte"
+   "stato": "T",
+   "tit": 15,
+   "nota": "Finita la riabilitazione, punta alla Lazio ma difficile dal via"
   },
   {
    "club": "Fiorentina",
@@ -644,29 +644,29 @@
    "club": "AS Roma",
    "nome": "Mancini",
    "stato": "T",
-   "tit": 30,
-   "nota": "Caviglia, punta al rientro alla ripresa degli allenamenti"
+   "tit": 35,
+   "nota": "Caviglia ok, rientra in gruppo il 27: più probabile la panchina"
   },
   {
    "club": "AS Roma",
    "nome": "Wesley",
    "stato": "T",
-   "tit": 25,
-   "nota": "Dovrebbe tornare in gruppo dal 27 dicembre, tempi stretti"
+   "tit": 35,
+   "nota": "Pronto a tornare in gruppo il 27, obiettivo convocazione col Frosinone"
   },
   {
    "club": "AS Roma",
    "nome": "Molina",
    "stato": "X",
    "tit": 0,
-   "nota": "Tempi di recupero più lunghi degli altri infortunati"
+   "nota": "Servono ancora circa due settimane prima del rientro"
   },
   {
    "club": "AS Roma",
    "nome": "Pellegrini L.",
    "stato": "T",
-   "tit": 10,
-   "nota": "Rientro in gruppo previsto a fine dicembre, difficile dal via"
+   "tit": 15,
+   "nota": "Torna in gruppo il 27 dopo lo stop lungo, al massimo uno spezzone"
   },
   {
    "club": "Frosinone",
@@ -1218,8 +1218,8 @@
    "club": "AC Milan",
    "nome": "Rabiot",
    "stato": "T",
-   "tit": 10,
-   "nota": "Possibile rientro tra 17ª e 18ª, difficile dal via"
+   "tit": 15,
+   "nota": "Obiettivo convocazione col Monza, più probabile per la gara successiva"
   },
   {
    "club": "AC Milan",
@@ -1233,7 +1233,7 @@
    "nome": "Gabbia",
    "stato": "X",
    "tit": 0,
-   "nota": "Infortunato, rientro previsto a metà gennaio"
+   "nota": "Rientro atteso nella seconda metà di gennaio"
   },
   {
    "club": "AC Milan",
@@ -1463,8 +1463,8 @@
    "club": "Inter",
    "nome": "Dimarco",
    "stato": "T",
-   "tit": 30,
-   "nota": "Fastidio muscolare in Supercoppa, esami in corso"
+   "tit": 25,
+   "nota": "Problema alla coscia, esami alla ripresa del 28: in dubbio"
   },
   {
    "club": "Inter",
@@ -1568,8 +1568,8 @@
    "club": "Inter",
    "nome": "Augusto",
    "stato": "T",
-   "tit": 10,
-   "nota": "Fiducia sul recupero dal polpaccio, partirebbe dalla panchina"
+   "tit": 15,
+   "nota": "Ancora lavoro a parte, valutazione il 28: se recupera può giocare"
   },
   {
    "club": "Sassuolo",
@@ -2436,8 +2436,8 @@
    "club": "SSC Napoli",
    "nome": "Di Lorenzo",
    "stato": "T",
-   "tit": 45,
-   "nota": "Ottimismo dopo il cambio all'intervallo a Bergamo, ma da verificare"
+   "tit": 40,
+   "nota": "Polpaccio da valutare alla ripresa, Favasuli pronto a destra"
   },
   {
    "club": "SSC Napoli",

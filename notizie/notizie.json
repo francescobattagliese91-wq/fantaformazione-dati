@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T08:40:18Z",
+ "aggiornato": "2026-12-26T12:39:59Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -182,8 +182,8 @@
    "club": "Genoa",
    "nome": "Østigård",
    "stato": "T",
-   "tit": 55,
-   "nota": "Si è allenato durante la sosta, punta a riprendersi il posto; diffidato"
+   "tit": 65,
+   "nota": "Rientrato in gruppo dopo la febbre, punta a partire titolare a Cagliari"
   },
   {
    "club": "Genoa",
@@ -1464,7 +1464,7 @@
    "nome": "Dimarco",
    "stato": "T",
    "tit": 25,
-   "nota": "Problema alla coscia, esami alla ripresa del 28: in dubbio"
+   "nota": "Coscia sinistra, esami il 28 e tempi che possono slittare: in dubbio"
   },
   {
    "club": "Inter",
@@ -2800,8 +2800,8 @@
    "club": "Bologna",
    "nome": "Orsolini",
    "stato": "T",
-   "tit": 10,
-   "nota": "Trauma toracico, rientro tra 17ª e 18ª: difficile dal via"
+   "tit": 30,
+   "nota": "Dimesso, torna in gruppo il 28: obiettivo Juve, più facile a gara in corso"
   },
   {
    "club": "Bologna",

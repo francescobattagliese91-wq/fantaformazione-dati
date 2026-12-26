@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T12:39:47Z",
+ "aggiornato": "2026-12-26T08:40:18Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -336,8 +336,8 @@
    "club": "Fiorentina",
    "nome": "Mastantuono",
    "stato": "T",
-   "tit": 88,
-   "nota": "Trequartista titolare alle spalle della punta"
+   "tit": 80,
+   "nota": "Titolare, ma voci di malumore e possibile rientro anticipato al Real"
   },
   {
    "club": "Fiorentina",
@@ -651,8 +651,8 @@
    "club": "AS Roma",
    "nome": "Wesley",
    "stato": "T",
-   "tit": 35,
-   "nota": "Pronto a tornare in gruppo il 27, obiettivo convocazione col Frosinone"
+   "tit": 30,
+   "nota": "Lavora quasi a pieno regime, col Frosinone più probabile a gara in corso"
   },
   {
    "club": "AS Roma",
@@ -784,8 +784,8 @@
    "club": "Torino",
    "nome": "Perri",
    "stato": "T",
-   "tit": 92,
-   "nota": "Portiere titolare"
+   "tit": 88,
+   "nota": "Portiere titolare, botta al ginocchio ma ottimismo per il Venezia"
   },
   {
    "club": "Torino",
@@ -1568,8 +1568,8 @@
    "club": "Inter",
    "nome": "Augusto",
    "stato": "T",
-   "tit": 15,
-   "nota": "Ancora lavoro a parte, valutazione il 28: se recupera può giocare"
+   "tit": 30,
+   "nota": "Infortunio ormai alle spalle, punta il Sassuolo: alternativa a Dimarco"
   },
   {
    "club": "Sassuolo",
@@ -2171,7 +2171,7 @@
    "nome": "Zanoli",
    "stato": "T",
    "tit": 15,
-   "nota": "Adduttore, rientro previsto a cavallo di Capodanno"
+   "nota": "Adduttore, torna in gruppo il 28: difficile dal primo minuto"
   },
   {
    "club": "Udinese",
@@ -3026,6 +3026,13 @@
    "stato": "X",
    "tit": 0,
    "nota": "Indisponibile"
+  },
+  {
+   "club": "Juventus",
+   "nome": "Pinsoglio",
+   "stato": "T",
+   "tit": 2,
+   "nota": "Terzo portiere, problema a un dito della mano"
   }
  ]
 }

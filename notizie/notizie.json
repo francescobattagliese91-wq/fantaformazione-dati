@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-26T12:39:59Z",
+ "aggiornato": "2026-12-27T08:41:02Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -532,7 +532,7 @@
    "club": "AS Roma",
    "nome": "Svilar",
    "stato": "T",
-   "tit": 93,
+   "tit": 95,
    "nota": "Portiere titolare fisso, in campo anche contro la Juve"
   },
   {
@@ -1414,15 +1414,15 @@
    "club": "Inter",
    "nome": "Martínez J.",
    "stato": "T",
-   "tit": 70,
-   "nota": "Favorito in porta"
+   "tit": 60,
+   "nota": "Fonti divise con Provedel, resta leggermente avanti"
   },
   {
    "club": "Inter",
    "nome": "Provedel",
    "stato": "T",
-   "tit": 30,
-   "nota": "Alternativa in porta"
+   "tit": 42,
+   "nota": "Una testata lo vede titolare, ballottaggio in porta"
   },
   {
    "club": "Inter",
@@ -1491,8 +1491,8 @@
    "club": "Inter",
    "nome": "Mkhitaryan",
    "stato": "T",
-   "tit": 40,
-   "nota": "In corsa per un posto in mezzo"
+   "tit": 50,
+   "nota": "Leggermente avanti su Sucic nelle ultime ipotesi"
   },
   {
    "club": "Inter",
@@ -1506,14 +1506,14 @@
    "nome": "Sučić",
    "stato": "T",
    "tit": 40,
-   "nota": "In corsa per un posto in mezzo"
+   "nota": "In corsa con Mkhitaryan per una maglia"
   },
   {
    "club": "Inter",
    "nome": "Çalhanoğlu",
    "stato": "T",
-   "tit": 30,
-   "nota": "Di nuovo a disposizione, ma più probabile la panchina"
+   "tit": 45,
+   "nota": "Recuperato, alcune fonti lo rimettono in regia"
   },
   {
    "club": "Inter",
@@ -1932,8 +1932,8 @@
    "club": "Lecce",
    "nome": "Siebert",
    "stato": "T",
-   "tit": 58,
-   "nota": "Ballottaggio aperto"
+   "tit": 55,
+   "nota": "Ballottaggio aperto; nuovo tecnico Calabro può cambiare le scelte"
   },
   {
    "club": "Lecce",
@@ -1981,15 +1981,15 @@
    "club": "Lecce",
    "nome": "N’Dri",
    "stato": "T",
-   "tit": 65,
-   "nota": "Avanti sull’esterno"
+   "tit": 62,
+   "nota": "Avanti sull’esterno, ma col cambio di allenatore nulla è sicuro"
   },
   {
    "club": "Lecce",
    "nome": "Geubbels",
    "stato": "T",
-   "tit": 80,
-   "nota": "Favorito in attacco"
+   "tit": 78,
+   "nota": "Favorito in attacco, da capire le idee del nuovo tecnico"
   },
   {
    "club": "Lecce",
@@ -2002,8 +2002,8 @@
    "club": "Lecce",
    "nome": "Fatah",
    "stato": "T",
-   "tit": 35,
-   "nota": "Rischia la panchina"
+   "tit": 40,
+   "nota": "In corsa per l’ultimo posto in attacco con il nuovo mister"
   },
   {
    "club": "Lecce",
@@ -2408,15 +2408,15 @@
    "club": "SSC Napoli",
    "nome": "Politano",
    "stato": "T",
-   "tit": 83,
-   "nota": "Dovrebbe partire titolare"
+   "tit": 70,
+   "nota": "Titolare per la maggior parte delle fonti, Santos insidia"
   },
   {
    "club": "SSC Napoli",
    "nome": "Santos",
    "stato": "T",
-   "tit": 30,
-   "nota": "Alternativa"
+   "tit": 35,
+   "nota": "In ballottaggio con Politano sulla destra"
   },
   {
    "club": "SSC Napoli",

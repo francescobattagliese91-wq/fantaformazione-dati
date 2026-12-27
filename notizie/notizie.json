@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T08:41:02Z",
+ "aggiornato": "2026-12-27T12:42:19Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -350,8 +350,8 @@
    "club": "Fiorentina",
    "nome": "Gonçalves",
    "stato": "T",
-   "tit": 15,
-   "nota": "Distorsione alla caviglia, in gruppo dal 27: difficile dal via"
+   "tit": 20,
+   "nota": "Caviglia meglio, si allena col gruppo: punta alla Lazio ma dalla panchina"
   },
   {
    "club": "Fiorentina",
@@ -364,8 +364,8 @@
    "club": "Fiorentina",
    "nome": "Njie",
    "stato": "T",
-   "tit": 15,
-   "nota": "Atteso in gruppo dal 27 dicembre, al massimo panchina"
+   "tit": 20,
+   "nota": "Botta al coccige superata, si riaggrega al gruppo: al massimo panchina"
   },
   {
    "club": "Fiorentina",
@@ -385,8 +385,8 @@
    "club": "Fiorentina",
    "nome": "Pongračić",
    "stato": "T",
-   "tit": 15,
-   "nota": "Finita la riabilitazione, punta alla Lazio ma difficile dal via"
+   "tit": 20,
+   "nota": "Riabilitazione finita, obiettivo Lazio: difficile partire dal primo minuto"
   },
   {
    "club": "Fiorentina",
@@ -644,15 +644,15 @@
    "club": "AS Roma",
    "nome": "Mancini",
    "stato": "T",
-   "tit": 35,
-   "nota": "Caviglia ok, rientra in gruppo il 27: più probabile la panchina"
+   "tit": 40,
+   "nota": "Tornato in gruppo il 27, punta al Frosinone: più facile da subentrante"
   },
   {
    "club": "AS Roma",
    "nome": "Wesley",
    "stato": "T",
-   "tit": 30,
-   "nota": "Lavora quasi a pieno regime, col Frosinone più probabile a gara in corso"
+   "tit": 35,
+   "nota": "Rientrato in gruppo il 27: convocabile, più probabile a gara in corso"
   },
   {
    "club": "AS Roma",
@@ -665,8 +665,8 @@
    "club": "AS Roma",
    "nome": "Pellegrini L.",
    "stato": "T",
-   "tit": 15,
-   "nota": "Torna in gruppo il 27 dopo lo stop lungo, al massimo uno spezzone"
+   "tit": 20,
+   "nota": "Di nuovo in gruppo dopo lo stop lungo: spezzone possibile, non titolare"
   },
   {
    "club": "Frosinone",

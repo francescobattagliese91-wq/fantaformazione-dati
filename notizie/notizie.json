@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-27T12:42:19Z",
+ "aggiornato": "2026-12-28T08:43:34Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -337,7 +337,7 @@
    "nome": "Mastantuono",
    "stato": "T",
    "tit": 80,
-   "nota": "Titolare, ma voci di malumore e possibile rientro anticipato al Real"
+   "nota": "Si allena col gruppo, titolare se resta a Firenze"
   },
   {
    "club": "Fiorentina",
@@ -462,8 +462,8 @@
    "club": "Lazio",
    "nome": "Taylor",
    "stato": "T",
-   "tit": 25,
-   "nota": "Uscito in Supercoppa con ghiaccio sulla coscia: in dubbio per Firenze"
+   "tit": 35,
+   "nota": "Rientrato in gruppo, ma Rovella resta avanti"
   },
   {
    "club": "Lazio",
@@ -652,7 +652,7 @@
    "nome": "Wesley",
    "stato": "T",
    "tit": 35,
-   "nota": "Rientrato in gruppo il 27: convocabile, più probabile a gara in corso"
+   "nota": "Pronto dopo l'adduttore, più probabile dalla panchina"
   },
   {
    "club": "AS Roma",
@@ -1463,15 +1463,15 @@
    "club": "Inter",
    "nome": "Dimarco",
    "stato": "T",
-   "tit": 25,
-   "nota": "Coscia sinistra, esami il 28 e tempi che possono slittare: in dubbio"
+   "tit": 8,
+   "nota": "Contusione alla coscia, esami il 28: molto difficile che ci sia col Sassuolo"
   },
   {
    "club": "Inter",
    "nome": "Spence",
    "stato": "T",
-   "tit": 80,
-   "nota": "Titolare sulla destra nelle ultime gare"
+   "tit": 85,
+   "nota": "Certezza sulle fasce, può spostarsi a sinistra"
   },
   {
    "club": "Inter",
@@ -1526,8 +1526,8 @@
    "club": "Inter",
    "nome": "Diouf",
    "stato": "T",
-   "tit": 70,
-   "nota": "Più fonti lo danno titolare, da verificare il muscolo"
+   "tit": 78,
+   "nota": "Con Dimarco quasi out è il favorito per la fascia"
   },
   {
    "club": "Inter",
@@ -1568,8 +1568,8 @@
    "club": "Inter",
    "nome": "Augusto",
    "stato": "T",
-   "tit": 30,
-   "nota": "Infortunio ormai alle spalle, punta il Sassuolo: alternativa a Dimarco"
+   "tit": 25,
+   "nota": "In recupero dal polpaccio, al massimo panchina col Sassuolo"
   },
   {
    "club": "Sassuolo",
@@ -1933,7 +1933,7 @@
    "nome": "Siebert",
    "stato": "T",
    "tit": 55,
-   "nota": "Ballottaggio aperto; nuovo tecnico Calabro può cambiare le scelte"
+   "nota": "Diffidato; Calabro ufficiale da lunedì, scelte ancora da capire"
   },
   {
    "club": "Lecce",
@@ -2366,8 +2366,8 @@
    "club": "SSC Napoli",
    "nome": "Favasuli",
    "stato": "T",
-   "tit": 62,
-   "nota": "Avanti sulla destra"
+   "tit": 70,
+   "nota": "Spinge per una maglia sulla destra"
   },
   {
    "club": "SSC Napoli",
@@ -2380,8 +2380,8 @@
    "club": "SSC Napoli",
    "nome": "Gilmour",
    "stato": "T",
-   "tit": 70,
-   "nota": "Favorito in mediana"
+   "tit": 60,
+   "nota": "Indicato da verificare, ballottaggio con Lobotka in regia"
   },
   {
    "club": "SSC Napoli",
@@ -2436,8 +2436,8 @@
    "club": "SSC Napoli",
    "nome": "Di Lorenzo",
    "stato": "T",
-   "tit": 40,
-   "nota": "Polpaccio da valutare alla ripresa, Favasuli pronto a destra"
+   "tit": 30,
+   "nota": "Caviglia ancora da valutare alla ripresa, Favasuli in pole"
   },
   {
    "club": "SSC Napoli",
@@ -2471,8 +2471,8 @@
    "club": "SSC Napoli",
    "nome": "De Bruyne",
    "stato": "T",
-   "tit": 10,
-   "nota": "Caviglia, lavora a parte: al massimo uno spezzone"
+   "tit": 5,
+   "nota": "Permesso per la caviglia e trattativa col PSV: quasi certamente fuori"
   },
   {
    "club": "SSC Napoli",
@@ -2968,8 +2968,8 @@
    "club": "Juventus",
    "nome": "Yıldız",
    "stato": "T",
-   "tit": 45,
-   "nota": "In ballottaggio, può partire fuori"
+   "tit": 40,
+   "nota": "Di nuovo in gruppo dal 28 dopo la febbre: più probabile a gara in corso"
   },
   {
    "club": "Juventus",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T08:43:34Z",
+ "aggiornato": "2026-12-28T12:40:55Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -365,7 +365,7 @@
    "nome": "Njie",
    "stato": "T",
    "tit": 20,
-   "nota": "Botta al coccige superata, si riaggrega al gruppo: al massimo panchina"
+   "nota": "Completato il lavoro col gruppo: rientro, ma non da titolare"
   },
   {
    "club": "Fiorentina",
@@ -386,7 +386,7 @@
    "nome": "Pongračić",
    "stato": "T",
    "tit": 20,
-   "nota": "Riabilitazione finita, obiettivo Lazio: difficile partire dal primo minuto"
+   "nota": "In gruppo dal 27, pronto a rientrare ma più facile dalla panchina"
   },
   {
    "club": "Fiorentina",
@@ -421,14 +421,14 @@
    "nome": "Provstgaard",
    "stato": "T",
    "tit": 88,
-   "nota": "Centrale titolare con Sutalo ai box"
+   "nota": "Titolare al centro della difesa; diffidato, rischia l'Inter"
   },
   {
    "club": "Lazio",
    "nome": "Leite",
    "stato": "T",
-   "tit": 45,
-   "nota": "In ballottaggio con Doekhi"
+   "tit": 82,
+   "nota": "Favorito al centro della difesa con Doekhi ancora fuori"
   },
   {
    "club": "Lazio",
@@ -448,8 +448,8 @@
    "club": "Lazio",
    "nome": "Rovella",
    "stato": "T",
-   "tit": 65,
-   "nota": "Titolare probabile ma non certo"
+   "tit": 35,
+   "nota": "Le ultime ipotesi lo vedono partire dalla panchina"
   },
   {
    "club": "Lazio",
@@ -462,8 +462,8 @@
    "club": "Lazio",
    "nome": "Taylor",
    "stato": "T",
-   "tit": 35,
-   "nota": "Rientrato in gruppo, ma Rovella resta avanti"
+   "tit": 70,
+   "nota": "Si allena regolarmente col gruppo, favorito su Rovella in mezzo"
   },
   {
    "club": "Lazio",
@@ -491,7 +491,7 @@
    "nome": "Zaccagni",
    "stato": "T",
    "tit": 85,
-   "nota": "Titolare a sinistra, ma gestisce un ginocchio gonfio"
+   "nota": "Titolare a sinistra, gestisce il ginocchio; è diffidato"
   },
   {
    "club": "Lazio",
@@ -588,8 +588,8 @@
    "club": "AS Roma",
    "nome": "Rensch",
    "stato": "T",
-   "tit": 72,
-   "nota": "Avanti sulla fascia"
+   "tit": 60,
+   "nota": "Avanti sulla fascia, ma il ritorno di Wesley lo insidia"
   },
   {
    "club": "AS Roma",
@@ -644,15 +644,15 @@
    "club": "AS Roma",
    "nome": "Mancini",
    "stato": "T",
-   "tit": 40,
-   "nota": "Tornato in gruppo il 27, punta al Frosinone: più facile da subentrante"
+   "tit": 10,
+   "nota": "Caviglia: non ancora pronto, forte dubbio per il Frosinone"
   },
   {
    "club": "AS Roma",
    "nome": "Wesley",
    "stato": "T",
-   "tit": 35,
-   "nota": "Pronto dopo l'adduttore, più probabile dalla panchina"
+   "tit": 55,
+   "nota": "Recuperato e in gruppo, unico rientrante con chance di partire titolare"
   },
   {
    "club": "AS Roma",
@@ -666,7 +666,7 @@
    "nome": "Pellegrini L.",
    "stato": "T",
    "tit": 20,
-   "nota": "Di nuovo in gruppo dopo lo stop lungo: spezzone possibile, non titolare"
+   "nota": "A completa disposizione, ma non dovrebbe partire dal primo minuto"
   },
   {
    "club": "Frosinone",
@@ -840,15 +840,15 @@
    "club": "Torino",
    "nome": "Casadei",
    "stato": "T",
-   "tit": 70,
-   "nota": "Titolare nell'ultima gara, piace per inserimenti"
+   "tit": 82,
+   "nota": "Considerato quasi certo del posto in mezzo al campo"
   },
   {
    "club": "Torino",
    "nome": "Bragança",
    "stato": "T",
    "tit": 85,
-   "nota": "Dovrebbe partire titolare"
+   "nota": "In vantaggio per fare il regista al posto di Mandragora"
   },
   {
    "club": "Torino",
@@ -911,7 +911,7 @@
    "nome": "Zapata",
    "stato": "T",
    "tit": 20,
-   "nota": "Problema muscolare, valutato giorno per giorno"
+   "nota": "Lavoro differenziato, ancora in dubbio per il Venezia"
   },
   {
    "club": "Torino",
@@ -1218,15 +1218,15 @@
    "club": "AC Milan",
    "nome": "Rabiot",
    "stato": "T",
-   "tit": 15,
-   "nota": "Obiettivo convocazione col Monza, più probabile per la gara successiva"
+   "tit": 10,
+   "nota": "Ancora in terapia personalizzata, non in gruppo: Monza molto difficile"
   },
   {
    "club": "AC Milan",
    "nome": "Estupiñán",
    "stato": "T",
-   "tit": 15,
-   "nota": "Fastidio al ginocchio da valutare, più panchina che campo"
+   "tit": 12,
+   "nota": "Lavoro personalizzato per il ginocchio, punta Monza o Fiorentina"
   },
   {
    "club": "AC Milan",
@@ -1462,9 +1462,9 @@
   {
    "club": "Inter",
    "nome": "Dimarco",
-   "stato": "T",
-   "tit": 8,
-   "nota": "Contusione alla coscia, esami il 28: molto difficile che ci sia col Sassuolo"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Risentimento all'adduttore destro: salta Sassuolo e Lazio, punta la Juve"
   },
   {
    "club": "Inter",
@@ -1526,8 +1526,8 @@
    "club": "Inter",
    "nome": "Diouf",
    "stato": "T",
-   "tit": 78,
-   "nota": "Con Dimarco quasi out è il favorito per la fascia"
+   "tit": 82,
+   "nota": "Con Dimarco fuori è il favorito per la fascia sinistra"
   },
   {
    "club": "Inter",
@@ -2317,8 +2317,8 @@
    "club": "Atalanta",
    "nome": "Raspadori",
    "stato": "T",
-   "tit": 5,
-   "nota": "Lavora ancora a parte, difficile vederlo in campo"
+   "tit": 15,
+   "nota": "Ripresa il 28, può tornare tra i convocati a Udine: al massimo panchina"
   },
   {
    "club": "Atalanta",
@@ -2437,7 +2437,7 @@
    "nome": "Di Lorenzo",
    "stato": "T",
    "tit": 30,
-   "nota": "Caviglia ancora da valutare alla ripresa, Favasuli in pole"
+   "nota": "Unico infortunato con chance per Parma, da valutare in settimana"
   },
   {
    "club": "SSC Napoli",
@@ -2470,9 +2470,9 @@
   {
    "club": "SSC Napoli",
    "nome": "De Bruyne",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Permesso per la caviglia e trattativa col PSV: quasi certamente fuori"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Assente alla ripresa, fuori dai piani: trattativa col PSV"
   },
   {
    "club": "SSC Napoli",
@@ -2905,15 +2905,15 @@
    "club": "Juventus",
    "nome": "González",
    "stato": "T",
-   "tit": 30,
-   "nota": "Alternativa sulla fascia"
+   "tit": 40,
+   "nota": "In corsa con Conceição per la fascia destra"
   },
   {
    "club": "Juventus",
    "nome": "Conceição",
    "stato": "T",
-   "tit": 62,
-   "nota": "Avanti sulla trequarti"
+   "tit": 58,
+   "nota": "Ballottaggio sulla destra con González, leggermente avanti"
   },
   {
    "club": "Juventus",
@@ -2968,8 +2968,8 @@
    "club": "Juventus",
    "nome": "Yıldız",
    "stato": "T",
-   "tit": 40,
-   "nota": "Di nuovo in gruppo dal 28 dopo la febbre: più probabile a gara in corso"
+   "tit": 35,
+   "nota": "Tornato in gruppo dopo la febbre, Spalletti può gestirlo: più panchina"
   },
   {
    "club": "Juventus",
@@ -3017,8 +3017,8 @@
    "club": "Lazio",
    "nome": "Doekhi",
    "stato": "T",
-   "tit": 45,
-   "nota": "Fastidio al polpaccio dal 21: da valutare, possibile titolare se recupera"
+   "tit": 10,
+   "nota": "Polpaccio, assente alla ripresa: nuovi controlli in settimana"
   },
   {
    "club": "Frosinone",

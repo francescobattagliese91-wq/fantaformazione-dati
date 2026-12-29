@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T08:39:37Z",
+ "aggiornato": "2026-12-29T12:39:42Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -308,8 +308,8 @@
    "club": "Fiorentina",
    "nome": "Ndour",
    "stato": "T",
-   "tit": 83,
-   "nota": "Dovrebbe partire dal primo minuto"
+   "tit": 85,
+   "nota": "Sale nelle gerarchie se Fagioli non recupera al meglio"
   },
   {
    "club": "Fiorentina",
@@ -322,8 +322,8 @@
    "club": "Fiorentina",
    "nome": "Fagioli",
    "stato": "T",
-   "tit": 55,
-   "nota": "Con Oulai squalificato è il candidato in regia, ma una fonte lo dà acciaccato"
+   "tit": 40,
+   "nota": "Condizioni da verificare: alcune fonti lo danno acciaccato"
   },
   {
    "club": "Fiorentina",
@@ -385,8 +385,8 @@
    "club": "Fiorentina",
    "nome": "Pongračić",
    "stato": "T",
-   "tit": 20,
-   "nota": "In gruppo dal 27, pronto a rientrare ma più facile dalla panchina"
+   "tit": 8,
+   "nota": "A forte rischio per la Lazio dopo l’ultimo stop"
   },
   {
    "club": "Fiorentina",
@@ -588,8 +588,8 @@
    "club": "AS Roma",
    "nome": "Rensch",
    "stato": "T",
-   "tit": 60,
-   "nota": "Avanti sulla fascia, ma il ritorno di Wesley lo insidia"
+   "tit": 40,
+   "nota": "In ballottaggio con Wesley, al momento leggermente dietro"
   },
   {
    "club": "AS Roma",
@@ -651,8 +651,8 @@
    "club": "AS Roma",
    "nome": "Wesley",
    "stato": "T",
-   "tit": 55,
-   "nota": "Recuperato e in gruppo, unico rientrante con chance di partire titolare"
+   "tit": 68,
+   "nota": "Favorito su Rensch sulla fascia sinistra nelle ultime probabili"
   },
   {
    "club": "AS Roma",
@@ -784,8 +784,8 @@
    "club": "Torino",
    "nome": "Perri",
    "stato": "T",
-   "tit": 88,
-   "nota": "Portiere titolare, botta al ginocchio ma ottimismo per il Venezia"
+   "tit": 82,
+   "nota": "Ha preso un colpo ma c’è ottimismo per il Venezia"
   },
   {
    "club": "Torino",
@@ -826,15 +826,15 @@
    "club": "Torino",
    "nome": "Cacciamani",
    "stato": "T",
-   "tit": 30,
-   "nota": "Più indietro nelle gerarchie"
+   "tit": 42,
+   "nota": "Se la gioca con Gineitis, decisione all’ultimo"
   },
   {
    "club": "Torino",
    "nome": "Gineitis",
    "stato": "T",
-   "tit": 85,
-   "nota": "Titolare probabile in mediana"
+   "tit": 62,
+   "nota": "Ballottaggio quasi alla pari con Cacciamani a centrocampo"
   },
   {
    "club": "Torino",
@@ -861,8 +861,8 @@
    "club": "Torino",
    "nome": "Vlašić",
    "stato": "T",
-   "tit": 55,
-   "nota": "Ballottaggio sulla trequarti, leggermente avanti"
+   "tit": 58,
+   "nota": "Ballottaggio stretto con Fitz-Jim"
   },
   {
    "club": "Torino",
@@ -889,8 +889,8 @@
    "club": "Torino",
    "nome": "Fitz-Jim",
    "stato": "T",
-   "tit": 15,
-   "nota": "Riserva a centrocampo"
+   "tit": 38,
+   "nota": "Insidia Vlašić per una maglia dietro le punte"
   },
   {
    "club": "Torino",
@@ -1197,8 +1197,8 @@
    "club": "AC Milan",
    "nome": "Loftus-Cheek",
    "stato": "T",
-   "tit": 12,
-   "nota": "Rientrato dall'infortunio, parte dalla panchina"
+   "tit": 15,
+   "nota": "Tornato ad allenarsi col gruppo, possibile convocazione"
   },
   {
    "club": "AC Milan",
@@ -1933,7 +1933,7 @@
    "nome": "Siebert",
    "stato": "T",
    "tit": 55,
-   "nota": "Diffidato; Calabro ufficiale da lunedì, scelte ancora da capire"
+   "nota": "Ballottaggio con Gaspar in difesa, è diffidato"
   },
   {
    "club": "Lecce",
@@ -2002,15 +2002,15 @@
    "club": "Lecce",
    "nome": "Fatah",
    "stato": "T",
-   "tit": 40,
-   "nota": "In corsa per l’ultimo posto in attacco con il nuovo mister"
+   "tit": 42,
+   "nota": "Si gioca il posto con Monteiro"
   },
   {
    "club": "Lecce",
    "nome": "Monteiro",
    "stato": "T",
-   "tit": 40,
-   "nota": "In corsa con Fatah per l'ultimo posto in attacco"
+   "tit": 50,
+   "nota": "Ballottaggio alla pari con Fatah sull’esterno"
   },
   {
    "club": "Lecce",
@@ -2436,8 +2436,8 @@
    "club": "SSC Napoli",
    "nome": "Di Lorenzo",
    "stato": "T",
-   "tit": 25,
-   "nota": "Problema muscolare da valutare alla ripresa, in dubbio"
+   "tit": 30,
+   "nota": "C’è ottimismo sul recupero, ma parte indietro"
   },
   {
    "club": "SSC Napoli",

@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T12:40:55Z",
+ "aggiornato": "2026-12-29T08:39:37Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -336,8 +336,8 @@
    "club": "Fiorentina",
    "nome": "Mastantuono",
    "stato": "T",
-   "tit": 80,
-   "nota": "Si allena col gruppo, titolare se resta a Firenze"
+   "tit": 65,
+   "nota": "Titolare se sta bene, ma c'è qualche dubbio fisico"
   },
   {
    "club": "Fiorentina",
@@ -349,9 +349,9 @@
   {
    "club": "Fiorentina",
    "nome": "Gonçalves",
-   "stato": "T",
-   "tit": 20,
-   "nota": "Caviglia meglio, si allena col gruppo: punta alla Lazio ma dalla panchina"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Distorsione alla caviglia, non recupera per la Lazio"
   },
   {
    "club": "Fiorentina",
@@ -462,8 +462,8 @@
    "club": "Lazio",
    "nome": "Taylor",
    "stato": "T",
-   "tit": 70,
-   "nota": "Si allena regolarmente col gruppo, favorito su Rovella in mezzo"
+   "tit": 72,
+   "nota": "Rientrato in gruppo, recuperato per Firenze"
   },
   {
    "club": "Lazio",
@@ -643,9 +643,9 @@
   {
    "club": "AS Roma",
    "nome": "Mancini",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Caviglia: non ancora pronto, forte dubbio per il Frosinone"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Out per distorsione alla caviglia, punta la giornata dopo"
   },
   {
    "club": "AS Roma",
@@ -666,7 +666,7 @@
    "nome": "Pellegrini L.",
    "stato": "T",
    "tit": 20,
-   "nota": "A completa disposizione, ma non dovrebbe partire dal primo minuto"
+   "nota": "Di nuovo in gruppo dopo lo stop lungo, al massimo panchina"
   },
   {
    "club": "Frosinone",
@@ -910,8 +910,8 @@
    "club": "Torino",
    "nome": "Zapata",
    "stato": "T",
-   "tit": 20,
-   "nota": "Lavoro differenziato, ancora in dubbio per il Venezia"
+   "tit": 12,
+   "nota": "Ancora a parte per lo stiramento, in dubbio col Venezia"
   },
   {
    "club": "Torino",
@@ -1057,8 +1057,8 @@
    "club": "Venezia",
    "nome": "Sohm",
    "stato": "T",
-   "tit": 30,
-   "nota": "Affaticamento, da valutare dopo la sosta; è anche diffidato"
+   "tit": 20,
+   "nota": "Affaticamento muscolare e diffidato, in dubbio"
   },
   {
    "club": "Venezia",
@@ -1330,8 +1330,8 @@
    "club": "Monza",
    "nome": "Akinsanmiro",
    "stato": "T",
-   "tit": 25,
-   "nota": "Problema muscolare, a rischio per il Milan"
+   "tit": 15,
+   "nota": "Problema muscolare, attende gli esami"
   },
   {
    "club": "Monza",
@@ -1569,7 +1569,7 @@
    "nome": "Augusto",
    "stato": "T",
    "tit": 25,
-   "nota": "In recupero dal polpaccio, al massimo panchina col Sassuolo"
+   "nota": "Polpaccio quasi a posto, rientro graduale; diffidato"
   },
   {
    "club": "Sassuolo",
@@ -2170,8 +2170,8 @@
    "club": "Udinese",
    "nome": "Zanoli",
    "stato": "T",
-   "tit": 15,
-   "nota": "Adduttore, torna in gruppo il 28: difficile dal primo minuto"
+   "tit": 10,
+   "nota": "Fastidio all'adduttore, in dubbio"
   },
   {
    "club": "Udinese",
@@ -2317,8 +2317,8 @@
    "club": "Atalanta",
    "nome": "Raspadori",
    "stato": "T",
-   "tit": 15,
-   "nota": "Ripresa il 28, può tornare tra i convocati a Udine: al massimo panchina"
+   "tit": 20,
+   "nota": "Tornato in gruppo, recuperato ma parte dietro nelle gerarchie"
   },
   {
    "club": "Atalanta",
@@ -2436,8 +2436,8 @@
    "club": "SSC Napoli",
    "nome": "Di Lorenzo",
    "stato": "T",
-   "tit": 30,
-   "nota": "Unico infortunato con chance per Parma, da valutare in settimana"
+   "tit": 25,
+   "nota": "Problema muscolare da valutare alla ripresa, in dubbio"
   },
   {
    "club": "SSC Napoli",
@@ -2800,15 +2800,15 @@
    "club": "Bologna",
    "nome": "Orsolini",
    "stato": "T",
-   "tit": 30,
-   "nota": "Dimesso, torna in gruppo il 28: obiettivo Juve, più facile a gara in corso"
+   "tit": 20,
+   "nota": "Contusione al torace, ancora a parte: in dubbio"
   },
   {
    "club": "Bologna",
    "nome": "Dovbyk",
    "stato": "T",
-   "tit": 20,
-   "nota": "Problema alla coscia da valutare: difficile dal primo minuto"
+   "tit": 10,
+   "nota": "Lavoro a parte per noie fisiche, difficile vederlo titolare"
   },
   {
    "club": "Bologna",
@@ -3017,8 +3017,8 @@
    "club": "Lazio",
    "nome": "Doekhi",
    "stato": "T",
-   "tit": 10,
-   "nota": "Polpaccio, assente alla ripresa: nuovi controlli in settimana"
+   "tit": 5,
+   "nota": "Assente in allenamento per problema muscolare, in forte dubbio"
   },
   {
    "club": "Frosinone",

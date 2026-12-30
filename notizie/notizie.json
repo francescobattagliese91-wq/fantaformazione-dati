@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-30T08:42:20Z",
+ "aggiornato": "2026-12-30T12:40:48Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -385,8 +385,8 @@
    "club": "Fiorentina",
    "nome": "Pongračić",
    "stato": "T",
-   "tit": 8,
-   "nota": "A forte rischio per la Lazio dopo l’ultimo stop"
+   "tit": 15,
+   "nota": "Acciacco muscolare, in dubbio"
   },
   {
    "club": "Fiorentina",
@@ -420,8 +420,8 @@
    "club": "Lazio",
    "nome": "Provstgaard",
    "stato": "T",
-   "tit": 88,
-   "nota": "Titolare al centro della difesa; diffidato, rischia l'Inter"
+   "tit": 85,
+   "nota": "Titolare in difesa, ma diffidato"
   },
   {
    "club": "Lazio",
@@ -448,8 +448,8 @@
    "club": "Lazio",
    "nome": "Rovella",
    "stato": "T",
-   "tit": 35,
-   "nota": "Le ultime ipotesi lo vedono partire dalla panchina"
+   "tit": 30,
+   "nota": "Un po' affaticato, le ultime lo vedono in panchina"
   },
   {
    "club": "Lazio",
@@ -491,7 +491,7 @@
    "nome": "Zaccagni",
    "stato": "T",
    "tit": 85,
-   "nota": "Titolare a sinistra, gestisce il ginocchio; è diffidato"
+   "nota": "Titolare sulla fascia, diffidato in vista dell'Inter"
   },
   {
    "club": "Lazio",
@@ -504,8 +504,8 @@
    "club": "Lazio",
    "nome": "Cancellieri",
    "stato": "T",
-   "tit": 12,
-   "nota": "Riserva sugli esterni"
+   "tit": 10,
+   "nota": "Contusione, da monitorare: difficilmente in campo"
   },
   {
    "club": "Lazio",
@@ -553,8 +553,8 @@
    "club": "AS Roma",
    "nome": "Hermoso",
    "stato": "T",
-   "tit": 77,
-   "nota": "Favorito sul centrosinistra"
+   "tit": 62,
+   "nota": "In dubbio fisicamente, fonti divise con Koulierakis"
   },
   {
    "club": "AS Roma",
@@ -910,8 +910,8 @@
    "club": "Torino",
    "nome": "Zapata",
    "stato": "T",
-   "tit": 12,
-   "nota": "Ancora a parte per lo stiramento, in dubbio col Venezia"
+   "tit": 10,
+   "nota": "In dubbio, difficilmente sarà della partita"
   },
   {
    "club": "Torino",
@@ -1218,15 +1218,15 @@
    "club": "AC Milan",
    "nome": "Rabiot",
    "stato": "T",
-   "tit": 8,
-   "nota": "Lavora ancora a parte: per Monza quasi certamente out"
+   "tit": 30,
+   "nota": "In dubbio per il Monza, recupero da verificare negli ultimi giorni"
   },
   {
    "club": "AC Milan",
    "nome": "Estupiñán",
    "stato": "T",
-   "tit": 12,
-   "nota": "Lavoro personalizzato per il ginocchio, punta Monza o Fiorentina"
+   "tit": 10,
+   "nota": "In dubbio per un problema fisico"
   },
   {
    "club": "AC Milan",
@@ -2170,8 +2170,8 @@
    "club": "Udinese",
    "nome": "Zanoli",
    "stato": "T",
-   "tit": 10,
-   "nota": "Fastidio all'adduttore, in dubbio"
+   "tit": 15,
+   "nota": "Problema all'adduttore, in dubbio per l'Atalanta"
   },
   {
    "club": "Udinese",
@@ -2191,15 +2191,15 @@
    "club": "Atalanta",
    "nome": "Sportiello",
    "stato": "T",
-   "tit": 92,
-   "nota": "Titolare finché Carnesecchi non è pronto"
+   "tit": 70,
+   "nota": "Pronto a sostituire Carnesecchi se non recupera"
   },
   {
    "club": "Atalanta",
    "nome": "Carnesecchi",
    "stato": "T",
-   "tit": 10,
-   "nota": "Recupero non completato, presenza a Udine in forte dubbio"
+   "tit": 30,
+   "nota": "Problema al menisco, lavora a parte: presenza in bilico"
   },
   {
    "club": "Atalanta",
@@ -2737,8 +2737,8 @@
    "club": "Bologna",
    "nome": "Odgaard",
    "stato": "T",
-   "tit": 65,
-   "nota": "Avanti ma non blindato"
+   "tit": 55,
+   "nota": "Leggermente avanti su Piccoli, nulla di deciso"
   },
   {
    "club": "Bologna",
@@ -2751,22 +2751,22 @@
    "club": "Bologna",
    "nome": "Mbangula",
    "stato": "T",
-   "tit": 40,
-   "nota": "In ballottaggio sull’esterno"
+   "tit": 50,
+   "nota": "Duello alla pari con Bernardeschi sull'esterno"
   },
   {
    "club": "Bologna",
    "nome": "Bernardeschi",
    "stato": "T",
-   "tit": 60,
-   "nota": "Sorpasso nelle ultime ipotesi, ballottaggio"
+   "tit": 55,
+   "nota": "Ballottaggio aperto con Mbangula"
   },
   {
    "club": "Bologna",
    "nome": "Piccoli",
    "stato": "T",
-   "tit": 35,
-   "nota": "Gol e assist a Firenze, potrebbe partire dal primo minuto"
+   "tit": 45,
+   "nota": "Ballottaggio quasi alla pari con Odgaard"
   },
   {
    "club": "Bologna",
@@ -2800,15 +2800,15 @@
    "club": "Bologna",
    "nome": "Orsolini",
    "stato": "T",
-   "tit": 20,
-   "nota": "Contusione al torace, ancora a parte: in dubbio"
+   "tit": 15,
+   "nota": "Vicino al rientro ma in forte dubbio per la Juve, punta il Frosinone"
   },
   {
    "club": "Bologna",
    "nome": "Dovbyk",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Lavoro a parte per noie fisiche, difficile vederlo titolare"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Indisponibile per la sfida con la Juventus"
   },
   {
    "club": "Bologna",
@@ -2905,22 +2905,22 @@
    "club": "Juventus",
    "nome": "González",
    "stato": "T",
-   "tit": 40,
-   "nota": "In corsa con Conceição per la fascia destra"
+   "tit": 50,
+   "nota": "Leggermente favorito nel ballottaggio a tre a destra"
   },
   {
    "club": "Juventus",
    "nome": "Conceição",
    "stato": "T",
-   "tit": 58,
-   "nota": "Ballottaggio sulla destra con González, leggermente avanti"
+   "tit": 45,
+   "nota": "Corsa a tre con González e Alajbegović sulla trequarti"
   },
   {
    "club": "Juventus",
    "nome": "Alajbegović",
    "stato": "T",
-   "tit": 20,
-   "nota": "Terza opzione per la trequarti"
+   "tit": 30,
+   "nota": "Terzo incomodo per la maglia sulla trequarti"
   },
   {
    "club": "Juventus",
@@ -3016,9 +3016,9 @@
   {
    "club": "Lazio",
    "nome": "Doekhi",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Assente in allenamento per problema muscolare, in forte dubbio"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Problema al soleo non risolto, salta Firenze"
   },
   {
    "club": "Frosinone",

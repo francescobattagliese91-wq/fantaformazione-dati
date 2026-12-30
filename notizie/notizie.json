@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-29T12:39:42Z",
+ "aggiornato": "2026-12-30T08:42:20Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -210,8 +210,8 @@
    "club": "Genoa",
    "nome": "Baldanzi",
    "stato": "T",
-   "tit": 30,
-   "nota": "Alternativa a Sow in mediana"
+   "tit": 75,
+   "nota": "Con Messias fuori sale tra i titolari dietro la punta"
   },
   {
    "club": "Genoa",
@@ -230,9 +230,9 @@
   {
    "club": "Genoa",
    "nome": "Messias",
-   "stato": "T",
-   "tit": 84,
-   "nota": "Titolare probabile sulla fascia"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Lesione al polpaccio: salta Cagliari e Monza"
   },
   {
    "club": "Genoa",
@@ -364,15 +364,15 @@
    "club": "Fiorentina",
    "nome": "Njie",
    "stato": "T",
-   "tit": 20,
-   "nota": "Completato il lavoro col gruppo: rientro, ma non da titolare"
+   "tit": 50,
+   "nota": "Recuperato, alcune fonti lo danno titolare al posto di Gnonto"
   },
   {
    "club": "Fiorentina",
    "nome": "Gnonto",
    "stato": "T",
-   "tit": 60,
-   "nota": "Sale nelle gerarchie, possibile titolare"
+   "tit": 50,
+   "nota": "Ballottaggio alla pari con Njie"
   },
   {
    "club": "Fiorentina",
@@ -1218,8 +1218,8 @@
    "club": "AC Milan",
    "nome": "Rabiot",
    "stato": "T",
-   "tit": 10,
-   "nota": "Ancora in terapia personalizzata, non in gruppo: Monza molto difficile"
+   "tit": 8,
+   "nota": "Lavora ancora a parte: per Monza quasi certamente out"
   },
   {
    "club": "AC Milan",
@@ -2192,14 +2192,14 @@
    "nome": "Sportiello",
    "stato": "T",
    "tit": 92,
-   "nota": "Gioca lui finché Carnesecchi non torna"
+   "nota": "Titolare finché Carnesecchi non è pronto"
   },
   {
    "club": "Atalanta",
    "nome": "Carnesecchi",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Operato al ginocchio, rientro atteso a metà gennaio"
+   "stato": "T",
+   "tit": 10,
+   "nota": "Recupero non completato, presenza a Udine in forte dubbio"
   },
   {
    "club": "Atalanta",
@@ -2436,8 +2436,8 @@
    "club": "SSC Napoli",
    "nome": "Di Lorenzo",
    "stato": "T",
-   "tit": 30,
-   "nota": "C’è ottimismo sul recupero, ma parte indietro"
+   "tit": 35,
+   "nota": "Segnali di rientro in gruppo, ma a Parma partirebbe indietro"
   },
   {
    "club": "SSC Napoli",

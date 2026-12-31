@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-31T08:46:36Z",
+ "aggiornato": "2026-12-31T12:41:31Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -294,8 +294,8 @@
    "club": "Fiorentina",
    "nome": "Mário",
    "stato": "T",
-   "tit": 45,
-   "nota": "Conteso con Dodô sulla destra"
+   "tit": 35,
+   "nota": "Piccolo acciacco, in dubbio: Dodô favorito a destra"
   },
   {
    "club": "Fiorentina",
@@ -553,15 +553,15 @@
    "club": "AS Roma",
    "nome": "Hermoso",
    "stato": "T",
-   "tit": 45,
-   "nota": "Si è allenato a parte, non al meglio: rischia"
+   "tit": 10,
+   "nota": "Ancora assente in allenamento, quasi certo il forfait"
   },
   {
    "club": "AS Roma",
    "nome": "Ghilardi",
    "stato": "T",
-   "tit": 50,
-   "nota": "Pronto a sostituire Hermoso se non recupera"
+   "tit": 55,
+   "nota": "Favorito per sostituire Hermoso nel terzetto"
   },
   {
    "club": "AS Roma",
@@ -588,8 +588,8 @@
    "club": "AS Roma",
    "nome": "Rensch",
    "stato": "T",
-   "tit": 55,
-   "nota": "Favorito a destra, Wesley rientra ma non al 100%"
+   "tit": 42,
+   "nota": "Perde terreno con il rientro di Wesley"
   },
   {
    "club": "AS Roma",
@@ -651,8 +651,8 @@
    "club": "AS Roma",
    "nome": "Wesley",
    "stato": "T",
-   "tit": 45,
-   "nota": "Rientra dall'infortunio, se la gioca con Rensch"
+   "tit": 58,
+   "nota": "Tornato in gruppo, ora è avanti su Rensch a sinistra"
   },
   {
    "club": "AS Roma",
@@ -1219,7 +1219,7 @@
    "nome": "Rabiot",
    "stato": "X",
    "tit": 0,
-   "nota": "Problema al flessore, non verrà rischiato a Monza"
+   "nota": "Ancora a parte a Milanello: salta il Monza"
   },
   {
    "club": "AC Milan",
@@ -1569,7 +1569,7 @@
    "nome": "Augusto",
    "stato": "T",
    "tit": 15,
-   "nota": "Recuperato, ma partirà dalla panchina"
+   "nota": "Verso il rientro ma ancora a parte, al massimo panchina"
   },
   {
    "club": "Sassuolo",
@@ -2624,9 +2624,9 @@
   {
    "club": "Parma",
    "nome": "Britschgi",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, non disponibile"
+   "stato": "T",
+   "tit": 25,
+   "nota": "Rientrato in gruppo, convocabile contro il Napoli"
   },
   {
    "club": "Parma",
@@ -2751,15 +2751,15 @@
    "club": "Bologna",
    "nome": "Mbangula",
    "stato": "T",
-   "tit": 50,
-   "nota": "Duello alla pari con Bernardeschi sull'esterno"
+   "tit": 45,
+   "nota": "Ballottaggio quasi alla pari con Bernardeschi, più probabile a gara in corso"
   },
   {
    "club": "Bologna",
    "nome": "Bernardeschi",
    "stato": "T",
-   "tit": 55,
-   "nota": "Ballottaggio aperto con Mbangula"
+   "tit": 58,
+   "nota": "Leggermente favorito da destra nel tridente, da ex vuole esserci"
   },
   {
    "club": "Bologna",
@@ -2800,15 +2800,15 @@
    "club": "Bologna",
    "nome": "Orsolini",
    "stato": "T",
-   "tit": 35,
-   "nota": "Recuperato, si è allenato col gruppo"
+   "tit": 28,
+   "nota": "Tornato in gruppo dopo la botta al costato, si parte dalla panchina"
   },
   {
    "club": "Bologna",
    "nome": "Dovbyk",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Forte dubbio per il problema alla coscia"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Fuori per la coscia e in uscita dal Bologna sul mercato"
   },
   {
    "club": "Bologna",
@@ -2849,15 +2849,15 @@
    "club": "Juventus",
    "nome": "Lucumí",
    "stato": "T",
-   "tit": 70,
-   "nota": "Favorito su Kelly"
+   "tit": 60,
+   "nota": "Avanti su Kelly in difesa ma non blindato"
   },
   {
    "club": "Juventus",
    "nome": "Kelly",
    "stato": "T",
-   "tit": 30,
-   "nota": "Alternativa in difesa"
+   "tit": 40,
+   "nota": "Si gioca il posto con Lucumí"
   },
   {
    "club": "Juventus",
@@ -2906,14 +2906,14 @@
    "nome": "González",
    "stato": "T",
    "tit": 50,
-   "nota": "Leggermente favorito nel ballottaggio a tre a destra"
+   "nota": "Due testate lo danno titolare, una preferisce Conceição"
   },
   {
    "club": "Juventus",
    "nome": "Conceição",
    "stato": "T",
-   "tit": 45,
-   "nota": "Corsa a tre con González e Alajbegović sulla trequarti"
+   "tit": 42,
+   "nota": "Per una fonte è favorito su Nico, per le altre parte dietro"
   },
   {
    "club": "Juventus",
@@ -3038,8 +3038,8 @@
    "club": "Fiorentina",
    "nome": "Dodô",
    "stato": "T",
-   "tit": 55,
-   "nota": "Terzino destro conteso con João Mário"
+   "tit": 65,
+   "nota": "Favorito a destra con João Mário non al meglio"
   },
   {
    "club": "Venezia",
@@ -3054,6 +3054,13 @@
    "stato": "T",
    "tit": 25,
    "nota": "Una sola fonte lo vede titolare in attacco"
+  },
+  {
+   "club": "AS Roma",
+   "nome": "Koulierakis",
+   "stato": "T",
+   "tit": 42,
+   "nota": "Alternativa a Ghilardi per il posto di Hermoso"
   }
  ]
 }

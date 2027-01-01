@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T08:41:44Z",
+ "aggiornato": "2027-01-01T12:43:21Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
@@ -35,8 +35,8 @@
    "club": "Cagliari",
    "nome": "Sugawara",
    "stato": "T",
-   "tit": 55,
-   "nota": "Esterno titolare se resta il 3-5-2"
+   "tit": 45,
+   "nota": "In ballottaggio con Grandu sulla fascia"
   },
   {
    "club": "Cagliari",
@@ -92,7 +92,7 @@
    "nome": "Grandu",
    "stato": "T",
    "tit": 55,
-   "nota": "Ballottaggio in mezzo, oggi leggermente avanti"
+   "nota": "Due fonti su tre lo danno titolare a destra"
   },
   {
    "club": "Cagliari",
@@ -448,8 +448,8 @@
    "club": "Lazio",
    "nome": "Rovella",
    "stato": "T",
-   "tit": 20,
-   "nota": "In dubbio, al massimo panchina"
+   "tit": 30,
+   "nota": "Recuperato, insidia Taylor in mezzo"
   },
   {
    "club": "Lazio",
@@ -552,9 +552,9 @@
   {
    "club": "AS Roma",
    "nome": "Hermoso",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Ancora assente in allenamento, quasi certo il forfait"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Verso il forfait, fuori dai convocati col Frosinone"
   },
   {
    "club": "AS Roma",
@@ -588,8 +588,8 @@
    "club": "AS Roma",
    "nome": "Rensch",
    "stato": "T",
-   "tit": 42,
-   "nota": "Perde terreno con il rientro di Wesley"
+   "tit": 40,
+   "nota": "Alternativa a Wesley sulla fascia sinistra"
   },
   {
    "club": "AS Roma",
@@ -651,8 +651,8 @@
    "club": "AS Roma",
    "nome": "Wesley",
    "stato": "T",
-   "tit": 58,
-   "nota": "Tornato in gruppo, ora è avanti su Rensch a sinistra"
+   "tit": 60,
+   "nota": "Tornato in gruppo, ballottaggio aperto con Rensch"
   },
   {
    "club": "AS Roma",
@@ -678,9 +678,9 @@
   {
    "club": "Frosinone",
    "nome": "Oyono",
-   "stato": "T",
-   "tit": 50,
-   "nota": "Notizie di un acciacco, Tchato pronto al suo posto"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Distorsione al piede, salta la Roma"
   },
   {
    "club": "Frosinone",
@@ -1162,8 +1162,8 @@
    "club": "AC Milan",
    "nome": "Cisse",
    "stato": "T",
-   "tit": 60,
-   "nota": "Favorito su Hutchinson"
+   "tit": 65,
+   "nota": "Verso una maglia dal primo minuto sulla trequarti"
   },
   {
    "club": "AC Milan",
@@ -1176,8 +1176,8 @@
    "club": "AC Milan",
    "nome": "Hutchinson",
    "stato": "T",
-   "tit": 35,
-   "nota": "Se la gioca con Cisse"
+   "tit": 30,
+   "nota": "Alternativa a Cisse, probabile panchina"
   },
   {
    "club": "AC Milan",
@@ -1330,8 +1330,8 @@
    "club": "Monza",
    "nome": "Akinsanmiro",
    "stato": "T",
-   "tit": 35,
-   "nota": "Recupera da un problema muscolare, possibile titolare"
+   "tit": 15,
+   "nota": "Problema muscolare, molto in dubbio"
   },
   {
    "club": "Monza",
@@ -1400,8 +1400,8 @@
    "club": "Monza",
    "nome": "Forson",
    "stato": "T",
-   "tit": 40,
-   "nota": "Di nuovo disponibile, una fonte lo vede titolare"
+   "tit": 25,
+   "nota": "Fonti discordi sulla sua disponibilità"
   },
   {
    "club": "Monza",
@@ -1498,8 +1498,8 @@
    "club": "Inter",
    "nome": "Stanković A.",
    "stato": "T",
-   "tit": 35,
-   "nota": "Alternativa a Çalhanoğlu"
+   "tit": 30,
+   "nota": "Alternativa a Calhanoglu, più probabile la panchina"
   },
   {
    "club": "Inter",
@@ -1512,8 +1512,8 @@
    "club": "Inter",
    "nome": "Çalhanoğlu",
    "stato": "T",
-   "tit": 60,
-   "nota": "Pronto per tornare titolare in regia"
+   "tit": 65,
+   "nota": "Pronto a tornare titolare in regia"
   },
   {
    "club": "Inter",
@@ -1841,8 +1841,8 @@
    "club": "Como",
    "nome": "Baturina",
    "stato": "T",
-   "tit": 55,
-   "nota": "Leggermente favorito su Caqueret"
+   "tit": 58,
+   "nota": "Leggermente avanti su Caqueret a sinistra"
   },
   {
    "club": "Como",
@@ -2135,8 +2135,8 @@
    "club": "Udinese",
    "nome": "Bayo",
    "stato": "T",
-   "tit": 55,
-   "nota": "Leggermente avanti su Gueye, due titolarità di fila"
+   "tit": 62,
+   "nota": "Verso la maglia da titolare davanti"
   },
   {
    "club": "Udinese",
@@ -2184,8 +2184,8 @@
    "club": "Udinese",
    "nome": "Gueye",
    "stato": "T",
-   "tit": 45,
-   "nota": "Se la gioca con Bayo"
+   "tit": 38,
+   "nota": "Alternativa a Bayo in attacco"
   },
   {
    "club": "Atalanta",
@@ -2247,15 +2247,15 @@
    "club": "Atalanta",
    "nome": "Pašalić",
    "stato": "T",
-   "tit": 45,
-   "nota": "Ballottaggio con Éderson"
+   "tit": 52,
+   "nota": "Verso la conferma in mediana, Ederson insidia"
   },
   {
    "club": "Atalanta",
    "nome": "Éderson",
    "stato": "T",
-   "tit": 60,
-   "nota": "Favorito su Pašalić in mediana"
+   "tit": 50,
+   "nota": "Ballottaggio alla pari con Pasalic"
   },
   {
    "club": "Atalanta",
@@ -3031,8 +3031,8 @@
    "club": "Fiorentina",
    "nome": "Dodô",
    "stato": "T",
-   "tit": 88,
-   "nota": "Terzino destro titolare per tutte le fonti"
+   "tit": 80,
+   "nota": "Favorito a destra, João Mário alternativa"
   },
   {
    "club": "Venezia",
@@ -3059,8 +3059,8 @@
    "club": "Frosinone",
    "nome": "Tchato",
    "stato": "T",
-   "tit": 50,
-   "nota": "Possibile titolare a destra se Oyono non recupera"
+   "tit": 75,
+   "nota": "Favorito a destra con Oyono fuori"
   }
  ]
 }

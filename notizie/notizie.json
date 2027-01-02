@@ -1,267 +1,8 @@
 {
- "aggiornato": "2027-01-02T08:44:56Z",
+ "aggiornato": "2027-01-02T12:40:06Z",
  "giornata": 17,
  "fonte": "Valutazioni di Mister Algoritmo dopo aver letto le notizie del giorno (probabili formazioni di più testate, infortuni, conferenze).",
  "giocatori": [
-  {
-   "club": "Cagliari",
-   "nome": "Caprile",
-   "stato": "T",
-   "tit": 95,
-   "nota": "Portiere titolare fisso, sempre in campo"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Pedro",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Terzino titolare, giocato tutta la gara a Torino"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Rodríguez J.",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Centrale titolare, con Mina fuori è ancora più centrale nel progetto"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Obert",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Titolare in difesa nelle ultime gare"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Sugawara",
-   "stato": "T",
-   "tit": 35,
-   "nota": "Titolare solo con la difesa a tre"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Deiola",
-   "stato": "T",
-   "tit": 80,
-   "nota": "Può scalare in difesa al posto di Mina o giocare in mediana"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Winks",
-   "stato": "T",
-   "tit": 85,
-   "nota": "Regista titolare, giocato da titolare col Torino"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Adopo",
-   "stato": "T",
-   "tit": 85,
-   "nota": "Mezzala titolare, presente dal primo minuto a Torino"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Romano",
-   "stato": "T",
-   "tit": 82,
-   "nota": "Favorito per una maglia da titolare"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Maldini",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Trequartista titolare, punto fermo dell'attacco"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Nzola",
-   "stato": "T",
-   "tit": 5,
-   "nota": "Fuori dai piani del club, difficile vederlo in campo"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Fazzini",
-   "stato": "T",
-   "tit": 30,
-   "nota": "Alternativa sulla trequarti, entrato presto contro il Torino"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Grandu",
-   "stato": "T",
-   "tit": 55,
-   "nota": "Sky lo dà titolare, ballottaggio con Fadera e Fazzini"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Idrissi",
-   "stato": "T",
-   "tit": 20,
-   "nota": "Possibile soluzione in difesa vista l'emergenza"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Fadera",
-   "stato": "T",
-   "tit": 40,
-   "nota": "In corsa per una maglia sulla trequarti"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Mendy",
-   "stato": "T",
-   "tit": 75,
-   "nota": "Più fonti lo danno titolare in attacco"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Mina",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Fuori col Genoa, possibile rientro solo nel girone di ritorno"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Kofler",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, segnalato indisponibile per il Genoa"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Felici",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, rientro previsto non prima di febbraio"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Liteta",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Infortunato, non disponibile per la 17ª"
-  },
-  {
-   "club": "Cagliari",
-   "nome": "Carlos K.",
-   "stato": "T",
-   "tit": 10,
-   "nota": "Problema al flessore, in dubbio: difficile che parta dall'inizio"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Bijlow",
-   "stato": "T",
-   "tit": 95,
-   "nota": "Portiere titolare indiscusso"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Vásquez J.",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Perno della difesa a tre"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Marcandalli",
-   "stato": "T",
-   "tit": 84,
-   "nota": "Quasi certo in difesa"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Ehizibue",
-   "stato": "T",
-   "tit": 60,
-   "nota": "Ballottaggio con Østigård, leggermente avanti"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Østigård",
-   "stato": "T",
-   "tit": 55,
-   "nota": "Recupera da un problema di salute, conteso con Ehizibue"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Ellertsson",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Esterno titolare sicuro"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Frendrup",
-   "stato": "T",
-   "tit": 92,
-   "nota": "Mediano titolare fisso"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Sow",
-   "stato": "T",
-   "tit": 82,
-   "nota": "Favorito in mediana"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Baldanzi",
-   "stato": "T",
-   "tit": 75,
-   "nota": "Con Messias fuori sale tra i titolari dietro la punta"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Mitaj",
-   "stato": "T",
-   "tit": 60,
-   "nota": "Avanti sulla sinistra ma non blindato"
-  },
-  {
-   "club": "Genoa",
-   "nome": "El Shaarawy",
-   "stato": "T",
-   "tit": 30,
-   "nota": "Insidia Mitaj a sinistra, De Rossi lo vuole recuperare"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Messias",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Polpaccio: De Rossi lo aspetta tra qualche settimana"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Traoré",
-   "stato": "T",
-   "tit": 88,
-   "nota": "Titolare dietro la punta"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Osmajić",
-   "stato": "T",
-   "tit": 90,
-   "nota": "Unica punta, titolare senza rivali con Colombo out"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Vitinha",
-   "stato": "T",
-   "tit": 15,
-   "nota": "Prima riserva in attacco"
-  },
-  {
-   "club": "Genoa",
-   "nome": "Colombo L.",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Lungo stop per rottura del crociato"
-  },
   {
    "club": "Fiorentina",
    "nome": "De Gea",
@@ -336,8 +77,8 @@
    "club": "Fiorentina",
    "nome": "Mastantuono",
    "stato": "T",
-   "tit": 35,
-   "nota": "Per Sky parte fuori, altre fonti lo danno dentro"
+   "tit": 30,
+   "nota": "Verso la terza panchina di fila, titolare per una sola fonte"
   },
   {
    "club": "Fiorentina",
@@ -364,8 +105,8 @@
    "club": "Fiorentina",
    "nome": "Njie",
    "stato": "T",
-   "tit": 65,
-   "nota": "Conteso con Gnonto, leggermente avanti per alcuni"
+   "tit": 72,
+   "nota": "Titolare per due fonti su tre, favorito su Gnonto per una maglia"
   },
   {
    "club": "Fiorentina",
@@ -798,15 +539,15 @@
    "club": "Torino",
    "nome": "Comuzzo",
    "stato": "T",
-   "tit": 70,
-   "nota": "Squalifica scontata alla 16a, dovrebbe tornare in difesa"
+   "tit": 88,
+   "nota": "Rientra dopo la squalifica, titolare in difesa"
   },
   {
    "club": "Torino",
    "nome": "Cömert",
-   "stato": "T",
-   "tit": 50,
-   "nota": "Sky lo dà titolare in difesa"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Assenza confermata alla vigilia"
   },
   {
    "club": "Torino",
@@ -826,15 +567,15 @@
    "club": "Torino",
    "nome": "Cacciamani",
    "stato": "T",
-   "tit": 60,
-   "nota": "Alla pari con Oristanio"
+   "tit": 70,
+   "nota": "Favorito sulla fascia destra su Oristanio"
   },
   {
    "club": "Torino",
    "nome": "Gineitis",
    "stato": "T",
-   "tit": 70,
-   "nota": "Indicato titolare da entrambe le fonti lette"
+   "tit": 80,
+   "nota": "Titolare per tutte le fonti, ruolo tra difesa e fascia"
   },
   {
    "club": "Torino",
@@ -861,8 +602,8 @@
    "club": "Torino",
    "nome": "Vlašić",
    "stato": "T",
-   "tit": 50,
-   "nota": "Rischia la panchina, Bragança avanti"
+   "tit": 40,
+   "nota": "A rischio panchina, Bragança avanti nelle gerarchie"
   },
   {
    "club": "Torino",
@@ -909,9 +650,9 @@
   {
    "club": "Torino",
    "nome": "Zapata",
-   "stato": "T",
-   "tit": 10,
-   "nota": "In dubbio, difficilmente sarà della partita"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Non recupera, fuori per Venezia"
   },
   {
    "club": "Torino",
@@ -1120,8 +861,8 @@
    "club": "AC Milan",
    "nome": "Moreira",
    "stato": "T",
-   "tit": 65,
-   "nota": "Non al meglio, Hutchinson pronto"
+   "tit": 58,
+   "nota": "Acciaccato, Amorim valuta all'ultimo"
   },
   {
    "club": "AC Milan",
@@ -1155,15 +896,15 @@
    "club": "AC Milan",
    "nome": "Pulišić",
    "stato": "T",
-   "tit": 70,
-   "nota": "Non al meglio, verifica prima del match"
+   "tit": 62,
+   "nota": "Non al meglio, decisione a ridosso del match"
   },
   {
    "club": "AC Milan",
    "nome": "Cisse",
    "stato": "T",
-   "tit": 70,
-   "nota": "Verso una maglia dal primo minuto sulla trequarti"
+   "tit": 75,
+   "nota": "Favorito per sostituire Rabiot, titolare per quasi tutte le fonti"
   },
   {
    "club": "AC Milan",
@@ -1666,15 +1407,15 @@
    "club": "Sassuolo",
    "nome": "Volpato",
    "stato": "T",
-   "tit": 58,
-   "nota": "Sostituisce lo squalificato Berardi"
+   "tit": 70,
+   "nota": "Recuperato dal polpaccio, il tecnico lo indica al posto di Berardi"
   },
   {
    "club": "Sassuolo",
    "nome": "Pierini",
-   "stato": "T",
-   "tit": 30,
-   "nota": "Altra opzione sulla fascia destra al posto di Berardi"
+   "stato": "X",
+   "tit": 0,
+   "nota": "Unico escluso dai convocati per Inter"
   },
   {
    "club": "Sassuolo",
@@ -2176,9 +1917,9 @@
   {
    "club": "Udinese",
    "nome": "Piotrowski",
-   "stato": "X",
-   "tit": 0,
-   "nota": "Rientro previsto più avanti nel 2027"
+   "stato": "T",
+   "tit": 25,
+   "nota": "Disponibile, insidia Lovrić a centrocampo"
   },
   {
    "club": "Udinese",
@@ -2793,8 +2534,8 @@
    "club": "Bologna",
    "nome": "Orsolini",
    "stato": "T",
-   "tit": 40,
-   "nota": "Rientrato in gruppo ma non al meglio"
+   "tit": 30,
+   "nota": "Tornato in gruppo dopo la botta, parte dalla panchina"
   },
   {
    "club": "Bologna",
@@ -3031,8 +2772,8 @@
    "club": "Fiorentina",
    "nome": "Dodô",
    "stato": "T",
-   "tit": 60,
-   "nota": "Se Jimenez va a destra, Dodô rischia la panchina"
+   "tit": 70,
+   "nota": "Terzino indicato titolare dalla maggior parte delle fonti"
   },
   {
    "club": "Venezia",
